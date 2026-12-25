@@ -3,7 +3,7 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
 import IntroPinceau from "../framer/IntroPinceau"
-import TopoHero from "../framer/TopoHero"
+import HeroArrivee from "../components/HeroArrivee"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
@@ -30,14 +30,26 @@ function Bandeau() {
     )
 }
 
+// Les quatre plans du film d'arrivée (photos réelles des gîtes, sauf la campagne).
+const SCENES = [
+    { image: withBase("/images/BTxany3pSa3JBx7BvL3iStT5EFQ.webp"), position: "50% 62%", label: "Le chemin", kicker: "Pays d’Ouche · Normandie", title: "Gîtes de charme\nen Normandie", text: "Trois maisons, trois piscines couvertes, à Neaufles‑Auvergny dans l’Eure." },
+    { image: withBase("/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp"), position: "50% 45%", label: "La maison", kicker: "Au bout du chemin", title: "De vieux murs pleins d’histoire", text: "Au bout d’un chemin de campagne, nos trois gîtes partagent le même esprit et de grands espaces verts pour souffler." },
+    { image: withBase("/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp"), position: "50% 64%", label: "Le salon", kicker: "À l’intérieur", title: "Des intérieurs chaleureux", text: "En famille, entre amis ou en amoureux, chacun trouve sa maison." },
+    { image: withBase("/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp"), position: "50% 42%", label: "La piscine", kicker: "Pour la baignade", title: "Trois piscines couvertes", text: "À 1h45 de Paris et à 15 minutes de Center Parcs." },
+]
+
 export default function Home() {
     const gites = C.gites as any[]
     return (
         <>
             <IntroPinceau {...C.intro} />
-            <div className="hero-wrap" id="accueil">
-                <TopoHero {...C.hero} navOffset={0} />
-            </div>
+            <HeroArrivee
+                caption={C.hero.captionLine1}
+                ctaLabel={C.hero.ctaLabel}
+                ctaLink="#gites"
+                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i] }))}
+                scenes={SCENES}
+            />
 
             <section className="section" id="intro">
                 <div className="content bienvenue">
