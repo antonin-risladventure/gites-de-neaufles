@@ -1,4 +1,5 @@
 import * as React from "react"
+import { useNear } from "../components/useNear"
 import { useEffect, useState } from "react"
 import { addPropertyControls, ControlType, RenderTarget } from "framer"
 
@@ -52,6 +53,7 @@ export default function SelecteurActivites(props) {
     const [shown, setShown] = useState<number[]>([])
     const [w, setW] = useState(1100)
     const ref = React.useRef<HTMLDivElement>(null)
+    const near = useNear(ref)
 
     useEffect(() => {
         const el = ref.current
@@ -104,7 +106,7 @@ export default function SelecteurActivites(props) {
                 {list.map((it, i) => {
                     const on = i === active
                     const vis = shown.includes(i)
-                    const src = sized(srcOf(it.image), 1024)
+                    const src = near ? sized(srcOf(it.image), 1024) : ""
                     return (
                         <div
                             key={cat + i}

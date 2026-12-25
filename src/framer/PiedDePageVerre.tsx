@@ -1,5 +1,6 @@
 import * as React from "react"
 import { useEffect, useLayoutEffect, useRef, useState } from "react"
+import { useNear } from "../components/useNear"
 import { addPropertyControls, ControlType, RenderTarget } from "framer"
 
 type Img = { src?: string; alt?: string } | string | undefined
@@ -98,7 +99,8 @@ export default function PiedDePageVerre(props) {
     }, [w >= 1200])
 
     const mobile = w < 760
-    const bg = sized(srcOf(photo), w < 1000 ? 1024 : 2048)
+    const near = useNear(rootRef)
+    const bg = near ? sized(srcOf(photo), w < 1000 ? 1024 : 2048) : ""
     const logoSrc = srcOf(logo)
 
     const glass = (opacity: number, blur?: boolean): React.CSSProperties => ({

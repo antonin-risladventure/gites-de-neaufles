@@ -3,7 +3,7 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
 import IntroPinceau from "../framer/IntroPinceau"
-import HeroArrivee from "../components/HeroArrivee"
+import HeroCadre from "../components/HeroCadre"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
@@ -47,12 +47,17 @@ export default function Home() {
     return (
         <>
             <IntroPinceau {...C.intro} />
-            <HeroArrivee
+            <HeroCadre
+                scenes={SCENES}
+                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i], image: C.hero["image" + i].src }))}
+                kicker="Pays d’Ouche · Normandie"
                 caption={C.hero.captionLine1}
+                title="Gîtes de charme"
+                accent="en Normandie"
+                text="Trois maisons, trois piscines couvertes, à Neaufles‑Auvergny dans l’Eure."
                 ctaLabel={C.hero.ctaLabel}
                 ctaLink="#gites"
-                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i] }))}
-                scenes={SCENES}
+                logo={C.photos.toit}
             />
 
             <section className="section ed-sec" id="intro">

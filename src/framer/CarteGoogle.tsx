@@ -1,5 +1,5 @@
 import * as React from "react"
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { addPropertyControls, ControlType } from "framer"
 
 /**
@@ -13,6 +13,21 @@ import { addPropertyControls, ControlType } from "framer"
 export default function CarteGoogle(props) {
     const { query, zoom, satelliteFirst, radius, ink, light } = props
     const [sat, setSat] = useState(!!satelliteFirst)
+    // La carte Google est lourde : on ne la charge qu'une fois la section posée à l'écran depuis un instant,
+    // pour ne pas faire saccader le défilement pendant qu'elle démarre.
+    const boxRef = useRef<HTMLDivElement>(null)
+    const [mount, setMount] = useState(false)
+    useEffect(() => {
+        const el = boxRef.current
+        if (!el || mount) return
+        let t: any = 0
+        const io = new IntersectionObserver((e) => {
+            clearTimeout(t)
+            if (e[0].isIntersecting) t = setTimeout(() => { setMount(true); io.disconnect() }, 1400)
+        }, { threshold: 0.35 })
+        io.observe(el)
+        return () => { clearTimeout(t); io.disconnect() }
+    }, [mount])
     const src = "https://maps.google.com/maps?q=" + encodeURIComponent(query) + "&t=" + (sat ? "k" : "m") + "&z=" + zoom + "&hl=fr&output=embed"
 
     const pill = (on: boolean, label: string, icon: string, click: () => void) => (
@@ -30,8 +45,8 @@ export default function CarteGoogle(props) {
     )
 
     return (
-        <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: radius, overflow: "hidden", background: "#d9d2c3" }}>
-            <iframe
+        <div ref={boxRef} style={{ position: "relative", width: "100%", height: "100%", borderRadius: radius, overflow: "hidden", background: "#d9d2c3" }}>
+            {mount ? <iframe
                 key={src}
                 title={"Carte : " + query}
                 src={src}
@@ -39,7 +54,7 @@ export default function CarteGoogle(props) {
                 referrerPolicy="no-referrer-when-downgrade"
                 style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
                 allowFullScreen
-            />
+            /> : <span style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", fontFamily: "var(--sans)", fontSize: 12, letterSpacing: "0.14em", textTransform: "uppercase", color: ink, opacity: 0.6 }}>Chargement de la carte…</span>}
             <div style={{ position: "absolute", top: 14, right: 14, display: "flex", gap: 8, zIndex: 2 }}>
                 {pill(!sat, "Plan", "🗺️", () => setSat(false))}
                 {pill(sat, "Satellite", "🛰️", () => setSat(true))}

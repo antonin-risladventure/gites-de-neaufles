@@ -143,8 +143,9 @@ export default function TabletteMurale(props: any) {
 
     // Défilement : la caméra s'approche du mur, la lumière de la fenêtre glisse.
     const { scrollYProgress } = useScroll({ target: rootRef, offset: ["start end", "end start"] })
-    const approach = useTransform(scrollYProgress, [0.12, 0.45], [0.93, 1], { clamp: true })
-    const wallScale = useTransform(scrollYProgress, [0.1, 0.5], [1.07, 1], { clamp: true })
+    // Pas de zoom lié au défilement : agrandir un gros bloc à chaque image forçait le navigateur à tout redessiner.
+    const approach = useMotionValue(1)
+    const wallScale = useMotionValue(1)
     const lightX = useTransform(scrollYProgress, [0, 1], [-70, 70])
     const glareX = useTransform(scrollYProgress, [0, 1], ["-30%", "30%"])
     const camera = useMotionValue(1)

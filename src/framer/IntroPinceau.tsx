@@ -42,6 +42,8 @@ export default function IntroPinceau(props) {
     // Décision avant le premier affichage : jouer l'intro ou non.
     useLayoutEffect(() => {
         if (!isPreview || alreadyPlayed) return
+        // Une seule fois par visite : en rechargeant ou en revenant sur l'accueil, on arrive direct sur le site.
+        try { if (sessionStorage.getItem("gdn-intro")) { alreadyPlayed = true; return } sessionStorage.setItem("gdn-intro", "1") } catch (e) {}
         const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
         alreadyPlayed = true
         if (reduce) return
@@ -98,9 +100,9 @@ export default function IntroPinceau(props) {
                 const dy = b.top + b.height / 2 - (a.top + a.height / 2)
                 setMove("translate(" + dx + "px," + dy + "px) scale(" + (b.width / a.width) + ")")
                 setPhase("move")
-            }, 3000))
-            timers.current.push(setTimeout(() => { window.dispatchEvent(new Event("gdn:intro-done")); setPhase("fade") }, 4100))
-            timers.current.push(setTimeout(finish, 4850))
+            }, 2300))
+            timers.current.push(setTimeout(() => { window.dispatchEvent(new Event("gdn:intro-done")); setPhase("fade") }, 3300))
+            timers.current.push(setTimeout(finish, 4000))
         }
         const fonts: any = (document as any).fonts
         const fallback = setTimeout(start, 900)
