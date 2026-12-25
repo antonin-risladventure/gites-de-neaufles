@@ -3,7 +3,7 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
 import IntroPinceau from "../framer/IntroPinceau"
-import HeroMot from "../components/HeroMot"
+import HeroLuxe from "../components/HeroLuxe"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
@@ -47,23 +47,20 @@ export default function Home() {
     return (
         <>
             <IntroPinceau {...C.intro} />
-            <HeroMot
-                word="Neaufles"
+            <HeroLuxe
                 photos={[
-                    withBase("/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp"),
-                    withBase("/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp"),
-                    withBase("/images/MkNl7LVe8CoLW7Q9x9En1yDo2M.webp"),
-                    withBase("/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp"),
+                    { image: withBase("/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp"), position: "50% 45%", label: "La Vallée · la piscine" },
+                    { image: withBase("/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp"), position: "50% 50%", label: "La Marnière" },
+                    { image: withBase("/images/MkNl7LVe8CoLW7Q9x9En1yDo2M.webp"), position: "50% 55%", label: "Le Grand Clos · la piscine" },
+                    { image: withBase("/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp"), position: "50% 60%", label: "La Vallée · le salon" },
                 ]}
-                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i], image: C.hero["image" + i].src }))}
-                kicker="Pays d’Ouche · Normandie"
-                caption={C.hero.captionLine1}
-                title="Gîtes de charme à"
-                accent="Neaufles‑Auvergny"
-                text="Trois maisons, trois piscines couvertes, au bout d’un chemin de campagne dans l’Eure. À 15 minutes de Center Parcs."
+                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i] }))}
+                kicker="Neaufles‑Auvergny · Normandie"
+                title="Gîtes de charme"
+                accent="en Normandie"
+                text="Trois maisons, trois piscines couvertes, au bout d’un chemin de campagne. À 1h45 de Paris."
                 ctaLabel={C.hero.ctaLabel}
                 ctaLink="#gites"
-                logo={C.photos.toit}
             />
 
             <section className="section ed-sec" id="intro">
