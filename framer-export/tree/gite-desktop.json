@@ -1,0 +1,1770 @@
+{
+ "id": "PbsGthHLW",
+ "type": "FrameNode",
+ "name": "Desktop",
+ "constraintsLocked": false,
+ "fill": "var(--token-MLzqV0YQR)",
+ "gap": "0px",
+ "height": "auto",
+ "layout": "stack",
+ "left": "0px",
+ "opacity": 1,
+ "stackAlignment": "center",
+ "stackDirection": "vertical",
+ "stackDistribution": "start",
+ "stackWrapEnabled": false,
+ "top": "0px",
+ "transition": {
+  "type": "spring",
+  "duration": "0.4s",
+  "bounce": 0.2,
+  "delay": "0s"
+ },
+ "visible": true,
+ "width": "1200px",
+ "children": [
+  {
+   "id": "uqZrwyeVv",
+   "type": "FrameNode",
+   "name": "En-tête",
+   "fill": "var(--token-MLzqV0YQR)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "48px 40px 40px 40px",
+   "paddingBottom": "40px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "48px",
+   "position": "relative",
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "MKh888o6g",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "28px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "start",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "VETHosd16",
+       "type": "FrameNode",
+       "name": "Retour",
+       "gap": "10px",
+       "height": "auto",
+       "hoverEffect": {
+        "opacity": 1,
+        "x": "-4px",
+        "y": "0px",
+        "scale": 1,
+        "rotate": "0deg",
+        "skewX": "0deg",
+        "skewY": "0deg",
+        "transition": {
+         "type": "spring",
+         "duration": "0.35s",
+         "bounce": 0.2,
+         "delay": "0s"
+        }
+       },
+       "layout": "stack",
+       "link": {
+        "href": "/#gites"
+       },
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "center",
+       "stackDirection": "horizontal",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "auto",
+       "children": [
+        {
+         "id": "hiRFd59cY",
+         "type": "IconNode",
+         "icon": "Arrow Left",
+         "height": "16px",
+         "opacity": 1,
+         "position": "relative",
+         "set": "Y7SpbVH16cWqMhj75z1M",
+         "visible": true,
+         "width": "16px",
+         "$control__P_DcoRcrY": "var(--token-xeEfHIf4V)",
+         "$control__JEeZYcamG": 1.5
+        },
+        {
+         "id": "LljUs0ILd",
+         "type": "RichTextNode",
+         "textColor": "var(--token-xeEfHIf4V)",
+         "textStylePreset": "yE4C9e_KR",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Tous les gîtes",
+         "visible": true,
+         "width": "auto"
+        }
+       ]
+      },
+      {
+       "id": "CrT8ZBWH7",
+       "type": "FrameNode",
+       "name": "Titres",
+       "gap": "0px",
+       "height": "auto",
+       "layout": "stack",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "end",
+       "stackDirection": "horizontal",
+       "stackDistribution": "space-between",
+       "stackWrapEnabled": true,
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "sXnud_Nl5",
+         "type": "FrameNode",
+         "name": "Titre",
+         "gap": "14px",
+         "height": "auto",
+         "layout": "stack",
+         "maxWidth": "760px",
+         "minWidth": "320px",
+         "opacity": 1,
+         "padding": "0px",
+         "paddingBottom": "0px",
+         "paddingLeft": "0px",
+         "paddingRight": "0px",
+         "paddingTop": "0px",
+         "position": "relative",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "ZoD2Ki26f",
+           "type": "RichTextNode",
+           "textStylePreset": "ZhpYRGFQV",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": "Gîte de charme · Neaufles‑Auvergny",
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "W2Grf9V6k",
+           "type": "RichTextNode",
+           "textColor": "var(--token-mDVgtQrwQ)",
+           "textStylePreset": "TwGYMDwj1",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "h1",
+           "text": {
+            "type": "reference",
+            "id": "sXSwrHXFx",
+            "providerId": "vFqsvKNjm"
+           },
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "KNzzcsK0_",
+           "type": "RichTextNode",
+           "textStylePreset": "ftVtfFSNY",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": {
+            "type": "reference",
+            "id": "nSIRi8hAM",
+            "providerId": "vFqsvKNjm"
+           },
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        },
+        {
+         "id": "WvKLv_ZS4",
+         "type": "ComponentInstanceNode",
+         "$componentDisplayName": "Bouton",
+         "component": "APyiCvLZp",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "visible": true,
+         "width": "auto",
+         "$control__variant": "YMjZq0xSA",
+         "$control__Pb5Dmg75i": "Demander les disponibilités",
+         "$control__Y1vgpCyXw": "/"
+        }
+       ]
+      },
+      {
+       "id": "i6Hujjabp",
+       "type": "FrameNode",
+       "name": "Photo principale",
+       "cursor": "zoom-in",
+       "fill": {
+        "type": "reference",
+        "id": "aiAyr_MX5",
+        "providerId": "vFqsvKNjm"
+       },
+       "height": "560px",
+       "hoverEffect": {
+        "opacity": 1,
+        "x": "0px",
+        "y": "0px",
+        "scale": 1.01,
+        "rotate": "0deg",
+        "skewX": "0deg",
+        "skewY": "0deg",
+        "transition": {
+         "type": "spring",
+         "duration": "0.6s",
+         "bounce": 0.2,
+         "delay": "0s"
+        }
+       },
+       "lightboxEffect": {
+        "padding": "40px",
+        "maxWidth": 800,
+        "zIndex": 10,
+        "backdrop": "rgba(15,25,0,0.92)",
+        "transition": {
+         "type": "spring",
+         "duration": "0.5s",
+         "bounce": 0.15,
+         "delay": "0s"
+        }
+       },
+       "opacity": 1,
+       "overflow": "clip",
+       "position": "relative",
+       "radius": "22px",
+       "radiusBottomLeft": "22px",
+       "radiusBottomRight": "22px",
+       "radiusTopLeft": "22px",
+       "radiusTopRight": "22px",
+       "visible": true,
+       "width": "1fr"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TQQRJKciF",
+   "type": "ComponentInstanceNode",
+   "name": "Carrousel photos du gîte",
+   "$componentDisplayName": "CarrouselGites",
+   "component": "codeFile/Hic48qi:default",
+   "elementId": "photos",
+   "height": "760px",
+   "opacity": 1,
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "visible": true,
+   "width": "100%",
+   "$control__items": [
+    {
+     "image": {
+      "src": "data:framer/asset-reference,KRpStKWbwW1kR57XfOLeuhpQM.jpg",
+      "alt": "La Vallée : piscine"
+     },
+     "gite": "La Vallée",
+     "room": "Piscine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,UgTkaAkCBYe79xcWiMX6K1fVsrM.jpg",
+      "alt": "La Vallée : piscine"
+     },
+     "gite": "La Vallée",
+     "room": "Piscine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,6obmItVCvL47osfUSGAWWS7o0Q.jpg",
+      "alt": "La Vallée : extérieur"
+     },
+     "gite": "La Vallée",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,7zGNx4DcbOgH4YKF1cVAXaBI.jpg",
+      "alt": "La Vallée : extérieur"
+     },
+     "gite": "La Vallée",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,7NDwE4sQfj1JFR2EHCQGTSz7o.jpg",
+      "alt": "La Vallée : extérieur"
+     },
+     "gite": "La Vallée",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,xOTgbhyYskMeOj9mHzux1Ai6zY.jpg",
+      "alt": "La Vallée : salon"
+     },
+     "gite": "La Vallée",
+     "room": "Salon"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,JexGjQ389Wev8Klo4BvNjIoGyGc.jpg",
+      "alt": "La Vallée : cuisine"
+     },
+     "gite": "La Vallée",
+     "room": "Cuisine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,zPmhvpBpTFzHBcXnAUyEo3To8.jpg",
+      "alt": "La Vallée : espace repas"
+     },
+     "gite": "La Vallée",
+     "room": "Espace repas"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,yMQBLZfSp9NgWtdq0jRjBCMaW0c.jpg",
+      "alt": "La Vallée : chambre 1"
+     },
+     "gite": "La Vallée",
+     "room": "Chambre 1"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,vrDgcaiwhmliSsrPNVZzYWH4GGk.jpg",
+      "alt": "La Vallée : chambre 2"
+     },
+     "gite": "La Vallée",
+     "room": "Chambre 2"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,U3StCVjSyL0FmVeNlcbwrn15c.jpg",
+      "alt": "La Vallée : chambre 3"
+     },
+     "gite": "La Vallée",
+     "room": "Chambre 3"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,CMuUiQWMyyVhhpb6a8PXraft5WA.jpg",
+      "alt": "La Vallée : chambre 3"
+     },
+     "gite": "La Vallée",
+     "room": "Chambre 3"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,jfTHT8t2yaTQ201YRLa7gEUiyg.jpg",
+      "alt": "La Vallée : salle de bain"
+     },
+     "gite": "La Vallée",
+     "room": "Salle de bain"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,hp1jSprpgqrUadMsfyO6yf3Uf7g.jpg",
+      "alt": "La Vallée : jardin"
+     },
+     "gite": "La Vallée",
+     "room": "Jardin"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,yBKxA7dMnoeRNNsSTLwaTRA7Q0.jpg",
+      "alt": "La Vallée : jardin"
+     },
+     "gite": "La Vallée",
+     "room": "Jardin"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,MkNl7LVe8CoLW7Q9x9En1yDo2M.jpg",
+      "alt": "Le Grand Clos : piscine"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Piscine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,K9pZKX5vPYBmsGH1DQJACJEaGjw.jpg",
+      "alt": "Le Grand Clos : extérieur"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,z1xTv4ShFCVlP7WRjlDXShi4ydY.jpg",
+      "alt": "Le Grand Clos : salon"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Salon"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,vQG38glQHI3TL0Ac3vSG8gtoE.jpg",
+      "alt": "Le Grand Clos : espace repas"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Espace repas"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,X7UBQbFFSteTbn2nlrdHYZ4d0k.jpg",
+      "alt": "Le Grand Clos : espace repas"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Espace repas"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,rEj81VGPfL1DnjomJjEsqBbhY.jpg",
+      "alt": "Le Grand Clos : chambre 1"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Chambre 1"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,p8KCfI3CguCln0UrtvvGKWdAI.jpg",
+      "alt": "Le Grand Clos : chambre 2"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Chambre 2"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,9RkzVCljQZwlIwojUsleX1bX1EE.jpg",
+      "alt": "Le Grand Clos : chambre 3"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Chambre 3"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,O4pxVfDUIPo5uj9khyWZncqJtpY.jpg",
+      "alt": "Le Grand Clos : chambre 4"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Chambre 4"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,meq4fM6saZdPZg9mWZTnHnGffOY.jpg",
+      "alt": "Le Grand Clos : salle de bain 1"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Salle de bain 1"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,15PRI5L4J0mixGxUTz4RTmIArlY.jpg",
+      "alt": "Le Grand Clos : salle de bain 2"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Salle de bain 2"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,3uwi31sUHRyowSjq2tQhIFEWUNA.jpg",
+      "alt": "Le Grand Clos : le gîte"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Le gîte"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,RrEX38qVTGnMgDvKBdH8WVgh0g.jpg",
+      "alt": "Le Grand Clos : le gîte"
+     },
+     "gite": "Le Grand Clos",
+     "room": "Le gîte"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,vrHkDY4r5SzAzfwfwIbQ9dLCKQ.jpg",
+      "alt": "La Marnière : piscine"
+     },
+     "gite": "La Marnière",
+     "room": "Piscine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,DGKNu9qBPmXggia0RMOlkITv7Q.jpg",
+      "alt": "La Marnière : extérieur"
+     },
+     "gite": "La Marnière",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,nOKGGsurugCYMluOPz1BuvCbQg.jpg",
+      "alt": "La Marnière : extérieur"
+     },
+     "gite": "La Marnière",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,kpXwlSNwoh2Ux33T3awpcl8m82k.jpg",
+      "alt": "La Marnière : extérieur"
+     },
+     "gite": "La Marnière",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,AEq3jYyr2Kb5TSsA6CgPgmj8QU.jpg",
+      "alt": "La Marnière : extérieur"
+     },
+     "gite": "La Marnière",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,zU5TafyVmbq7DPASG6Cl3LgSX5Q.jpg",
+      "alt": "La Marnière : extérieur"
+     },
+     "gite": "La Marnière",
+     "room": "Extérieur"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,8lMifrqLHQAFTCYnSSorWML1vTg.jpg",
+      "alt": "La Marnière : salon"
+     },
+     "gite": "La Marnière",
+     "room": "Salon"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,EgSI43O3dypqguAoWClWEfVDU2Y.jpg",
+      "alt": "La Marnière : cuisine"
+     },
+     "gite": "La Marnière",
+     "room": "Cuisine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,eruB1qpLMCYnbOHZKMchTwOF0c.jpg",
+      "alt": "La Marnière : cuisine"
+     },
+     "gite": "La Marnière",
+     "room": "Cuisine"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,9JHmMGdyGxMaKGrUFZuiZlUdfw.jpg",
+      "alt": "La Marnière : chambre 1"
+     },
+     "gite": "La Marnière",
+     "room": "Chambre 1"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,JELQfkLi8nzyeS9MMEM8KQ3Ls.jpg",
+      "alt": "La Marnière : chambre 2"
+     },
+     "gite": "La Marnière",
+     "room": "Chambre 2"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,thIWr1E24I7zFr4SyN09RlMI.jpg",
+      "alt": "La Marnière : chambre 2"
+     },
+     "gite": "La Marnière",
+     "room": "Chambre 2"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,OR5hPMFPN4UluUilFqWylrJtwaU.jpg",
+      "alt": "La Marnière : chambre 3"
+     },
+     "gite": "La Marnière",
+     "room": "Chambre 3"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,m7V74xUe3F2BL1R6v2tahBEq7YQ.jpg",
+      "alt": "La Marnière : salle de bain"
+     },
+     "gite": "La Marnière",
+     "room": "Salle de bain"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,qTmHrGoXxiw6iNS3BZRIfyvHc.jpg",
+      "alt": "La Marnière : jardin"
+     },
+     "gite": "La Marnière",
+     "room": "Jardin"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,5h8IWHj7Nxn9VojoYdJthA8VyaU.jpg",
+      "alt": "La Marnière : jardin"
+     },
+     "gite": "La Marnière",
+     "room": "Jardin"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,b6xcExyEMx6b7ZKIxgwsqkhpj64.jpg",
+      "alt": "La Marnière : le gîte"
+     },
+     "gite": "La Marnière",
+     "room": "Le gîte"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,nquhykuxS54uz06RUBge7mFZU.jpg",
+      "alt": "La Marnière : le gîte"
+     },
+     "gite": "La Marnière",
+     "room": "Le gîte"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,xkz8rRK2b6PQPvC9e21MWFGUtrw.jpg",
+      "alt": "La Marnière : le gîte"
+     },
+     "gite": "La Marnière",
+     "room": "Le gîte"
+    },
+    {
+     "image": {
+      "src": "data:framer/asset-reference,Zy4l5J3ZkQWPnWYOlXHmD7fyBM.jpg",
+      "alt": "La Marnière : le gîte"
+     },
+     "gite": "La Marnière",
+     "room": "Le gîte"
+    }
+   ],
+   "$control__gites": [
+    {
+     "name": "La Vallée",
+     "caption": "La maison cocon et sa piscine chauffée",
+     "link": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "la-vallee"
+     }
+    },
+    {
+     "name": "Le Grand Clos",
+     "caption": "La grande maison de famille et sa piscine chauffée",
+     "link": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "le-grand-clos"
+     }
+    },
+    {
+     "name": "La Marnière",
+     "caption": "La longère normande et sa piscine couverte",
+     "link": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "la-marniere"
+     }
+    }
+   ],
+   "$control__only": {
+    "type": "reference",
+    "id": "sXSwrHXFx",
+    "providerId": "vFqsvKNjm"
+   },
+   "$control__label": "Le gîte en images",
+   "$control__hint": "Glissez pour découvrir",
+   "$control__allLabel": "Tous",
+   "$control__linkLabel": "Voir le gîte",
+   "$control__bend": 0.55,
+   "$control__background": "#634543",
+   "$control__ink": "#EBE6D7",
+   "$control__accent": "#CAB88C"
+  },
+  {
+   "id": "wwm63g8Au",
+   "type": "FrameNode",
+   "name": "Le gîte",
+   "fill": "var(--token-MLzqV0YQR)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "40px 40px 96px 40px",
+   "paddingBottom": "96px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "40px",
+   "position": "relative",
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "DGzxVq4vB",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "56px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "start",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "JBaK113pa",
+       "type": "FrameNode",
+       "name": "Caractéristiques",
+       "gap": "14px",
+       "gridAlignment": "center",
+       "gridColumnCount": "auto-fill",
+       "gridColumnMinWidth": "160px",
+       "height": "auto",
+       "layout": "grid",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "ObxicvdH4",
+         "type": "FrameNode",
+         "name": "Caractéristique",
+         "fill": "var(--token-a67FGFilr)",
+         "gap": "10px",
+         "height": "1fr",
+         "hoverEffect": {
+          "opacity": 1,
+          "x": "0px",
+          "y": "-5px",
+          "scale": 1,
+          "rotate": "0deg",
+          "skewX": "0deg",
+          "skewY": "0deg",
+          "shadow": "0px 14px 30px -10px rgba(35, 61, 0, 0.20)",
+          "transition": {
+           "type": "spring",
+           "duration": "0.5s",
+           "bounce": 0.2,
+           "delay": "0s"
+          }
+         },
+         "layout": "stack",
+         "opacity": 1,
+         "padding": "24px",
+         "paddingBottom": "24px",
+         "paddingLeft": "24px",
+         "paddingRight": "24px",
+         "paddingTop": "24px",
+         "position": "relative",
+         "radius": "16px",
+         "radiusBottomLeft": "16px",
+         "radiusBottomRight": "16px",
+         "radiusTopLeft": "16px",
+         "radiusTopRight": "16px",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "Yuqu7Xz0Q",
+           "type": "IconNode",
+           "icon": "Users",
+           "height": "24px",
+           "opacity": 1,
+           "position": "relative",
+           "set": "Y7SpbVH16cWqMhj75z1M",
+           "visible": true,
+           "width": "24px",
+           "$control__P_DcoRcrY": "var(--token-xeEfHIf4V)",
+           "$control__JEeZYcamG": 1.5
+          },
+          {
+           "id": "vBJibfnW1",
+           "type": "RichTextNode",
+           "textStylePreset": "t9JUIYE9v",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": {
+            "from": {
+             "type": "reference",
+             "id": "xxwVECht6",
+             "providerId": "vFqsvKNjm"
+            },
+            "transforms": [
+             {
+              "name": "toString"
+             }
+            ]
+           },
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "dumamZB6m",
+           "type": "RichTextNode",
+           "textStylePreset": "xportZczN",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": "voyageurs",
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        },
+        {
+         "id": "eEjQmJtpS",
+         "type": "FrameNode",
+         "name": "Caractéristique",
+         "fill": "var(--token-a67FGFilr)",
+         "gap": "10px",
+         "height": "1fr",
+         "hoverEffect": {
+          "opacity": 1,
+          "x": "0px",
+          "y": "-5px",
+          "scale": 1,
+          "rotate": "0deg",
+          "skewX": "0deg",
+          "skewY": "0deg",
+          "shadow": "0px 14px 30px -10px rgba(35, 61, 0, 0.20)",
+          "transition": {
+           "type": "spring",
+           "duration": "0.5s",
+           "bounce": 0.2,
+           "delay": "0s"
+          }
+         },
+         "layout": "stack",
+         "opacity": 1,
+         "padding": "24px",
+         "paddingBottom": "24px",
+         "paddingLeft": "24px",
+         "paddingRight": "24px",
+         "paddingTop": "24px",
+         "position": "relative",
+         "radius": "16px",
+         "radiusBottomLeft": "16px",
+         "radiusBottomRight": "16px",
+         "radiusTopLeft": "16px",
+         "radiusTopRight": "16px",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "cJAl95cg4",
+           "type": "IconNode",
+           "icon": "Bed Double",
+           "height": "24px",
+           "opacity": 1,
+           "position": "relative",
+           "set": "Y7SpbVH16cWqMhj75z1M",
+           "visible": true,
+           "width": "24px",
+           "$control__P_DcoRcrY": "var(--token-xeEfHIf4V)",
+           "$control__JEeZYcamG": 1.5
+          },
+          {
+           "id": "wd06DTiOq",
+           "type": "RichTextNode",
+           "textStylePreset": "t9JUIYE9v",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": {
+            "from": {
+             "type": "reference",
+             "id": "hM6mB9fDp",
+             "providerId": "vFqsvKNjm"
+            },
+            "transforms": [
+             {
+              "name": "toString"
+             }
+            ]
+           },
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "sRHpM1pPn",
+           "type": "RichTextNode",
+           "textStylePreset": "xportZczN",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": "chambres",
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        },
+        {
+         "id": "ertkXj5PC",
+         "type": "FrameNode",
+         "name": "Caractéristique",
+         "fill": "var(--token-a67FGFilr)",
+         "gap": "10px",
+         "height": "1fr",
+         "hoverEffect": {
+          "opacity": 1,
+          "x": "0px",
+          "y": "-5px",
+          "scale": 1,
+          "rotate": "0deg",
+          "skewX": "0deg",
+          "skewY": "0deg",
+          "shadow": "0px 14px 30px -10px rgba(35, 61, 0, 0.20)",
+          "transition": {
+           "type": "spring",
+           "duration": "0.5s",
+           "bounce": 0.2,
+           "delay": "0s"
+          }
+         },
+         "layout": "stack",
+         "opacity": 1,
+         "padding": "24px",
+         "paddingBottom": "24px",
+         "paddingLeft": "24px",
+         "paddingRight": "24px",
+         "paddingTop": "24px",
+         "position": "relative",
+         "radius": "16px",
+         "radiusBottomLeft": "16px",
+         "radiusBottomRight": "16px",
+         "radiusTopLeft": "16px",
+         "radiusTopRight": "16px",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "UBugyzKbS",
+           "type": "IconNode",
+           "icon": "Bath",
+           "height": "24px",
+           "opacity": 1,
+           "position": "relative",
+           "set": "Y7SpbVH16cWqMhj75z1M",
+           "visible": true,
+           "width": "24px",
+           "$control__P_DcoRcrY": "var(--token-xeEfHIf4V)",
+           "$control__JEeZYcamG": 1.5
+          },
+          {
+           "id": "gy94u_hkW",
+           "type": "RichTextNode",
+           "textStylePreset": "t9JUIYE9v",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": {
+            "from": {
+             "type": "reference",
+             "id": "VWC3sblmZ",
+             "providerId": "vFqsvKNjm"
+            },
+            "transforms": [
+             {
+              "name": "toString"
+             }
+            ]
+           },
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "TRgGMvsR0",
+           "type": "RichTextNode",
+           "textStylePreset": "xportZczN",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": "salles de bain",
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        },
+        {
+         "id": "HgrGLRBIl",
+         "type": "FrameNode",
+         "name": "Caractéristique",
+         "fill": "var(--token-a67FGFilr)",
+         "gap": "10px",
+         "height": "1fr",
+         "hoverEffect": {
+          "opacity": 1,
+          "x": "0px",
+          "y": "-5px",
+          "scale": 1,
+          "rotate": "0deg",
+          "skewX": "0deg",
+          "skewY": "0deg",
+          "shadow": "0px 14px 30px -10px rgba(35, 61, 0, 0.20)",
+          "transition": {
+           "type": "spring",
+           "duration": "0.5s",
+           "bounce": 0.2,
+           "delay": "0s"
+          }
+         },
+         "layout": "stack",
+         "opacity": 1,
+         "padding": "24px",
+         "paddingBottom": "24px",
+         "paddingLeft": "24px",
+         "paddingRight": "24px",
+         "paddingTop": "24px",
+         "position": "relative",
+         "radius": "16px",
+         "radiusBottomLeft": "16px",
+         "radiusBottomRight": "16px",
+         "radiusTopLeft": "16px",
+         "radiusTopRight": "16px",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "QuiDgIBFF",
+           "type": "IconNode",
+           "icon": "Ruler",
+           "height": "24px",
+           "opacity": 1,
+           "position": "relative",
+           "set": "Y7SpbVH16cWqMhj75z1M",
+           "visible": true,
+           "width": "24px",
+           "$control__P_DcoRcrY": "var(--token-xeEfHIf4V)",
+           "$control__JEeZYcamG": 1.5
+          },
+          {
+           "id": "bfjxQavZU",
+           "type": "RichTextNode",
+           "textStylePreset": "t9JUIYE9v",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": {
+            "from": {
+             "type": "reference",
+             "id": "rfc9pN3EG",
+             "providerId": "vFqsvKNjm"
+            },
+            "transforms": [
+             {
+              "name": "toString"
+             }
+            ]
+           },
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "PwuTJTGiq",
+           "type": "RichTextNode",
+           "textStylePreset": "xportZczN",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": "m² habitables",
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "t_7xFahwR",
+       "type": "FrameNode",
+       "name": "Colonnes",
+       "gap": "64px",
+       "height": "auto",
+       "layout": "stack",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "start",
+       "stackDirection": "horizontal",
+       "stackDistribution": "start",
+       "stackWrapEnabled": true,
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "vCeiPc_EZ",
+         "type": "FrameNode",
+         "name": "Description",
+         "gap": "18px",
+         "height": "auto",
+         "layout": "stack",
+         "minWidth": "320px",
+         "opacity": 1,
+         "padding": "0px",
+         "paddingBottom": "0px",
+         "paddingLeft": "0px",
+         "paddingRight": "0px",
+         "paddingTop": "0px",
+         "position": "relative",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "Woz_4OMfI",
+           "type": "RichTextNode",
+           "textStylePreset": "zUGh2AaHe",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "h3",
+           "text": "Bienvenue à la maison",
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "uTZnY_d1E",
+           "type": "RichTextNode",
+           "height": "auto",
+           "opacity": 1,
+           "paragraphSpacing": 18,
+           "position": "relative",
+           "stylePresetHeading1": "pVIft3j5l",
+           "stylePresetParagraph": "ftVtfFSNY",
+           "tag": "p",
+           "text": {
+            "type": "reference",
+            "id": "UF4acLxpg",
+            "providerId": "vFqsvKNjm"
+           },
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        },
+        {
+         "id": "AlIvwNBKV",
+         "type": "FrameNode",
+         "name": "Équipements",
+         "fill": "var(--token-a67FGFilr)",
+         "gap": "16px",
+         "height": "auto",
+         "layout": "stack",
+         "maxWidth": "100%",
+         "opacity": 1,
+         "padding": "32px",
+         "paddingBottom": "32px",
+         "paddingLeft": "32px",
+         "paddingRight": "32px",
+         "paddingTop": "32px",
+         "position": "relative",
+         "radius": "20px",
+         "radiusBottomLeft": "20px",
+         "radiusBottomRight": "20px",
+         "radiusTopLeft": "20px",
+         "radiusTopRight": "20px",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "420px",
+         "children": [
+          {
+           "id": "xR6wMviQh",
+           "type": "RichTextNode",
+           "textStylePreset": "zUGh2AaHe",
+           "height": "auto",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "h3",
+           "text": "Équipements",
+           "visible": true,
+           "width": "1fr"
+          },
+          {
+           "id": "CRSltDaEo",
+           "type": "RichTextNode",
+           "height": "auto",
+           "opacity": 1,
+           "paragraphSpacing": 6,
+           "position": "relative",
+           "stylePresetHeading1": "pVIft3j5l",
+           "stylePresetParagraph": "NLYETX6dJ",
+           "tag": "p",
+           "text": {
+            "type": "reference",
+            "id": "W9AqaEJT1",
+            "providerId": "vFqsvKNjm"
+           },
+           "visible": true,
+           "width": "1fr"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kkQzVNyyH",
+   "type": "FrameNode",
+   "name": "Visite vidéo",
+   "fill": "var(--token-a67FGFilr)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "96px 40px 96px 40px",
+   "paddingBottom": "96px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "96px",
+   "position": "relative",
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "LhIdUp2tK",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "36px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "s9IM2uwHo",
+       "type": "FrameNode",
+       "name": "En-tête",
+       "gap": "16px",
+       "height": "auto",
+       "layout": "stack",
+       "maxWidth": "100%",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "center",
+       "stackDirection": "vertical",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "640px",
+       "children": [
+        {
+         "id": "znwNU_rGu",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textStylePreset": "ZhpYRGFQV",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Visite virtuelle",
+         "visible": true,
+         "width": "1fr"
+        },
+        {
+         "id": "XSgxTZd9N",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textStylePreset": "zENqPwkJo",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "h2",
+         "text": "La visite en vidéo",
+         "visible": true,
+         "width": "1fr"
+        }
+       ]
+      },
+      {
+       "id": "VEnieSL39",
+       "type": "ComponentInstanceNode",
+       "$componentDisplayName": "YouTube",
+       "component": "NEd4VmDdsxM3StIUbddO",
+       "height": "620px",
+       "opacity": 1,
+       "position": "relative",
+       "visible": {
+        "from": {
+         "type": "reference",
+         "id": "HwDJLCv50",
+         "providerId": "vFqsvKNjm"
+        },
+        "transforms": [
+         {
+          "name": "isSet"
+         }
+        ]
+       },
+       "width": "1fr",
+       "$control__url": {
+        "type": "reference",
+        "id": "HwDJLCv50",
+        "providerId": "vFqsvKNjm"
+       },
+       "$control__play": "Off",
+       "$control__shouldMute": true,
+       "$control__thumbnail": "High Quality",
+       "$control__isRed": true
+      },
+      {
+       "id": "gctuFln9F",
+       "type": "FrameNode",
+       "name": "Vidéo à venir",
+       "fill": "var(--token-BeRDJtrC6)",
+       "gap": "16px",
+       "height": "560px",
+       "layout": "stack",
+       "opacity": 1,
+       "overflow": "clip",
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "radius": "22px",
+       "radiusBottomLeft": "22px",
+       "radiusBottomRight": "22px",
+       "radiusTopLeft": "22px",
+       "radiusTopRight": "22px",
+       "stackAlignment": "center",
+       "stackDirection": "vertical",
+       "stackDistribution": "center",
+       "stackWrapEnabled": false,
+       "visible": {
+        "from": {
+         "type": "reference",
+         "id": "HwDJLCv50",
+         "providerId": "vFqsvKNjm"
+        },
+        "transforms": [
+         {
+          "name": "isSet"
+         },
+         {
+          "name": "negate"
+         }
+        ]
+       },
+       "width": "1fr",
+       "children": [
+        {
+         "id": "w5Pxrx3te",
+         "type": "FrameNode",
+         "name": "Image",
+         "bottom": "0px",
+         "constraintsLocked": false,
+         "fill": {
+          "type": "reference",
+          "id": "aiAyr_MX5",
+          "providerId": "vFqsvKNjm"
+         },
+         "height": "100px",
+         "left": "0px",
+         "opacity": 0.45,
+         "position": "absolute",
+         "top": "0px",
+         "visible": true,
+         "width": "100%"
+        },
+        {
+         "id": "Yaw7DdUwk",
+         "type": "FrameNode",
+         "name": "Lecture",
+         "fill": "rgba(235, 230, 215,0.94)",
+         "gap": "0px",
+         "height": "84px",
+         "layout": "stack",
+         "loopEffect": {
+          "repeatType": "mirror",
+          "repeatDelay": "0s",
+          "pauseOffscreen": true,
+          "opacity": 1,
+          "x": 0,
+          "y": 0,
+          "scale": 1.06,
+          "rotate": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "skewX": 0,
+          "skewY": 0,
+          "transition": {
+           "type": "tween",
+           "ease": [
+            0.44,
+            0,
+            0.56,
+            1
+           ],
+           "duration": "1.4s",
+           "delay": "0s"
+          }
+         },
+         "opacity": 1,
+         "padding": "0px",
+         "paddingBottom": "0px",
+         "paddingLeft": "0px",
+         "paddingRight": "0px",
+         "paddingTop": "0px",
+         "position": "relative",
+         "radius": "999px",
+         "radiusBottomLeft": "999px",
+         "radiusBottomRight": "999px",
+         "radiusTopLeft": "999px",
+         "radiusTopRight": "999px",
+         "stackAlignment": "center",
+         "stackDirection": "horizontal",
+         "stackDistribution": "center",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "84px",
+         "zIndex": 1,
+         "children": [
+          {
+           "id": "Ibx2aXuwd",
+           "type": "IconNode",
+           "icon": "Play",
+           "height": "28px",
+           "opacity": 1,
+           "position": "relative",
+           "set": "Y7SpbVH16cWqMhj75z1M",
+           "visible": true,
+           "width": "28px",
+           "$control__P_DcoRcrY": "var(--token-mDVgtQrwQ)",
+           "$control__JEeZYcamG": 1.5
+          }
+         ]
+        },
+        {
+         "id": "p_MuGyGL7",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textColor": "var(--token-MLzqV0YQR)",
+         "textStylePreset": "yE4C9e_KR",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Visite vidéo bientôt disponible",
+         "visible": true,
+         "width": "auto",
+         "zIndex": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuEefxZDE",
+   "type": "FrameNode",
+   "name": "Réserver",
+   "fill": "var(--token-BeRDJtrC6)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "96px 40px 96px 40px",
+   "paddingBottom": "96px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "96px",
+   "position": "relative",
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "D8gJ9Qr2Z",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "24px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "hD6ETQAT_",
+       "type": "RichTextNode",
+       "textAlignment": "center",
+       "textColor": "var(--token-GBKswapTP)",
+       "textStylePreset": "ZhpYRGFQV",
+       "height": "auto",
+       "opacity": 1,
+       "position": "relative",
+       "tag": "p",
+       "text": "Réservation",
+       "visible": true,
+       "width": "1fr"
+      },
+      {
+       "id": "hUVagZluh",
+       "type": "RichTextNode",
+       "textAlignment": "center",
+       "textColor": "var(--token-MLzqV0YQR)",
+       "textStylePreset": "zENqPwkJo",
+       "height": "auto",
+       "maxWidth": "760px",
+       "opacity": 1,
+       "position": "relative",
+       "tag": "h2",
+       "text": {
+        "from": {
+         "type": "reference",
+         "id": "sXSwrHXFx",
+         "providerId": "vFqsvKNjm"
+        },
+        "transforms": [
+         {
+          "name": "prefix",
+          "value": "Envie de séjourner au gîte "
+         },
+         {
+          "name": "suffix",
+          "value": " ?"
+         }
+        ]
+       },
+       "textWrap": "balance",
+       "visible": true,
+       "width": "1fr"
+      },
+      {
+       "id": "aIm4bX4bH",
+       "type": "RichTextNode",
+       "textAlignment": "center",
+       "textColor": "rgba(235, 230, 215, 0.8)",
+       "textStylePreset": "NLYETX6dJ",
+       "height": "auto",
+       "maxWidth": "560px",
+       "opacity": 1,
+       "position": "relative",
+       "tag": "p",
+       "text": "Indiquez‑nous vos dates et le nombre de voyageurs, nous revenons vers vous rapidement avec les disponibilités et le tarif.",
+       "visible": true,
+       "width": "1fr"
+      },
+      {
+       "id": "J3zweK4oA",
+       "type": "FrameNode",
+       "name": "Boutons",
+       "gap": "14px",
+       "height": "auto",
+       "layout": "stack",
+       "opacity": 1,
+       "padding": "8px 0px 0px 0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "8px",
+       "position": "relative",
+       "stackAlignment": "center",
+       "stackDirection": "horizontal",
+       "stackDistribution": "center",
+       "stackWrapEnabled": true,
+       "visible": true,
+       "width": "auto",
+       "children": [
+        {
+         "id": "B70M7RPqp",
+         "type": "ComponentInstanceNode",
+         "$componentDisplayName": "Bouton",
+         "component": "APyiCvLZp",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "visible": true,
+         "width": "auto",
+         "$control__variant": "sX91ckXd9",
+         "$control__Pb5Dmg75i": "Demander les disponibilités",
+         "$control__Y1vgpCyXw": "/"
+        },
+        {
+         "id": "YVdnRqWRM",
+         "type": "ComponentInstanceNode",
+         "$componentDisplayName": "Bouton",
+         "component": "APyiCvLZp",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "visible": {
+          "from": {
+           "type": "reference",
+           "id": "JNPOBVdx3",
+           "providerId": "vFqsvKNjm"
+          },
+          "transforms": [
+           {
+            "name": "isSet"
+           }
+          ]
+         },
+         "width": "auto",
+         "$control__variant": "sX91ckXd9",
+         "$control__Pb5Dmg75i": "Réserver en ligne",
+         "$control__Y1vgpCyXw": {
+          "type": "reference",
+          "id": "JNPOBVdx3",
+          "providerId": "vFqsvKNjm"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

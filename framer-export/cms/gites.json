@@ -1,0 +1,997 @@
+{
+ "id": "PuxAdwFPp",
+ "type": "CollectionNode",
+ "name": "Gîtes",
+ "variables": [
+  {
+   "id": "sXSwrHXFx",
+   "initialValue": "",
+   "name": "Nom",
+   "type": "string"
+  },
+  {
+   "id": "N5u2YMw_R",
+   "associatedStringVariable": "sXSwrHXFx",
+   "initialValue": "",
+   "name": "Slug",
+   "type": "slug"
+  },
+  {
+   "id": "nSIRi8hAM",
+   "initialValue": "",
+   "name": "Accroche",
+   "type": "string"
+  },
+  {
+   "id": "aiAyr_MX5",
+   "name": "Photo principale",
+   "type": "image"
+  },
+  {
+   "id": "YclRukiOt",
+   "initialValue": [],
+   "itemVariables": [
+    {
+     "id": "PPNKQh0kx",
+     "name": "Photo",
+     "type": "image"
+    }
+   ],
+   "name": "Galerie",
+   "type": "array"
+  },
+  {
+   "id": "xxwVECht6",
+   "initialValue": 0,
+   "name": "Voyageurs",
+   "type": "number"
+  },
+  {
+   "id": "hM6mB9fDp",
+   "initialValue": 0,
+   "name": "Chambres",
+   "type": "number"
+  },
+  {
+   "id": "VWC3sblmZ",
+   "initialValue": 0,
+   "name": "Salles de bain",
+   "type": "number"
+  },
+  {
+   "id": "rfc9pN3EG",
+   "initialValue": 0,
+   "name": "Surface (m²)",
+   "type": "number"
+  },
+  {
+   "id": "UF4acLxpg",
+   "name": "Description",
+   "type": "richtext",
+   "initialValue": ""
+  },
+  {
+   "id": "W9AqaEJT1",
+   "name": "Équipements",
+   "type": "richtext",
+   "initialValue": ""
+  },
+  {
+   "id": "HwDJLCv50",
+   "initialValue": "",
+   "name": "Vidéo (lien YouTube)",
+   "type": "string"
+  },
+  {
+   "id": "JNPOBVdx3",
+   "name": "Lien de réservation",
+   "type": "link"
+  },
+  {
+   "id": "LRFXwD3jz",
+   "initialValue": 0,
+   "name": "Ordre",
+   "type": "number"
+  }
+ ],
+ "visible": false,
+ "children": [
+  {
+   "id": "e09WcmzDt",
+   "type": "CollectionItemNode",
+   "visible": false,
+   "$control__sXSwrHXFx": "La Vallée",
+   "$control__N5u2YMw_R": "la-vallee",
+   "$control__nSIRi8hAM": "La maison cocon et sa piscine chauffée",
+   "$control__aiAyr_MX5": {
+    "src": "data:framer/asset-reference,Y3guzdj7Ij2o6VYV6aQ1PEXY.jpg?originalFilename=a7595c33-75fe-4c8c-b458-fad4c02e961c.jpg&width=1920&height=2560",
+    "alt": "Le gîte La Vallée à Neaufles-Auvergny"
+   },
+   "$control__YclRukiOt": [
+    {
+     "src": "data:framer/asset-reference,ysi71tjxacnlR7UTXdCfu6FH50.jpg?originalFilename=64e447e8-ec31-402c-b658-33fae87191ac.jpg&width=1920&height=2469",
+     "alt": "La Vallée, photo 2"
+    },
+    {
+     "src": "data:framer/asset-reference,CcjLOBkZUUZXsEU7H9Hlp34ro.jpg?originalFilename=5c75e107-9672-4f18-90dc-cebb90b8fe7b.jpg&width=1920&height=2561",
+     "alt": "La Vallée, photo 3"
+    },
+    {
+     "src": "data:framer/asset-reference,gl174lzZ3QPenBUQkLNcfNabVtA.jpg?originalFilename=be77ee7d-304d-41d1-9451-a6e2c054bbaf.jpg&width=1920&height=2560",
+     "alt": "La Vallée, photo 4"
+    },
+    {
+     "src": "data:framer/asset-reference,pyrsdNluL4XHjf1IHmx7kgFYnRQ.jpg?originalFilename=ceb08fa6-5c56-4d17-b84c-f36c05a537c0.jpg&width=1920&height=2561",
+     "alt": "La Vallée, photo 5"
+    }
+   ],
+   "$control__xxwVECht6": 6,
+   "$control__hM6mB9fDp": 3,
+   "$control__VWC3sblmZ": 2,
+   "$control__rfc9pN3EG": 85,
+   "$control__UF4acLxpg": [
+    {
+     "id": "v:e09WcmzDt/UF4acLxpg:n0",
+     "type": "TextBlock",
+     "tag": "p",
+     "children": [
+      {
+       "id": "v:e09WcmzDt/UF4acLxpg:n1",
+       "type": "TextRun",
+       "text": "La Vallée est une maison chaleureuse et calme, pensée pour se retrouver en famille ou entre amis. Son atout : une piscine couverte et chauffée qui donne directement sur le séjour, pour se baigner en toute saison.",
+       "bold": false,
+       "italic": false,
+       "inlineCode": false,
+       "highlight": false
+      }
+     ]
+    },
+    {
+     "id": "v:e09WcmzDt/UF4acLxpg:n2",
+     "type": "TextBlock",
+     "tag": "p",
+     "children": [
+      {
+       "id": "v:e09WcmzDt/UF4acLxpg:n3",
+       "type": "TextRun",
+       "text": "Dans le jardin clos, une dépendance indépendante abrite la troisième chambre, avec lit double et salle de bain privative, idéale pour plus d’intimité. La maison accueille jusqu’à six voyageurs.",
+       "bold": false,
+       "italic": false,
+       "inlineCode": false,
+       "highlight": false
+      }
+     ]
+    }
+   ],
+   "$control__W9AqaEJT1": [
+    {
+     "id": "v:e09WcmzDt/W9AqaEJT1:n0",
+     "type": "TextBulletList",
+     "children": [
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n1",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n2",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n3",
+           "type": "TextRun",
+           "text": "Piscine intérieure privée et chauffée, ouverte toute l’année",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n4",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n5",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n6",
+           "type": "TextRun",
+           "text": "Jardin clos",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n7",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n8",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n9",
+           "type": "TextRun",
+           "text": "Dépendance avec chambre et salle de bain privative",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n10",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n11",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n12",
+           "type": "TextRun",
+           "text": "Cuisine équipée",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n13",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n14",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n15",
+           "type": "TextRun",
+           "text": "Lave-linge",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n16",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n17",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n18",
+           "type": "TextRun",
+           "text": "Wifi",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n19",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n20",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n21",
+           "type": "TextRun",
+           "text": "Télévision",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n22",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n23",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n24",
+           "type": "TextRun",
+           "text": "Lit parapluie",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n25",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n26",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n27",
+           "type": "TextRun",
+           "text": "Draps et serviettes fournis",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:e09WcmzDt/W9AqaEJT1:n28",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:e09WcmzDt/W9AqaEJT1:n29",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:e09WcmzDt/W9AqaEJT1:n30",
+           "type": "TextRun",
+           "text": "Parking gratuit sur place",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "$control__HwDJLCv50": "",
+   "$control__JNPOBVdx3": "https://www.airbnb.fr/rooms/54159666",
+   "$control__LRFXwD3jz": 1
+  },
+  {
+   "id": "koATJhsCV",
+   "type": "CollectionItemNode",
+   "visible": false,
+   "$control__sXSwrHXFx": "Le Grand Clos",
+   "$control__N5u2YMw_R": "le-grand-clos",
+   "$control__nSIRi8hAM": "La grande maison de famille et sa piscine chauffée",
+   "$control__aiAyr_MX5": {
+    "src": "data:framer/asset-reference,obHpxKHiyD2uYtYmFAPgTYZWY.jpg?originalFilename=dc16d1b4-7aa3-4ae4-8314-4d5ccc64cd6b.jpg&width=1920&height=2560",
+    "alt": "Le gîte Le Grand Clos à Neaufles-Auvergny"
+   },
+   "$control__YclRukiOt": [
+    {
+     "src": "data:framer/asset-reference,Lc5ypDPaUoRNDhPDiTyT7vePWeI.jpg?originalFilename=339fd8bf-e839-4449-8b21-72c729d7a9a7.jpg&width=1920&height=2560",
+     "alt": "Le Grand Clos, photo 2"
+    },
+    {
+     "src": "data:framer/asset-reference,wsQNWQPZcFrOYbuL3Pmd2NjYN08.jpg?originalFilename=d59ccabc-5f41-4199-93ed-17d4cdc86646.jpg&width=1920&height=2560",
+     "alt": "Le Grand Clos, photo 3"
+    },
+    {
+     "src": "data:framer/asset-reference,LSZ0DEQmchFHmzoyJ7AOPOdxw.jpg?originalFilename=2271961d-53ae-4e23-b4b4-ae3968901c83.jpg&width=1920&height=2560",
+     "alt": "Le Grand Clos, photo 4"
+    },
+    {
+     "src": "data:framer/asset-reference,9ORdWlwSRMY7lYdombzw16sQjo.jpg?originalFilename=2ce6e171-6814-4783-b9ce-7f86e1326246.jpg&width=1920&height=2560",
+     "alt": "Le Grand Clos, photo 5"
+    }
+   ],
+   "$control__xxwVECht6": 12,
+   "$control__hM6mB9fDp": 4,
+   "$control__VWC3sblmZ": 3,
+   "$control__rfc9pN3EG": 160,
+   "$control__UF4acLxpg": [
+    {
+     "id": "v:koATJhsCV/UF4acLxpg:n0",
+     "type": "TextBlock",
+     "tag": "p",
+     "children": [
+      {
+       "id": "v:koATJhsCV/UF4acLxpg:n1",
+       "type": "TextRun",
+       "text": "Le Grand Clos est la maison des grandes tablées. Elle accueille jusqu’à douze voyageurs dans quatre chambres, avec une piscine couverte et chauffée qui donne sur le séjour et se profite en toute saison.",
+       "bold": false,
+       "italic": false,
+       "inlineCode": false,
+       "highlight": false
+      }
+     ]
+    },
+    {
+     "id": "v:koATJhsCV/UF4acLxpg:n2",
+     "type": "TextBlock",
+     "tag": "p",
+     "children": [
+      {
+       "id": "v:koATJhsCV/UF4acLxpg:n3",
+       "type": "TextRun",
+       "text": "Dans le jardin clos, une dépendance indépendante abrite la quatrième chambre, avec lit double et salle de bain privative. Parfait pour les familles nombreuses, les cousinades et les week-ends entre amis.",
+       "bold": false,
+       "italic": false,
+       "inlineCode": false,
+       "highlight": false
+      }
+     ]
+    }
+   ],
+   "$control__W9AqaEJT1": [
+    {
+     "id": "v:koATJhsCV/W9AqaEJT1:n0",
+     "type": "TextBulletList",
+     "children": [
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n1",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n2",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n3",
+           "type": "TextRun",
+           "text": "Piscine intérieure privée et chauffée, avec bâche, ouverte toute l’année",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n4",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n5",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n6",
+           "type": "TextRun",
+           "text": "Jardin clos",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n7",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n8",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n9",
+           "type": "TextRun",
+           "text": "Dépendance avec chambre et salle de bain privative",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n10",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n11",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n12",
+           "type": "TextRun",
+           "text": "Climatisation",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n13",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n14",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n15",
+           "type": "TextRun",
+           "text": "Cuisine équipée",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n16",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n17",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n18",
+           "type": "TextRun",
+           "text": "Lave-linge",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n19",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n20",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n21",
+           "type": "TextRun",
+           "text": "Wifi",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n22",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n23",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n24",
+           "type": "TextRun",
+           "text": "Télévision",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n25",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n26",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n27",
+           "type": "TextRun",
+           "text": "Draps et serviettes fournis",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:koATJhsCV/W9AqaEJT1:n28",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:koATJhsCV/W9AqaEJT1:n29",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:koATJhsCV/W9AqaEJT1:n30",
+           "type": "TextRun",
+           "text": "Parking gratuit sur place",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "$control__HwDJLCv50": "",
+   "$control__JNPOBVdx3": "https://www.airbnb.fr/rooms/1769765681364099890",
+   "$control__LRFXwD3jz": 2
+  },
+  {
+   "id": "rSo4HjFn2",
+   "type": "CollectionItemNode",
+   "visible": false,
+   "$control__sXSwrHXFx": "La Marnière",
+   "$control__N5u2YMw_R": "la-marniere",
+   "$control__nSIRi8hAM": "La longère normande et sa piscine couverte",
+   "$control__aiAyr_MX5": {
+    "src": "data:framer/asset-reference,iBy8XfNZUUxXbZro2zgGB6t87yQ.jpg?originalFilename=72a84bb7-d95e-4345-b331-19fcba0e75d6.jpg&width=1920&height=1440",
+    "alt": "Le gîte La Marnière à Neaufles-Auvergny"
+   },
+   "$control__YclRukiOt": [
+    {
+     "src": "data:framer/asset-reference,MpExWhDtkKFB3xNFa0lJmi2wQ.jpg?originalFilename=fd768d9c-0307-49d7-84d1-c206b344ca79.jpg&width=1920&height=933",
+     "alt": "La Marnière, photo 2"
+    },
+    {
+     "src": "data:framer/asset-reference,fjvUoyIOm8BycLN4cPEQuHHb8M.jpg?originalFilename=ebed97b1-b1d1-4870-a13d-53cc658770bf.jpg&width=1920&height=2560",
+     "alt": "La Marnière, photo 3"
+    },
+    {
+     "src": "data:framer/asset-reference,vuLglAbzcu1eDryuLqpGqTTI8.jpg?originalFilename=463bca12-c3b3-4866-aa4d-07bb22218993.jpg&width=1920&height=2560",
+     "alt": "La Marnière, photo 4"
+    },
+    {
+     "src": "data:framer/asset-reference,fokzsKQs9XHO9Fva5QOvoOt7rM.jpg?originalFilename=5b9d7a22-0ce3-443d-9907-1ee2fa23ecdc.jpg&width=1920&height=1998",
+     "alt": "La Marnière, photo 5"
+    }
+   ],
+   "$control__xxwVECht6": 6,
+   "$control__hM6mB9fDp": 3,
+   "$control__VWC3sblmZ": 2,
+   "$control__rfc9pN3EG": 110,
+   "$control__UF4acLxpg": [
+    {
+     "id": "v:rSo4HjFn2/UF4acLxpg:n0",
+     "type": "TextBlock",
+     "tag": "p",
+     "children": [
+      {
+       "id": "v:rSo4HjFn2/UF4acLxpg:n1",
+       "type": "TextRun",
+       "text": "La Marnière est une longère normande de caractère pour six voyageurs. Au rez-de-chaussée : salle à manger, salon, cuisine, deux salles de bain et buanderie. À l’étage : trois chambres, dont une en enfilade.",
+       "bold": false,
+       "italic": false,
+       "inlineCode": false,
+       "highlight": false
+      }
+     ]
+    },
+    {
+     "id": "v:rSo4HjFn2/UF4acLxpg:n2",
+     "type": "TextBlock",
+     "tag": "p",
+     "children": [
+      {
+       "id": "v:rSo4HjFn2/UF4acLxpg:n3",
+       "type": "TextRun",
+       "text": "Côté détente, une piscine couverte chauffée selon la saison, un barbecue et un terrain de boules dans le jardin clos. Le linge de maison n’est pas fourni.",
+       "bold": false,
+       "italic": false,
+       "inlineCode": false,
+       "highlight": false
+      }
+     ]
+    }
+   ],
+   "$control__W9AqaEJT1": [
+    {
+     "id": "v:rSo4HjFn2/W9AqaEJT1:n0",
+     "type": "TextBulletList",
+     "children": [
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n1",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n2",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n3",
+           "type": "TextRun",
+           "text": "Piscine intérieure privée, chauffée selon la saison",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n4",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n5",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n6",
+           "type": "TextRun",
+           "text": "Jardin clos avec vue sur la cour et le jardin",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n7",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n8",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n9",
+           "type": "TextRun",
+           "text": "Barbecue",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n10",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n11",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n12",
+           "type": "TextRun",
+           "text": "Terrain de boules",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n13",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n14",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n15",
+           "type": "TextRun",
+           "text": "Cuisine équipée",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n16",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n17",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n18",
+           "type": "TextRun",
+           "text": "Buanderie",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n19",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n20",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n21",
+           "type": "TextRun",
+           "text": "Espace de travail",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n22",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n23",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n24",
+           "type": "TextRun",
+           "text": "Wifi",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n25",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n26",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n27",
+           "type": "TextRun",
+           "text": "Télévision",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "v:rSo4HjFn2/W9AqaEJT1:n28",
+       "type": "TextListItem",
+       "children": [
+        {
+         "id": "v:rSo4HjFn2/W9AqaEJT1:n29",
+         "type": "TextBlock",
+         "tag": "p",
+         "children": [
+          {
+           "id": "v:rSo4HjFn2/W9AqaEJT1:n30",
+           "type": "TextRun",
+           "text": "Parking gratuit sur place",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false,
+           "highlight": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "$control__HwDJLCv50": "",
+   "$control__JNPOBVdx3": "https://www.airbnb.fr/rooms/35434478",
+   "$control__LRFXwD3jz": 3
+  }
+ ]
+}

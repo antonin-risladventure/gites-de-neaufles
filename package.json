@@ -1,0 +1,26 @@
+{
+  "name": "gites-de-neaufles",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 5181",
+    "images": "python3 -I scripts/download-images.py",
+    "content": "python3 -I scripts/build-content.py",
+    "deploy": "BASE=/gites-de-neaufles/ npm run build && sh scripts/deploy.sh"
+  },
+  "dependencies": {
+    "framer-motion": "^11.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}

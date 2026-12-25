@@ -1,0 +1,571 @@
+{
+ "ZhpYRGFQV": {
+  "id": "ZhpYRGFQV",
+  "type": "TextStylePresetNode",
+  "name": "Surtitre",
+  "breakpoint": {
+   "default": {
+    "minWidth": "0px",
+    "fontSize": "12px",
+    "letterSpacing": "0.3em",
+    "lineHeight": "1.4em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Montserrat",
+  "fontSize": "12px",
+  "fontStyle": "normal",
+  "fontWeight": 500,
+  "letterSpacing": "0.3em",
+  "lineHeight": "1.4em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-xeEfHIf4V)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "uppercase",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "zENqPwkJo": {
+  "id": "zENqPwkJo",
+  "type": "TextStylePresetNode",
+  "name": "Titre section",
+  "breakpoint": {
+   "default": {
+    "minWidth": "1200px",
+    "fontSize": "56px",
+    "letterSpacing": "-0.01em",
+    "lineHeight": "1.06em",
+    "paragraphSpacing": "20px"
+   },
+   "large": {
+    "minWidth": "810px",
+    "fontSize": "48px",
+    "letterSpacing": "-0.01em",
+    "lineHeight": "1.06em",
+    "paragraphSpacing": "20px"
+   },
+   "medium": {
+    "minWidth": "640px",
+    "fontSize": "42px",
+    "letterSpacing": "-0.01em",
+    "lineHeight": "1.06em",
+    "paragraphSpacing": "20px"
+   },
+   "small": {
+    "minWidth": "540px",
+    "fontSize": "38px",
+    "letterSpacing": "-0.01em",
+    "lineHeight": "1.06em",
+    "paragraphSpacing": "20px"
+   },
+   "extraSmall": {
+    "minWidth": "0px",
+    "fontSize": "36px",
+    "letterSpacing": "-0.01em",
+    "lineHeight": "1.06em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Cormorant Garamond",
+  "fontSize": 56,
+  "fontStyle": "normal",
+  "fontWeight": 500,
+  "letterSpacing": "-0.01em",
+  "lineHeight": "1.06em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-mDVgtQrwQ)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "h2",
+  "visible": false
+ },
+ "ftVtfFSNY": {
+  "id": "ftVtfFSNY",
+  "type": "TextStylePresetNode",
+  "name": "Texte grand",
+  "breakpoint": {
+   "default": {
+    "minWidth": "1200px",
+    "fontSize": "18px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.7em",
+    "paragraphSpacing": "20px"
+   },
+   "large": {
+    "minWidth": "810px",
+    "fontSize": "18px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.7em",
+    "paragraphSpacing": "20px"
+   },
+   "medium": {
+    "minWidth": "640px",
+    "fontSize": "17px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.7em",
+    "paragraphSpacing": "20px"
+   },
+   "small": {
+    "minWidth": "540px",
+    "fontSize": "17px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.7em",
+    "paragraphSpacing": "20px"
+   },
+   "extraSmall": {
+    "minWidth": "0px",
+    "fontSize": "16px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.7em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Montserrat",
+  "fontSize": 18,
+  "fontStyle": "normal",
+  "fontWeight": 400,
+  "letterSpacing": "0em",
+  "lineHeight": "1.7em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-vch7_Bb50)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "t9JUIYE9v": {
+  "id": "t9JUIYE9v",
+  "type": "TextStylePresetNode",
+  "name": "Chiffre",
+  "breakpoint": {
+   "default": {
+    "minWidth": "1200px",
+    "fontSize": "52px",
+    "letterSpacing": "0em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   },
+   "large": {
+    "minWidth": "810px",
+    "fontSize": "48px",
+    "letterSpacing": "0em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   },
+   "medium": {
+    "minWidth": "640px",
+    "fontSize": "44px",
+    "letterSpacing": "0em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   },
+   "small": {
+    "minWidth": "540px",
+    "fontSize": "40px",
+    "letterSpacing": "0em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   },
+   "extraSmall": {
+    "minWidth": "0px",
+    "fontSize": "40px",
+    "letterSpacing": "0em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Cormorant Garamond",
+  "fontSize": 52,
+  "fontStyle": "normal",
+  "fontWeight": 500,
+  "letterSpacing": "0em",
+  "lineHeight": "1em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-mDVgtQrwQ)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "xportZczN": {
+  "id": "xportZczN",
+  "type": "TextStylePresetNode",
+  "name": "Petit texte",
+  "breakpoint": {
+   "default": {
+    "minWidth": "0px",
+    "fontSize": "13px",
+    "letterSpacing": "0.01em",
+    "lineHeight": "1.5em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Montserrat",
+  "fontSize": "13px",
+  "fontStyle": "normal",
+  "fontWeight": 400,
+  "letterSpacing": "0.01em",
+  "lineHeight": "1.5em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-vch7_Bb50)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "NLYETX6dJ": {
+  "id": "NLYETX6dJ",
+  "type": "TextStylePresetNode",
+  "name": "Texte",
+  "breakpoint": {
+   "default": {
+    "minWidth": "0px",
+    "fontSize": "16px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.7em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Montserrat",
+  "fontSize": "16px",
+  "fontStyle": "normal",
+  "fontWeight": 400,
+  "letterSpacing": "0em",
+  "lineHeight": "1.7em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-vch7_Bb50)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "RYorM18M5": {
+  "id": "RYorM18M5",
+  "type": "TextStylePresetNode",
+  "name": "Marque",
+  "breakpoint": {
+   "default": {
+    "minWidth": "0px",
+    "fontSize": "17px",
+    "letterSpacing": "0.14em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Marcellus",
+  "fontSize": "17px",
+  "fontStyle": "normal",
+  "fontWeight": 400,
+  "letterSpacing": "0.14em",
+  "lineHeight": "1em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-MLzqV0YQR)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "uppercase",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "yE4C9e_KR": {
+  "id": "yE4C9e_KR",
+  "type": "TextStylePresetNode",
+  "name": "Libellé bouton",
+  "breakpoint": {
+   "default": {
+    "minWidth": "0px",
+    "fontSize": "12px",
+    "letterSpacing": "0.16em",
+    "lineHeight": "1em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Montserrat",
+  "fontSize": "12px",
+  "fontStyle": "normal",
+  "fontWeight": 600,
+  "letterSpacing": "0.16em",
+  "lineHeight": "1em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-BeRDJtrC6)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "uppercase",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "zUGh2AaHe": {
+  "id": "zUGh2AaHe",
+  "type": "TextStylePresetNode",
+  "name": "Titre carte",
+  "breakpoint": {
+   "default": {
+    "minWidth": "1200px",
+    "fontSize": "32px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.1em",
+    "paragraphSpacing": "20px"
+   },
+   "large": {
+    "minWidth": "810px",
+    "fontSize": "30px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.1em",
+    "paragraphSpacing": "20px"
+   },
+   "medium": {
+    "minWidth": "640px",
+    "fontSize": "28px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.1em",
+    "paragraphSpacing": "20px"
+   },
+   "small": {
+    "minWidth": "540px",
+    "fontSize": "28px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.1em",
+    "paragraphSpacing": "20px"
+   },
+   "extraSmall": {
+    "minWidth": "0px",
+    "fontSize": "26px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.1em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Cormorant Garamond",
+  "fontSize": 32,
+  "fontStyle": "normal",
+  "fontWeight": 500,
+  "letterSpacing": "0em",
+  "lineHeight": "1.1em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-mDVgtQrwQ)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "h3",
+  "visible": false
+ },
+ "ST4jP27Vp": {
+  "id": "ST4jP27Vp",
+  "type": "TextStylePresetNode",
+  "name": "Citation",
+  "breakpoint": {
+   "default": {
+    "minWidth": "1200px",
+    "fontSize": "46px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.2em",
+    "paragraphSpacing": "20px"
+   },
+   "large": {
+    "minWidth": "810px",
+    "fontSize": "40px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.2em",
+    "paragraphSpacing": "20px"
+   },
+   "medium": {
+    "minWidth": "640px",
+    "fontSize": "34px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.2em",
+    "paragraphSpacing": "20px"
+   },
+   "small": {
+    "minWidth": "540px",
+    "fontSize": "30px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.2em",
+    "paragraphSpacing": "20px"
+   },
+   "extraSmall": {
+    "minWidth": "0px",
+    "fontSize": "28px",
+    "letterSpacing": "0em",
+    "lineHeight": "1.2em",
+    "paragraphSpacing": "20px"
+   }
+  },
+  "fontName": "Cormorant Garamond",
+  "fontSize": 46,
+  "fontStyle": "italic",
+  "fontWeight": 500,
+  "letterSpacing": "0em",
+  "lineHeight": "1.2em",
+  "openTypeFontFeatures": {
+   "blwf": "on",
+   "cv03": "on",
+   "cv04": "on",
+   "cv09": "on",
+   "cv11": "on"
+  },
+  "textAlignment": "start",
+  "textColor": "var(--token-MLzqV0YQR)",
+  "textDecoration": "none",
+  "textStrokeColor": "initial",
+  "textStrokeWidth": "initial",
+  "textTransform": "none",
+  "paragraphSpacing": 20,
+  "tag": "p",
+  "visible": false
+ },
+ "OqZCnVM8l": {
+  "id": "OqZCnVM8l",
+  "type": "LinkStylePresetNode",
+  "name": "Lien texte",
+  "link": {
+   "textColor": "var(--token-xeEfHIf4V)",
+   "textDecoration": "underline",
+   "hover": {
+    "textColor": "var(--token-mDVgtQrwQ)"
+   },
+   "current": {
+    "textColor": "var(--token-xeEfHIf4V)"
+   },
+   "transition": {
+    "type": "tween",
+    "ease": [
+     0.44,
+     0,
+     0.56,
+     1
+    ],
+    "duration": "0.25s",
+    "delay": "0s"
+   }
+  },
+  "visible": false
+ },
+ "GU9vjJGw6": {
+  "id": "GU9vjJGw6",
+  "type": "ColorStyleTokenNode",
+  "name": "Beige Shakespeare (cartes)",
+  "light": "#CAB88C",
+  "visible": false
+ },
+ "GBKswapTP": {
+  "id": "GBKswapTP",
+  "type": "ColorStyleTokenNode",
+  "name": "Beige sur fond brun",
+  "light": "#DBCFB2",
+  "visible": false
+ },
+ "mDVgtQrwQ": {
+  "id": "mDVgtQrwQ",
+  "type": "ColorStyleTokenNode",
+  "name": "Brun Townsend (titres)",
+  "light": "#634543",
+  "visible": false
+ },
+ "BeRDJtrC6": {
+  "id": "BeRDJtrC6",
+  "type": "ColorStyleTokenNode",
+  "name": "Brun Townsend",
+  "light": "#634543",
+  "visible": false
+ },
+ "MLzqV0YQR": {
+  "id": "MLzqV0YQR",
+  "type": "ColorStyleTokenNode",
+  "name": "Blanc White Down",
+  "light": "#EBE6D7",
+  "visible": false
+ },
+ "a67FGFilr": {
+  "id": "a67FGFilr",
+  "type": "ColorStyleTokenNode",
+  "name": "Beige pâle",
+  "light": "#DBCFB2",
+  "visible": false
+ }
+}

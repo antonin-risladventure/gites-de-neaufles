@@ -1,0 +1,2964 @@
+{
+ "id": "WQLkyLRf1",
+ "type": "FrameNode",
+ "name": "Desktop",
+ "fill": "var(--token-MLzqV0YQR)",
+ "gap": "0px",
+ "height": "auto",
+ "layout": "stack",
+ "left": "0px",
+ "stackAlignment": "center",
+ "stackDirection": "vertical",
+ "stackDistribution": "start",
+ "stackWrapEnabled": false,
+ "top": "0px",
+ "transition": {
+  "type": "spring",
+  "stiffness": 500,
+  "damping": 60,
+  "mass": 1,
+  "delay": "0s"
+ },
+ "width": "1200px",
+ "children": [
+  {
+   "id": "LgtvjUBuc",
+   "type": "ComponentInstanceNode",
+   "name": "Intro pinceau",
+   "$componentDisplayName": "IntroPinceau",
+   "component": "codeFile/zo2UmFz:default",
+   "constraintsLocked": false,
+   "height": "auto",
+   "left": "24px",
+   "opacity": 1,
+   "position": "absolute",
+   "top": "110px",
+   "visible": true,
+   "width": "auto",
+   "zIndex": 10,
+   "$control__text": "Gîtes de Neaufles",
+   "$control__background": "#EBE6D7",
+   "$control__ink": "#634543",
+   "$control__brush": "#977F68",
+   "$control__fontFamily": "Marcellus"
+  },
+  {
+   "id": "BbUi66JRz",
+   "type": "ComponentInstanceNode",
+   "name": "Hero topographique",
+   "$componentDisplayName": "TopoHero",
+   "component": "codeFile/rbFXs3W:default",
+   "elementId": "accueil",
+   "height": "100vh",
+   "opacity": 1,
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "visible": true,
+   "width": "100%",
+   "$control__brand": "Pays d’Ouche · Normandie",
+   "$control__titleLine1": "Gîtes de charme",
+   "$control__titleLine2": "en Normandie",
+   "$control__captionLine1": "[ Neaufles-Auvergny · Eure ]",
+   "$control__captionLine2": "Trois maisons, trois piscines couvertes",
+   "$control__ctaLabel": "Découvrir les gîtes",
+   "$control__ctaLink": "#gites",
+   "$control__image1": {
+    "src": "data:framer/asset-reference,Y3guzdj7Ij2o6VYV6aQ1PEXY.jpg?originalFilename=a7595c33-75fe-4c8c-b458-fad4c02e961c.jpg&width=1920&height=2560",
+    "alt": "La Vallée"
+   },
+   "$control__name1": "La Vallée",
+   "$control__link1": {
+    "href": "/gites/:PuxAdwFPp",
+    "collectionItem": "la-vallee"
+   },
+   "$control__image2": {
+    "src": "data:framer/asset-reference,obHpxKHiyD2uYtYmFAPgTYZWY.jpg?originalFilename=dc16d1b4-7aa3-4ae4-8314-4d5ccc64cd6b.jpg&width=1920&height=2560",
+    "alt": "Le Grand Clos"
+   },
+   "$control__name2": "Le Grand Clos",
+   "$control__link2": {
+    "href": "/gites/:PuxAdwFPp",
+    "collectionItem": "le-grand-clos"
+   },
+   "$control__image3": {
+    "src": "data:framer/asset-reference,iBy8XfNZUUxXbZro2zgGB6t87yQ.jpg?originalFilename=72a84bb7-d95e-4345-b331-19fcba0e75d6.jpg&width=1920&height=1440",
+    "alt": "La Marnière"
+   },
+   "$control__name3": "La Marnière",
+   "$control__link3": {
+    "href": "/gites/:PuxAdwFPp",
+    "collectionItem": "la-marniere"
+   },
+   "$control__background": "#634543",
+   "$control__text": "#EBE6D7",
+   "$control__accent": "#CAB88C",
+   "$control__ctaText": "#634543",
+   "$control__navOffset": 76
+  },
+  {
+   "id": "bXlJ46dUc",
+   "type": "FrameNode",
+   "name": "Bienvenue",
+   "elementId": "intro",
+   "fill": "var(--token-MLzqV0YQR)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "128px 40px 128px 40px",
+   "paddingBottom": "128px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "128px",
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "WMK_fkvaK",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "80px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "horizontal",
+     "stackDistribution": "start",
+     "stackWrapEnabled": true,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "oD0fw0n0K",
+       "type": "FrameNode",
+       "name": "Texte",
+       "gap": "22px",
+       "height": "auto",
+       "layout": "stack",
+       "minWidth": "320px",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "start",
+       "stackDirection": "vertical",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "wDSJYT5Ir",
+         "type": "RichTextNode",
+         "textStylePreset": "ZhpYRGFQV",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Bienvenue",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "character",
+          "delay": "0s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "-6px",
+           "y": "0px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "4px",
+           "transition": {
+            "type": "spring",
+            "duration": "0.6s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:wDSJYT5Ir:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textStylePreset": "ZhpYRGFQV",
+           "children": [
+            {
+             "id": "v:wDSJYT5Ir:n1",
+             "type": "TextRun",
+             "text": "Bienvenue",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "FSleI8anc",
+         "type": "RichTextNode",
+         "textStylePreset": "zENqPwkJo",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "h2",
+         "text": "Le calme de la campagne, le confort d’une maison",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "word",
+          "delay": "0.05s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "0px",
+           "y": "28px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "10px",
+           "transition": {
+            "type": "spring",
+            "duration": "1s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "textWrap": "balance",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:FSleI8anc:n0",
+           "type": "TextBlock",
+           "tag": "h2",
+           "textStylePreset": "zENqPwkJo",
+           "children": [
+            {
+             "id": "v:FSleI8anc:n1",
+             "type": "TextRun",
+             "text": "Le calme de la campagne, le confort d’une maison",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "PfCQKzX9Q",
+         "type": "RichTextNode",
+         "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.2,
+          "replay": false,
+          "enter": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          },
+          "exit": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          }
+         },
+         "textStylePreset": "ftVtfFSNY",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Au bout d’un chemin de campagne, nos trois gîtes partagent le même esprit : de vieux murs pleins d’histoire, des intérieurs chaleureux et de grands espaces verts pour souffler. En famille, entre amis ou en amoureux, chacun trouve sa maison.",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:PfCQKzX9Q:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textStylePreset": "ftVtfFSNY",
+           "children": [
+            {
+             "id": "v:PfCQKzX9Q:n1",
+             "type": "TextRun",
+             "text": "Au bout d’un chemin de campagne, nos trois gîtes partagent le même esprit : de vieux murs pleins d’histoire, des intérieurs chaleureux et de grands espaces verts pour souffler. En famille, entre amis ou en amoureux, chacun trouve sa maison.",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "gZwGnuuxL",
+         "type": "FrameNode",
+         "name": "Chiffres",
+         "gap": "20px",
+         "height": "auto",
+         "layout": "stack",
+         "opacity": 1,
+         "padding": "12px 0px 0px 0px",
+         "paddingBottom": "0px",
+         "paddingLeft": "0px",
+         "paddingRight": "0px",
+         "paddingTop": "12px",
+         "position": "relative",
+         "stackAlignment": "start",
+         "stackDirection": "horizontal",
+         "stackDistribution": "start",
+         "stackWrapEnabled": true,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "KKvUcsnpP",
+           "type": "FrameNode",
+           "name": "Chiffre",
+           "appearEffect": {
+            "trigger": "onInView",
+            "threshold": 0.2,
+            "replay": false,
+            "enter": {
+             "opacity": 0,
+             "x": 0,
+             "y": 40,
+             "scale": 0.8,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "type": "spring",
+              "duration": "1s",
+              "bounce": 0.45,
+              "delay": "0.2s",
+              "stagger": "0s"
+             }
+            },
+            "exit": {
+             "opacity": 0,
+             "x": 0,
+             "y": 40,
+             "scale": 0.8,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "type": "spring",
+              "duration": "1s",
+              "bounce": 0.45,
+              "delay": "0.2s",
+              "stagger": "0s"
+             }
+            }
+           },
+           "borderBottom": "0px",
+           "borderColor": "var(--token-GU9vjJGw6)",
+           "borderLeft": "0px",
+           "borderRight": "0px",
+           "borderStyle": "solid",
+           "borderTop": "1px",
+           "gap": "8px",
+           "height": "auto",
+           "hoverEffect": {
+            "opacity": 1,
+            "x": "0px",
+            "y": "-4px",
+            "scale": 1,
+            "rotate": "0deg",
+            "skewX": "0deg",
+            "skewY": "0deg",
+            "transition": {
+             "type": "spring",
+             "duration": "0.5s",
+             "bounce": 0.2,
+             "delay": "0s"
+            }
+           },
+           "layout": "stack",
+           "minWidth": "140px",
+           "opacity": 1,
+           "padding": "22px 20px 22px 0px",
+           "paddingBottom": "22px",
+           "paddingLeft": "0px",
+           "paddingRight": "20px",
+           "paddingTop": "22px",
+           "position": "relative",
+           "stackAlignment": "start",
+           "stackDirection": "vertical",
+           "stackDistribution": "start",
+           "stackWrapEnabled": false,
+           "visible": true,
+           "width": "1fr",
+           "children": [
+            {
+             "id": "dMHI8egzm",
+             "type": "RichTextNode",
+             "textStylePreset": "t9JUIYE9v",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "3",
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "v:dMHI8egzm:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "t9JUIYE9v",
+               "children": [
+                {
+                 "id": "v:dMHI8egzm:n1",
+                 "type": "TextRun",
+                 "text": "3",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "Rg2GUWlN_",
+             "type": "RichTextNode",
+             "textStylePreset": "xportZczN",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "gîtes de charme",
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "v:Rg2GUWlN_:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "xportZczN",
+               "children": [
+                {
+                 "id": "v:Rg2GUWlN_:n1",
+                 "type": "TextRun",
+                 "text": "gîtes de charme",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "F1SkJ3XHD",
+           "type": "FrameNode",
+           "name": "Chiffre",
+           "appearEffect": {
+            "trigger": "onInView",
+            "threshold": 0.2,
+            "replay": false,
+            "enter": {
+             "opacity": 0,
+             "x": 0,
+             "y": 40,
+             "scale": 0.8,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "type": "spring",
+              "duration": "1s",
+              "bounce": 0.45,
+              "delay": "0.32s",
+              "stagger": "0s"
+             }
+            },
+            "exit": {
+             "opacity": 0,
+             "x": 0,
+             "y": 40,
+             "scale": 0.8,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "type": "spring",
+              "duration": "1s",
+              "bounce": 0.45,
+              "delay": "0.32s",
+              "stagger": "0s"
+             }
+            }
+           },
+           "borderBottom": "0px",
+           "borderColor": "var(--token-GU9vjJGw6)",
+           "borderLeft": "0px",
+           "borderRight": "0px",
+           "borderStyle": "solid",
+           "borderTop": "1px",
+           "gap": "8px",
+           "height": "auto",
+           "hoverEffect": {
+            "opacity": 1,
+            "x": "0px",
+            "y": "-4px",
+            "scale": 1,
+            "rotate": "0deg",
+            "skewX": "0deg",
+            "skewY": "0deg",
+            "transition": {
+             "type": "spring",
+             "duration": "0.5s",
+             "bounce": 0.2,
+             "delay": "0s"
+            }
+           },
+           "layout": "stack",
+           "minWidth": "140px",
+           "opacity": 1,
+           "padding": "22px 20px 22px 0px",
+           "paddingBottom": "22px",
+           "paddingLeft": "0px",
+           "paddingRight": "20px",
+           "paddingTop": "22px",
+           "position": "relative",
+           "stackAlignment": "start",
+           "stackDirection": "vertical",
+           "stackDistribution": "start",
+           "stackWrapEnabled": false,
+           "visible": true,
+           "width": "1fr",
+           "children": [
+            {
+             "id": "riazjYTof",
+             "type": "RichTextNode",
+             "textStylePreset": "t9JUIYE9v",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "1h45",
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "v:riazjYTof:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "t9JUIYE9v",
+               "children": [
+                {
+                 "id": "v:riazjYTof:n1",
+                 "type": "TextRun",
+                 "text": "1h45",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "HpBgBYUFv",
+             "type": "RichTextNode",
+             "textStylePreset": "xportZczN",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "de Paris",
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "v:HpBgBYUFv:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "xportZczN",
+               "children": [
+                {
+                 "id": "v:HpBgBYUFv:n1",
+                 "type": "TextRun",
+                 "text": "de Paris",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "vBe8q8gLF",
+           "type": "FrameNode",
+           "name": "Chiffre",
+           "appearEffect": {
+            "trigger": "onInView",
+            "threshold": 0.2,
+            "replay": false,
+            "enter": {
+             "opacity": 0,
+             "x": 0,
+             "y": 40,
+             "scale": 0.8,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "type": "spring",
+              "duration": "1s",
+              "bounce": 0.45,
+              "delay": "0.44s",
+              "stagger": "0s"
+             }
+            },
+            "exit": {
+             "opacity": 0,
+             "x": 0,
+             "y": 40,
+             "scale": 0.8,
+             "rotate": 0,
+             "rotateX": 0,
+             "rotateY": 0,
+             "skewX": 0,
+             "skewY": 0,
+             "transition": {
+              "type": "spring",
+              "duration": "1s",
+              "bounce": 0.45,
+              "delay": "0.44s",
+              "stagger": "0s"
+             }
+            }
+           },
+           "borderBottom": "0px",
+           "borderColor": "var(--token-GU9vjJGw6)",
+           "borderLeft": "0px",
+           "borderRight": "0px",
+           "borderStyle": "solid",
+           "borderTop": "1px",
+           "gap": "8px",
+           "height": "auto",
+           "hoverEffect": {
+            "opacity": 1,
+            "x": "0px",
+            "y": "-4px",
+            "scale": 1,
+            "rotate": "0deg",
+            "skewX": "0deg",
+            "skewY": "0deg",
+            "transition": {
+             "type": "spring",
+             "duration": "0.5s",
+             "bounce": 0.2,
+             "delay": "0s"
+            }
+           },
+           "layout": "stack",
+           "minWidth": "140px",
+           "opacity": 1,
+           "padding": "22px 20px 22px 0px",
+           "paddingBottom": "22px",
+           "paddingLeft": "0px",
+           "paddingRight": "20px",
+           "paddingTop": "22px",
+           "position": "relative",
+           "stackAlignment": "start",
+           "stackDirection": "vertical",
+           "stackDistribution": "start",
+           "stackWrapEnabled": false,
+           "visible": true,
+           "width": "1fr",
+           "children": [
+            {
+             "id": "U62wqUmMC",
+             "type": "RichTextNode",
+             "textStylePreset": "t9JUIYE9v",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "15 min",
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "v:U62wqUmMC:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "t9JUIYE9v",
+               "children": [
+                {
+                 "id": "v:U62wqUmMC:n1",
+                 "type": "TextRun",
+                 "text": "15 min",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "VZ4SG84l8",
+             "type": "RichTextNode",
+             "textStylePreset": "xportZczN",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "de Center Parcs",
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "v:VZ4SG84l8:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "xportZczN",
+               "children": [
+                {
+                 "id": "v:VZ4SG84l8:n1",
+                 "type": "TextRun",
+                 "text": "de Center Parcs",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "IcHHMkgw6",
+       "type": "FrameNode",
+       "name": "Photo",
+       "appearEffect": {
+        "trigger": "onInView",
+        "threshold": 0.2,
+        "replay": false,
+        "enter": {
+         "opacity": 0,
+         "x": 0,
+         "y": 70,
+         "scale": 0.9,
+         "rotate": -3,
+         "rotateX": 0,
+         "rotateY": 0,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "type": "spring",
+          "duration": "1.3s",
+          "bounce": 0.25,
+          "delay": "0.15s",
+          "stagger": "0s"
+         }
+        },
+        "exit": {
+         "opacity": 0,
+         "x": 0,
+         "y": 70,
+         "scale": 0.9,
+         "rotate": -3,
+         "rotateX": 0,
+         "rotateY": 0,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "type": "spring",
+          "duration": "1.3s",
+          "bounce": 0.25,
+          "delay": "0.15s",
+          "stagger": "0s"
+         }
+        }
+       },
+       "aspectRatio": 0.8,
+       "fill": "data:framer/asset-reference,i75gMq605Ig2xqH8LTubDo7iGE.jpg?originalFilename=photo-1684749637408-6972e65e9863%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=933",
+       "height": "550px",
+       "hoverEffect": {
+        "opacity": 1,
+        "x": "0px",
+        "y": "-6px",
+        "scale": 1,
+        "rotate": "0deg",
+        "skewX": "0deg",
+        "skewY": "0deg",
+        "shadow": "0px 24px 48px -12px rgba(35, 61, 0, 0.22)",
+        "transition": {
+         "type": "spring",
+         "duration": "0.7s",
+         "bounce": 0.2,
+         "delay": "0s"
+        }
+       },
+       "maxWidth": "100%",
+       "opacity": 1,
+       "overflow": "clip",
+       "position": "relative",
+       "radius": "20px",
+       "radiusBottomLeft": "20px",
+       "radiusBottomRight": "20px",
+       "radiusTopLeft": "20px",
+       "radiusTopRight": "20px",
+       "visible": true,
+       "width": "440px"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C0L7j_kyk",
+   "type": "FrameNode",
+   "name": "Localisation",
+   "elementId": "domaine",
+   "fill": "var(--token-a67FGFilr)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "128px 40px 128px 40px",
+   "paddingBottom": "128px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "128px",
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "xqtNFkM1v",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "72px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "horizontal",
+     "stackDistribution": "start",
+     "stackWrapEnabled": true,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "fEqEtZyvs",
+       "type": "FrameNode",
+       "name": "Texte",
+       "gap": "22px",
+       "height": "auto",
+       "layout": "stack",
+       "minWidth": "320px",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "start",
+       "stackDirection": "vertical",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "Y3vYtyMlX",
+         "type": "RichTextNode",
+         "textStylePreset": "ZhpYRGFQV",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Localisation & accès",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "character",
+          "delay": "0s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "-6px",
+           "y": "0px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "4px",
+           "transition": {
+            "type": "spring",
+            "duration": "0.6s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:Y3vYtyMlX:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textStylePreset": "ZhpYRGFQV",
+           "children": [
+            {
+             "id": "v:Y3vYtyMlX:n1",
+             "type": "TextRun",
+             "text": "Localisation & accès",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "BFwPHYToF",
+         "type": "RichTextNode",
+         "textStylePreset": "zENqPwkJo",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "h2",
+         "text": "Neaufles‑Auvergny, entre bocage et forêts",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "word",
+          "delay": "0.05s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "0px",
+           "y": "28px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "10px",
+           "transition": {
+            "type": "spring",
+            "duration": "1s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "textWrap": "balance",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:BFwPHYToF:n0",
+           "type": "TextBlock",
+           "tag": "h2",
+           "textStylePreset": "zENqPwkJo",
+           "children": [
+            {
+             "id": "v:BFwPHYToF:n1",
+             "type": "TextRun",
+             "text": "Neaufles‑Auvergny, entre bocage et forêts",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "Q1k4cd5W8",
+         "type": "RichTextNode",
+         "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.2,
+          "replay": false,
+          "enter": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          },
+          "exit": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          }
+         },
+         "textStylePreset": "NLYETX6dJ",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Le domaine se trouve à Neaufles‑Auvergny (27250), petit village de l’Eure niché dans le pays d’Ouche. Ici, les routes serpentent entre prairies et vergers, la Risle coule à quelques minutes et les grandes forêts normandes invitent à la balade.",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:Q1k4cd5W8:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textStylePreset": "NLYETX6dJ",
+           "children": [
+            {
+             "id": "v:Q1k4cd5W8:n1",
+             "type": "TextRun",
+             "text": "Le domaine se trouve à Neaufles‑Auvergny (27250), petit village de l’Eure niché dans le pays d’Ouche. Ici, les routes serpentent entre prairies et vergers, la Risle coule à quelques minutes et les grandes forêts normandes invitent à la balade.",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "Vd9UhJPek",
+         "type": "ComponentInstanceNode",
+         "name": "Slider repères",
+         "$componentDisplayName": "SliderReperes",
+         "component": "codeFile/G_ATHEh:default",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "visible": true,
+         "width": "100%",
+         "$control__items": [
+          {
+           "value": "1h45",
+           "place": "Paris",
+           "detail": "par la N12, via Dreux"
+          },
+          {
+           "value": "15 min",
+           "place": "Verneuil‑sur‑Avre",
+           "detail": "gare, commerces, marché"
+          },
+          {
+           "value": "15 min",
+           "place": "L’Aigle",
+           "detail": "grand marché du mardi"
+          },
+          {
+           "value": "Tout près",
+           "place": "Forêt de Breteuil",
+           "detail": "randonnées et vélo"
+          }
+         ],
+         "$control__perView": 2,
+         "$control__autoplay": true,
+         "$control__delay": 4,
+         "$control__card": "#EBE6D7",
+         "$control__ink": "#634543",
+         "$control__accent": "#634543"
+        }
+       ]
+      },
+      {
+       "id": "VC6UFRR2r",
+       "type": "FrameNode",
+       "name": "Carte",
+       "appearEffect": {
+        "trigger": "onInView",
+        "threshold": 0.2,
+        "replay": false,
+        "enter": {
+         "opacity": 0,
+         "x": 80,
+         "y": 0,
+         "scale": 0.95,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "type": "spring",
+          "duration": "1.3s",
+          "bounce": 0.2,
+          "delay": "0.15s",
+          "stagger": "0s"
+         }
+        },
+        "exit": {
+         "opacity": 0,
+         "x": 80,
+         "y": 0,
+         "scale": 0.95,
+         "rotate": 0,
+         "rotateX": 0,
+         "rotateY": 0,
+         "skewX": 0,
+         "skewY": 0,
+         "transition": {
+          "type": "spring",
+          "duration": "1.3s",
+          "bounce": 0.2,
+          "delay": "0.15s",
+          "stagger": "0s"
+         }
+        }
+       },
+       "border": "6px solid var(--token-MLzqV0YQR)",
+       "borderBottom": "6px",
+       "borderLeft": "6px",
+       "borderRight": "6px",
+       "borderWidth": "6px",
+       "borderTop": "6px",
+       "fill": "var(--token-GU9vjJGw6)",
+       "gap": "0px",
+       "grayscale": "45%",
+       "height": "560px",
+       "layout": "stack",
+       "minWidth": "320px",
+       "opacity": 1,
+       "overflow": "clip",
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "radius": "22px",
+       "radiusBottomLeft": "22px",
+       "radiusBottomRight": "22px",
+       "radiusTopLeft": "22px",
+       "radiusTopRight": "22px",
+       "sepia": "22%",
+       "stackAlignment": "start",
+       "stackDirection": "vertical",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "JbIA8E3yQ",
+         "type": "ComponentInstanceNode",
+         "name": "Carte Google Maps",
+         "$componentDisplayName": "CarteGoogle",
+         "component": "codeFile/tKRisy6:default",
+         "height": "1fr",
+         "opacity": 1,
+         "position": "relative",
+         "visible": true,
+         "width": "1fr",
+         "$control__query": "Neaufles-Auvergny 27250",
+         "$control__zoom": 14,
+         "$control__satelliteFirst": true,
+         "$control__radius": 16,
+         "$control__ink": "#634543",
+         "$control__light": "#EBE6D7"
+        },
+        {
+         "id": "KRl8TRTDf",
+         "type": "FrameNode",
+         "name": "Badge",
+         "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.2,
+          "replay": false,
+          "enter": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 0.85,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "spring",
+            "duration": "1s",
+            "bounce": 0.45,
+            "delay": "0.8s",
+            "stagger": "0s"
+           }
+          },
+          "exit": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 0.85,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "spring",
+            "duration": "1s",
+            "bounce": 0.45,
+            "delay": "0.8s",
+            "stagger": "0s"
+           }
+          }
+         },
+         "bottom": "24px",
+         "boxShadows": [
+          "0px 8px 18px -10px rgba(23,42,0,0.35)"
+         ],
+         "constraintsLocked": false,
+         "fill": "var(--token-MLzqV0YQR)",
+         "gap": "14px",
+         "height": "auto",
+         "layout": "stack",
+         "left": "24px",
+         "opacity": 1,
+         "padding": "14px 18px 14px 18px",
+         "paddingBottom": "14px",
+         "paddingLeft": "18px",
+         "paddingRight": "18px",
+         "paddingTop": "14px",
+         "position": "absolute",
+         "radius": "14px",
+         "radiusBottomLeft": "14px",
+         "radiusBottomRight": "14px",
+         "radiusTopLeft": "14px",
+         "radiusTopRight": "14px",
+         "stackAlignment": "center",
+         "stackDirection": "horizontal",
+         "stackDistribution": "start",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "auto",
+         "zIndex": 2,
+         "children": [
+          {
+           "id": "wpBmKwgDy",
+           "type": "FrameNode",
+           "name": "Toit",
+           "fill": "data:framer/asset-reference,ThdEmMaOkzLeHnRtBnFOEBFP9MQ.png?originalFilename=FbW7Y6OPlliOoYnehqY8drJZDk4.png&width=684&height=219",
+           "height": "15px",
+           "loopEffect": {
+            "repeatType": "mirror",
+            "repeatDelay": "0s",
+            "pauseOffscreen": true,
+            "opacity": 1,
+            "x": 0,
+            "y": -4,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+             "type": "tween",
+             "ease": [
+              0.44,
+              0,
+              0.56,
+              1
+             ],
+             "duration": "1.8s",
+             "delay": "0s"
+            }
+           },
+           "opacity": 1,
+           "position": "relative",
+           "visible": true,
+           "width": "46px"
+          },
+          {
+           "id": "Bk3gyZ63_",
+           "type": "FrameNode",
+           "name": "Adresse",
+           "gap": "4px",
+           "height": "auto",
+           "layout": "stack",
+           "opacity": 1,
+           "padding": "0px",
+           "paddingBottom": "0px",
+           "paddingLeft": "0px",
+           "paddingRight": "0px",
+           "paddingTop": "0px",
+           "position": "relative",
+           "stackAlignment": "start",
+           "stackDirection": "vertical",
+           "stackDistribution": "start",
+           "stackWrapEnabled": false,
+           "visible": true,
+           "width": "auto",
+           "children": [
+            {
+             "id": "nFAVTtkZA",
+             "type": "RichTextNode",
+             "textColor": "var(--token-mDVgtQrwQ)",
+             "textStylePreset": "RYorM18M5",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "Gîtes de Neaufles",
+             "visible": true,
+             "width": "auto",
+             "children": [
+              {
+               "id": "v:nFAVTtkZA:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textColor": "var(--token-mDVgtQrwQ)",
+               "textStylePreset": "RYorM18M5",
+               "children": [
+                {
+                 "id": "v:nFAVTtkZA:n1",
+                 "type": "TextRun",
+                 "text": "Gîtes de Neaufles",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false,
+                 "textColor": "var(--token-mDVgtQrwQ)"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "QDlt5KKR0",
+             "type": "RichTextNode",
+             "textStylePreset": "xportZczN",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "27250 Neaufles‑Auvergny",
+             "visible": true,
+             "width": "auto",
+             "children": [
+              {
+               "id": "v:QDlt5KKR0:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textStylePreset": "xportZczN",
+               "children": [
+                {
+                 "id": "v:QDlt5KKR0:n1",
+                 "type": "TextRun",
+                 "text": "27250 Neaufles‑Auvergny",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "VHDXAaJx_",
+           "type": "RichTextNode",
+           "textStylePreset": "yE4C9e_KR",
+           "height": "auto",
+           "link": {
+            "href": "https://www.google.com/maps/dir/?api=1&destination=Neaufles-Auvergny+27250",
+            "openInNewTab": true,
+            "smoothScroll": false,
+            "rel": ""
+           },
+           "linkStylePreset": "OqZCnVM8l",
+           "opacity": 1,
+           "position": "relative",
+           "tag": "p",
+           "text": "Itinéraire",
+           "visible": true,
+           "width": "auto",
+           "children": [
+            {
+             "id": "v:VHDXAaJx_:n0",
+             "type": "TextBlock",
+             "tag": "p",
+             "textStylePreset": "yE4C9e_KR",
+             "children": [
+              {
+               "id": "v:VHDXAaJx_:n1",
+               "type": "TextRun",
+               "text": "Itinéraire",
+               "bold": false,
+               "italic": false,
+               "inlineCode": false,
+               "link": {
+                "href": "https://www.google.com/maps/dir/?api=1&destination=Neaufles-Auvergny+27250",
+                "openInNewTab": true,
+                "smoothScroll": false,
+                "rel": ""
+               },
+               "linkStylePreset": "OqZCnVM8l"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cj3og98LQ",
+   "type": "FrameNode",
+   "name": "Les gîtes",
+   "elementId": "gites",
+   "fill": "var(--token-MLzqV0YQR)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "128px 40px 128px 40px",
+   "paddingBottom": "128px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "128px",
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "HfYOFvslB",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "64px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "p2YwtgTid",
+       "type": "FrameNode",
+       "name": "En-tête",
+       "gap": "18px",
+       "height": "auto",
+       "layout": "stack",
+       "maxWidth": "100%",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "center",
+       "stackDirection": "vertical",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "680px",
+       "children": [
+        {
+         "id": "W1az3MzbG",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textStylePreset": "ZhpYRGFQV",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Nos maisons",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "character",
+          "delay": "0s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "-6px",
+           "y": "0px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "4px",
+           "transition": {
+            "type": "spring",
+            "duration": "0.6s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:W1az3MzbG:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textAlignment": "center",
+           "textStylePreset": "ZhpYRGFQV",
+           "children": [
+            {
+             "id": "v:W1az3MzbG:n1",
+             "type": "TextRun",
+             "text": "Nos maisons",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "BDZiFLnaB",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textStylePreset": "zENqPwkJo",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "h2",
+         "text": "Trois gîtes, trois atmosphères",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "word",
+          "delay": "0.05s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "0px",
+           "y": "28px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "10px",
+           "transition": {
+            "type": "spring",
+            "duration": "1s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "textWrap": "balance",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:BDZiFLnaB:n0",
+           "type": "TextBlock",
+           "tag": "h2",
+           "textAlignment": "center",
+           "textStylePreset": "zENqPwkJo",
+           "children": [
+            {
+             "id": "v:BDZiFLnaB:n1",
+             "type": "TextRun",
+             "text": "Trois gîtes, trois atmosphères",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "esmSzhWkL",
+         "type": "RichTextNode",
+         "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.2,
+          "replay": false,
+          "enter": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          },
+          "exit": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          }
+         },
+         "textAlignment": "center",
+         "textStylePreset": "NLYETX6dJ",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Chaque maison a son caractère. Ouvrez une fiche pour découvrir ses photos, sa visite vidéo et tous ses équipements.",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:esmSzhWkL:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textAlignment": "center",
+           "textStylePreset": "NLYETX6dJ",
+           "children": [
+            {
+             "id": "v:esmSzhWkL:n1",
+             "type": "TextRun",
+             "text": "Chaque maison a son caractère. Ouvrez une fiche pour découvrir ses photos, sa visite vidéo et tous ses équipements.",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "VKcC76waS",
+       "type": "FrameNode",
+       "name": "Liste des gîtes",
+       "collectionList": {
+        "collection": "PuxAdwFPp",
+        "repeatedDescendantId": "riFNpT9Nb",
+        "sorting": [
+         {
+          "variable": {
+           "type": "reference",
+           "id": "LRFXwD3jz",
+           "providerId": "VKcC76waS"
+          },
+          "direction": "asc"
+         }
+        ]
+       },
+       "gap": "24px",
+       "gridAlignment": "center",
+       "gridColumnCount": "auto-fill",
+       "gridColumnMinWidth": "300px",
+       "height": "auto",
+       "layout": "grid",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "riFNpT9Nb",
+         "type": "FrameNode",
+         "name": "Carte gîte",
+         "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.2,
+          "replay": false,
+          "enter": {
+           "opacity": 0,
+           "x": 0,
+           "y": 90,
+           "scale": 0.94,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "spring",
+            "duration": "1.2s",
+            "bounce": 0.25,
+            "delay": "0.1s",
+            "stagger": "0.15s"
+           }
+          },
+          "exit": {
+           "opacity": 0,
+           "x": 0,
+           "y": 90,
+           "scale": 0.94,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "spring",
+            "duration": "1.2s",
+            "bounce": 0.25,
+            "delay": "0.1s",
+            "stagger": "0.15s"
+           }
+          }
+         },
+         "cursor": "pointer",
+         "fill": "var(--token-BeRDJtrC6)",
+         "gap": "0px",
+         "height": "560px",
+         "hoverEffect": {
+          "opacity": 1,
+          "x": "0px",
+          "y": "-10px",
+          "scale": 1,
+          "rotate": "0deg",
+          "skewX": "0deg",
+          "skewY": "0deg",
+          "shadow": "0px 24px 48px -12px rgba(35, 61, 0, 0.22)",
+          "transition": {
+           "type": "spring",
+           "duration": "0.6s",
+           "bounce": 0.2,
+           "delay": "0s"
+          }
+         },
+         "layout": "stack",
+         "link": {
+          "href": "/gites/:PuxAdwFPp",
+          "collectionItem": {
+           "type": "reference",
+           "id": "N5u2YMw_R",
+           "providerId": "VKcC76waS"
+          }
+         },
+         "opacity": 1,
+         "overflow": "clip",
+         "padding": "28px",
+         "paddingBottom": "28px",
+         "paddingLeft": "28px",
+         "paddingRight": "28px",
+         "paddingTop": "28px",
+         "position": "relative",
+         "radius": "20px",
+         "radiusBottomLeft": "20px",
+         "radiusBottomRight": "20px",
+         "radiusTopLeft": "20px",
+         "radiusTopRight": "20px",
+         "stackAlignment": "start",
+         "stackDirection": "vertical",
+         "stackDistribution": "end",
+         "stackWrapEnabled": false,
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "MdpaRU7Jb",
+           "type": "FrameNode",
+           "name": "Photo",
+           "bottom": "0px",
+           "constraintsLocked": false,
+           "fill": {
+            "type": "reference",
+            "id": "aiAyr_MX5",
+            "providerId": "VKcC76waS"
+           },
+           "height": "100px",
+           "hoverEffect": {
+            "opacity": 1,
+            "x": "0px",
+            "y": "0px",
+            "scale": 1.08,
+            "rotate": "0deg",
+            "skewX": "0deg",
+            "skewY": "0deg",
+            "transition": {
+             "type": "tween",
+             "ease": [
+              0.22,
+              1,
+              0.36,
+              1
+             ],
+             "duration": "0.9s",
+             "delay": "0s"
+            }
+           },
+           "left": "0px",
+           "opacity": 1,
+           "position": "absolute",
+           "top": "0px",
+           "visible": true,
+           "width": "100%"
+          },
+          {
+           "id": "UZ9rwdkYS",
+           "type": "FrameNode",
+           "name": "Voile",
+           "bottom": "0px",
+           "constraintsLocked": false,
+           "fill": "linear-gradient(180deg, rgba(99, 69, 67,0) 35%, rgba(99, 69, 67,0.88) 100%)",
+           "height": "100px",
+           "left": "0px",
+           "opacity": 1,
+           "pointerEvents": "none",
+           "position": "absolute",
+           "top": "0px",
+           "visible": true,
+           "width": "100%"
+          },
+          {
+           "id": "aAHi26uIk",
+           "type": "FrameNode",
+           "name": "Texte",
+           "gap": "10px",
+           "height": "auto",
+           "layout": "stack",
+           "opacity": 1,
+           "padding": "0px",
+           "paddingBottom": "0px",
+           "paddingLeft": "0px",
+           "paddingRight": "0px",
+           "paddingTop": "0px",
+           "pointerEvents": "none",
+           "position": "relative",
+           "stackAlignment": "start",
+           "stackDirection": "vertical",
+           "stackDistribution": "start",
+           "stackWrapEnabled": false,
+           "visible": true,
+           "width": "1fr",
+           "zIndex": 1,
+           "children": [
+            {
+             "id": "P9x9SZ5W5",
+             "type": "RichTextNode",
+             "textColor": "var(--token-MLzqV0YQR)",
+             "textStylePreset": "zUGh2AaHe",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "h3",
+             "text": {
+              "type": "reference",
+              "id": "sXSwrHXFx",
+              "providerId": "VKcC76waS"
+             },
+             "visible": true,
+             "width": "1fr"
+            },
+            {
+             "id": "X4VCAYGWr",
+             "type": "RichTextNode",
+             "textColor": "rgba(235, 230, 215, 0.85)",
+             "textStylePreset": "NLYETX6dJ",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": {
+              "type": "reference",
+              "id": "nSIRi8hAM",
+              "providerId": "VKcC76waS"
+             },
+             "visible": true,
+             "width": "1fr"
+            },
+            {
+             "id": "JBOu0qRFL",
+             "type": "FrameNode",
+             "name": "Infos",
+             "gap": "18px",
+             "height": "auto",
+             "layout": "stack",
+             "opacity": 1,
+             "padding": "4px 0px 6px 0px",
+             "paddingBottom": "6px",
+             "paddingLeft": "0px",
+             "paddingRight": "0px",
+             "paddingTop": "4px",
+             "position": "relative",
+             "stackAlignment": "start",
+             "stackDirection": "horizontal",
+             "stackDistribution": "start",
+             "stackWrapEnabled": false,
+             "visible": true,
+             "width": "1fr",
+             "children": [
+              {
+               "id": "ylr6Og_ka",
+               "type": "RichTextNode",
+               "textColor": "var(--token-MLzqV0YQR)",
+               "textStylePreset": "xportZczN",
+               "height": "auto",
+               "opacity": 1,
+               "position": "relative",
+               "tag": "p",
+               "text": {
+                "from": {
+                 "type": "reference",
+                 "id": "xxwVECht6",
+                 "providerId": "VKcC76waS"
+                },
+                "transforms": [
+                 {
+                  "name": "toString"
+                 },
+                 {
+                  "name": "suffix",
+                  "value": " voyageurs"
+                 }
+                ]
+               },
+               "visible": true,
+               "width": "auto"
+              },
+              {
+               "id": "Nxd88knZJ",
+               "type": "RichTextNode",
+               "textColor": "var(--token-MLzqV0YQR)",
+               "textStylePreset": "xportZczN",
+               "height": "auto",
+               "opacity": 1,
+               "position": "relative",
+               "tag": "p",
+               "text": {
+                "from": {
+                 "type": "reference",
+                 "id": "hM6mB9fDp",
+                 "providerId": "VKcC76waS"
+                },
+                "transforms": [
+                 {
+                  "name": "toString"
+                 },
+                 {
+                  "name": "suffix",
+                  "value": " chambres"
+                 }
+                ]
+               },
+               "visible": true,
+               "width": "auto"
+              }
+             ]
+            },
+            {
+             "id": "FUPIgaInG",
+             "type": "RichTextNode",
+             "textColor": "var(--token-GBKswapTP)",
+             "textStylePreset": "yE4C9e_KR",
+             "height": "auto",
+             "opacity": 1,
+             "position": "relative",
+             "tag": "p",
+             "text": "Découvrir  →",
+             "visible": true,
+             "width": "auto",
+             "children": [
+              {
+               "id": "v:FUPIgaInG:n0",
+               "type": "TextBlock",
+               "tag": "p",
+               "textColor": "var(--token-GBKswapTP)",
+               "textStylePreset": "yE4C9e_KR",
+               "children": [
+                {
+                 "id": "v:FUPIgaInG:n1",
+                 "type": "TextRun",
+                 "text": "Découvrir  →",
+                 "bold": false,
+                 "italic": false,
+                 "inlineCode": false,
+                 "textColor": "var(--token-GBKswapTP)"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oLU0zyNMG",
+   "type": "ComponentInstanceNode",
+   "name": "Tablette dans chaque gîte",
+   "$componentDisplayName": "TabletteGites",
+   "component": "codeFile/CP5TiQz:default",
+   "height": "auto",
+   "opacity": 1,
+   "position": "relative",
+   "visible": true,
+   "width": "100%",
+   "$control__eyebrow": "Sur place",
+   "$control__title": "Une tablette dans chaque gîte",
+   "$control__subtitle": "Infos du gîte, idées de sorties, bonnes tables et contact : tout est réuni sur la tablette qui vous attend à l’arrivée.",
+   "$control__gites": [
+    {
+     "name": "La Vallée",
+     "tagline": "La maison cocon et sa piscine chauffée",
+     "image": {
+      "src": "data:framer/asset-reference,Y3guzdj7Ij2o6VYV6aQ1PEXY.jpg?originalFilename=a7595c33-75fe-4c8c-b458-fad4c02e961c.jpg&width=1920&height=2560",
+      "alt": "La Vallée"
+     },
+     "guests": 6,
+     "bedrooms": 3,
+     "bathrooms": 2,
+     "equipments": "Piscine intérieure privée et chauffée, ouverte toute l’année\nJardin clos\nDépendance avec chambre et salle de bain privative\nCuisine équipée\nLave-linge\nWifi\nTélévision\nLit parapluie\nDraps et serviettes fournis\nParking gratuit sur place"
+    },
+    {
+     "name": "Le Grand Clos",
+     "tagline": "La grande maison de famille et sa piscine chauffée",
+     "image": {
+      "src": "data:framer/asset-reference,obHpxKHiyD2uYtYmFAPgTYZWY.jpg?originalFilename=dc16d1b4-7aa3-4ae4-8314-4d5ccc64cd6b.jpg&width=1920&height=2560",
+      "alt": "Le Grand Clos"
+     },
+     "guests": 12,
+     "bedrooms": 4,
+     "bathrooms": 3,
+     "equipments": "Piscine intérieure privée et chauffée, avec bâche, ouverte toute l’année\nJardin clos\nDépendance avec chambre et salle de bain privative\nClimatisation\nCuisine équipée\nLave-linge\nWifi\nTélévision\nDraps et serviettes fournis\nParking gratuit sur place"
+    },
+    {
+     "name": "La Marnière",
+     "tagline": "La longère normande et sa piscine couverte",
+     "image": {
+      "src": "data:framer/asset-reference,iBy8XfNZUUxXbZro2zgGB6t87yQ.jpg?originalFilename=72a84bb7-d95e-4345-b331-19fcba0e75d6.jpg&width=1920&height=1440",
+      "alt": "La Marnière"
+     },
+     "guests": 6,
+     "bedrooms": 3,
+     "bathrooms": 2,
+     "equipments": "Piscine intérieure privée, chauffée selon la saison\nJardin clos avec vue sur la cour et le jardin\nBarbecue\nTerrain de boules\nCuisine équipée\nBuanderie\nEspace de travail\nWifi\nTélévision\nParking gratuit sur place"
+    }
+   ],
+   "$control__activities": [
+    {
+     "title": "Center Parcs Les Bois‑Francs",
+     "distance": "20 min",
+     "phone": "0891 701 600 (réservations, service payant)",
+     "image": {
+      "src": "data:framer/asset-reference,XDIoSuq8GxPAlUQAJh9nMAWSSJg.jpg?originalFilename=center-parcs-bois-francs.jpg&width=1280&height=853",
+      "alt": ""
+     },
+     "link": "https://www.centerparcs.fr/fr-fr/france/fp_BF_vacances-les-bois-francs"
+    },
+    {
+     "title": "Base de loisirs de Saint-Évroult",
+     "distance": "30 min",
+     "phone": "06 73 13 70 82",
+     "image": {
+      "src": "data:framer/asset-reference,Nlgsjhwc9vp7WEvAIz6nmKnEvOc.jpg?originalFilename=etang-saints-peres-saint-evroult.jpg&width=1280&height=909",
+      "alt": ""
+     },
+     "link": "https://www.base-de-loisirs-st-evroult.com/"
+    },
+    {
+     "title": "Manufacture Bohin",
+     "distance": "15 min",
+     "phone": "02 33 24 89 38",
+     "image": {
+      "src": "data:framer/asset-reference,l5K14DyHd8GJw2mvs3BLcVaLKxk.jpg?originalFilename=manufacture-bohin.jpg&width=1280&height=960",
+      "alt": ""
+     },
+     "link": "https://www.bohin.com/pages/organiser-sa-visite"
+    },
+    {
+     "title": "Étang de la Croix Lamirault",
+     "distance": "15 min",
+     "phone": "",
+     "image": {
+      "src": "data:framer/asset-reference,jbUTdWglb3lQJCWeEC0RzCI00.jpg?originalFilename=photo-1781247834935-569726f4083f%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=800&height=600",
+      "alt": ""
+     },
+     "link": "https://www.google.com/maps/search/?api=1&query=48.760336,0.613993"
+    },
+    {
+     "title": "Randonnées au bord de la Risle",
+     "distance": "Tout près",
+     "phone": "",
+     "image": {
+      "src": "data:framer/asset-reference,gAi8DqmvK3usVdcatFC8FygPvw.jpg?originalFilename=la-Risles-Auvergny%25C2%25A9OT-NSE-3.jpg&width=1200&height=900",
+      "alt": ""
+     },
+     "link": "https://www.normandie-sud-tourisme.fr/itineraires-randonnees/lagrion-de-mercure/"
+    },
+    {
+     "title": "Le menhir de Neaufles‑Auvergny",
+     "distance": "Au village",
+     "phone": "",
+     "image": {
+      "src": "data:framer/asset-reference,TRF8OG9QQPceJu7rFQ0VK2hKQto.jpg?originalFilename=menhir-neaufles-auvergny.jpg&width=1280&height=960",
+      "alt": ""
+     },
+     "link": "https://www.normandie-sud-tourisme.fr/wp-content/uploads/2021/06/Sur-les-pas-de-Gargantua.pdf"
+    },
+    {
+     "title": "Villages et lavoirs normands",
+     "distance": "Aux alentours",
+     "phone": "Office de tourisme : 02 32 32 17 17",
+     "image": {
+      "src": "data:framer/asset-reference,DZNNwFy7UnSjCCSeabiRdINkLiM.jpg?originalFilename=Rugles---Eye-Eure-Productions-2018.jpg&width=800&height=533",
+      "alt": ""
+     },
+     "link": "https://www.normandie-tourisme.fr/itineraire/parcours-de-decouverte-de-la-ville-de-rugles/"
+    },
+    {
+     "title": "Marchés de pays",
+     "distance": "15 min",
+     "phone": "",
+     "image": {
+      "src": "data:framer/asset-reference,gBDjPvNoTFP5RN6fMwqUBTm9gog.jpg?originalFilename=laigle-place-de-la-halle.jpg&width=1280&height=853",
+      "alt": ""
+     },
+     "link": "https://www.jours-de-marche.fr/61300-l-aigle/"
+    }
+   ],
+   "$control__restaurants": [
+    {
+     "title": "La Fabriqu'O Délices",
+     "distance": "15 min",
+     "phone": "02 33 84 43 85",
+     "image": {
+      "src": "data:framer/asset-reference,2O6OQY0zaEY7JsjZfkRjBHMjuNM.jpg?originalFilename=La-Fabriq-o-delices-1.1.jpg&width=714&height=748",
+      "alt": ""
+     },
+     "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d13122377-Reviews-La_Fabriq_O_Delices-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+    },
+    {
+     "title": "Brasserie La Renaissance",
+     "distance": "15 min",
+     "phone": "02 33 24 22 16",
+     "image": {
+      "src": "data:framer/asset-reference,ZiGWP3PYFw8EDGdScR4Topdjhjs.jpg?originalFilename=20250114-131348.jpg&width=6000&height=8000",
+      "alt": ""
+     },
+     "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d5414467-Reviews-Brasserie_La_Renaissance-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+    },
+    {
+     "title": "Lucky Grill",
+     "distance": "15 min",
+     "phone": "02 33 84 10 80",
+     "image": {
+      "src": "data:framer/asset-reference,QIXdvW3Zn24dvOouC0GnHXKLTgU.jpg?originalFilename=Lucky-Grill-1.jpg&width=516&height=897",
+      "alt": ""
+     },
+     "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d23775052-Reviews-Lucky_Grill_buffet_A_Volonte_Asiatique-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+    },
+    {
+     "title": "L'Atelier Crêpes & Planches",
+     "distance": "15 min",
+     "phone": "07 65 82 65 05",
+     "image": {
+      "src": "data:framer/asset-reference,BkzJ5N7jTHDdJTHegIk61NLlRP4.jpg?originalFilename=L-Atelier-Crepes-et-Planches-1.jpg&width=444&height=675",
+      "alt": ""
+     },
+     "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d24046757-Reviews-L_atelier_Crepes_Planches-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+    }
+   ],
+   "$control__phone": "07 50 28 80 07",
+   "$control__phone2": "06 47 98 50 10",
+   "$control__email": "cng27250@gmail.com",
+   "$control__dark": "#634543",
+   "$control__light": "#EBE6D7",
+   "$control__paper": "#F3EFE6",
+   "$control__accent": "#A6613C"
+  },
+  {
+   "id": "iAuV1o1Ao",
+   "type": "FrameNode",
+   "name": "Bandeau",
+   "fill": "var(--token-BeRDJtrC6)",
+   "gap": "0px",
+   "height": "72vh",
+   "layout": "stack",
+   "minHeight": "460px",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "128px 40px 128px 40px",
+   "paddingBottom": "128px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "128px",
+   "position": "relative",
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "center",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "D4ATf7bu3",
+     "type": "FrameNode",
+     "name": "Photo",
+     "constraintsLocked": false,
+     "fill": "data:framer/asset-reference,BTxany3pSa3JBx7BvL3iStT5EFQ.jpg?originalFilename=photo-1620308189773-41a11b5472fc%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800",
+     "height": "130%",
+     "left": "0px",
+     "opacity": 1,
+     "parallaxEffect": {
+      "speed": 70
+     },
+     "position": "absolute",
+     "top": "-100px",
+     "visible": true,
+     "width": "100%"
+    },
+    {
+     "id": "cV_uHnRMo",
+     "type": "FrameNode",
+     "name": "Voile",
+     "bottom": "0px",
+     "constraintsLocked": false,
+     "fill": "rgba(99, 69, 67,0.5)",
+     "height": "100px",
+     "left": "0px",
+     "opacity": 1,
+     "position": "absolute",
+     "top": "0px",
+     "visible": true,
+     "width": "100%"
+    },
+    {
+     "id": "I2jx01tND",
+     "type": "FrameNode",
+     "name": "Citation",
+     "gap": "20px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "900px",
+     "zIndex": 1,
+     "children": [
+      {
+       "id": "vFTpbvyRF",
+       "type": "RichTextNode",
+       "textAlignment": "center",
+       "textStylePreset": "ST4jP27Vp",
+       "height": "auto",
+       "opacity": 1,
+       "position": "relative",
+       "tag": "p",
+       "text": "Ici, le temps se compte en chants d’oiseaux, en balades au bord de l’eau et en longues soirées au coin du feu.",
+       "textEffect": {
+        "threshold": 0.3,
+        "trigger": "onInView",
+        "tokenization": "word",
+        "delay": "0.1s",
+        "replay": false,
+        "style": {
+         "opacity": 0,
+         "x": "0px",
+         "y": "20px",
+         "scale": 1,
+         "rotate": "0deg",
+         "skewX": "0deg",
+         "skewY": "0deg",
+         "blur": "8px",
+         "transition": {
+          "type": "spring",
+          "duration": "1.1s",
+          "bounce": 0.15,
+          "delay": "0.05s"
+         }
+        }
+       },
+       "textWrap": "balance",
+       "visible": true,
+       "width": "1fr",
+       "children": [
+        {
+         "id": "v:vFTpbvyRF:n0",
+         "type": "TextBlock",
+         "tag": "p",
+         "textAlignment": "center",
+         "textStylePreset": "ST4jP27Vp",
+         "children": [
+          {
+           "id": "v:vFTpbvyRF:n1",
+           "type": "TextRun",
+           "text": "Ici, le temps se compte en chants d’oiseaux, en balades au bord de l’eau et en longues soirées au coin du feu.",
+           "bold": false,
+           "italic": false,
+           "inlineCode": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EILsngWhG",
+   "type": "FrameNode",
+   "name": "Alentours",
+   "elementId": "alentours",
+   "fill": "var(--token-a67FGFilr)",
+   "gap": "0px",
+   "height": "auto",
+   "layout": "stack",
+   "opacity": 1,
+   "overflow": "clip",
+   "padding": "128px 40px 128px 40px",
+   "paddingBottom": "128px",
+   "paddingLeft": "40px",
+   "paddingRight": "40px",
+   "paddingTop": "128px",
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "stackAlignment": "center",
+   "stackDirection": "vertical",
+   "stackDistribution": "start",
+   "stackWrapEnabled": false,
+   "visible": true,
+   "width": "1fr",
+   "children": [
+    {
+     "id": "V6Pn4Mzm6",
+     "type": "FrameNode",
+     "name": "Contenu",
+     "gap": "56px",
+     "height": "auto",
+     "layout": "stack",
+     "maxWidth": "100%",
+     "opacity": 1,
+     "padding": "0px",
+     "paddingBottom": "0px",
+     "paddingLeft": "0px",
+     "paddingRight": "0px",
+     "paddingTop": "0px",
+     "position": "relative",
+     "stackAlignment": "center",
+     "stackDirection": "vertical",
+     "stackDistribution": "start",
+     "stackWrapEnabled": false,
+     "visible": true,
+     "width": "1200px",
+     "children": [
+      {
+       "id": "AVnl36ABg",
+       "type": "FrameNode",
+       "name": "En-tête",
+       "gap": "18px",
+       "height": "auto",
+       "layout": "stack",
+       "maxWidth": "100%",
+       "opacity": 1,
+       "padding": "0px",
+       "paddingBottom": "0px",
+       "paddingLeft": "0px",
+       "paddingRight": "0px",
+       "paddingTop": "0px",
+       "position": "relative",
+       "stackAlignment": "center",
+       "stackDirection": "vertical",
+       "stackDistribution": "start",
+       "stackWrapEnabled": false,
+       "visible": true,
+       "width": "680px",
+       "children": [
+        {
+         "id": "g19pI1t4T",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textStylePreset": "ZhpYRGFQV",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Autour des gîtes",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "character",
+          "delay": "0s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "-6px",
+           "y": "0px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "4px",
+           "transition": {
+            "type": "spring",
+            "duration": "0.6s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:g19pI1t4T:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textAlignment": "center",
+           "textStylePreset": "ZhpYRGFQV",
+           "children": [
+            {
+             "id": "v:g19pI1t4T:n1",
+             "type": "TextRun",
+             "text": "Autour des gîtes",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "R_dD5MkRc",
+         "type": "RichTextNode",
+         "textAlignment": "center",
+         "textStylePreset": "zENqPwkJo",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "h2",
+         "text": "Que faire autour de Neaufles ?",
+         "textEffect": {
+          "threshold": 0.3,
+          "trigger": "onInView",
+          "tokenization": "word",
+          "delay": "0.05s",
+          "replay": false,
+          "style": {
+           "opacity": 0,
+           "x": "0px",
+           "y": "28px",
+           "scale": 1,
+           "rotate": "0deg",
+           "skewX": "0deg",
+           "skewY": "0deg",
+           "blur": "10px",
+           "transition": {
+            "type": "spring",
+            "duration": "1s",
+            "bounce": 0.15,
+            "delay": "0.05s"
+           }
+          }
+         },
+         "textWrap": "balance",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:R_dD5MkRc:n0",
+           "type": "TextBlock",
+           "tag": "h2",
+           "textAlignment": "center",
+           "textStylePreset": "zENqPwkJo",
+           "children": [
+            {
+             "id": "v:R_dD5MkRc:n1",
+             "type": "TextRun",
+             "text": "Que faire autour de Neaufles ?",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "GqStLgVEq",
+         "type": "RichTextNode",
+         "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.2,
+          "replay": false,
+          "enter": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          },
+          "exit": {
+           "opacity": 0,
+           "x": 0,
+           "y": 24,
+           "scale": 1,
+           "rotate": 0,
+           "rotateX": 0,
+           "rotateY": 0,
+           "skewX": 0,
+           "skewY": 0,
+           "transition": {
+            "type": "tween",
+            "ease": [
+             0.22,
+             1,
+             0.36,
+             1
+            ],
+            "duration": "1s",
+            "delay": "0.25s",
+            "stagger": "0s"
+           }
+          }
+         },
+         "textAlignment": "center",
+         "textStylePreset": "NLYETX6dJ",
+         "height": "auto",
+         "opacity": 1,
+         "position": "relative",
+         "tag": "p",
+         "text": "Notre petit guide pour profiter du pays d’Ouche et de ses environs, avec les enfants, à table ou au grand air.",
+         "visible": true,
+         "width": "1fr",
+         "children": [
+          {
+           "id": "v:GqStLgVEq:n0",
+           "type": "TextBlock",
+           "tag": "p",
+           "textAlignment": "center",
+           "textStylePreset": "NLYETX6dJ",
+           "children": [
+            {
+             "id": "v:GqStLgVEq:n1",
+             "type": "TextRun",
+             "text": "Notre petit guide pour profiter du pays d’Ouche et de ses environs, avec les enfants, à table ou au grand air.",
+             "bold": false,
+             "italic": false,
+             "inlineCode": false
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "Y4OoceMLG",
+       "type": "ComponentInstanceNode",
+       "name": "Sélecteur d'activités",
+       "$componentDisplayName": "SelecteurActivites",
+       "component": "codeFile/K588nXE:default",
+       "height": "auto",
+       "opacity": 1,
+       "position": "relative",
+       "visible": true,
+       "width": "100%",
+       "$control__items": [
+        {
+         "category": "Famille & enfants",
+         "image": {
+          "src": "data:framer/asset-reference,XDIoSuq8GxPAlUQAJh9nMAWSSJg.jpg?originalFilename=center-parcs-bois-francs.jpg&width=1280&height=853",
+          "alt": "Center Parcs Les Bois‑Francs"
+         },
+         "title": "Center Parcs Les Bois‑Francs",
+         "distance": "20 min",
+         "text": "Le grand domaine forestier des Barils, avec son espace aquatique tropical et de nombreuses activités pour petits et grands.",
+         "address": "Les Bois-Francs, Les Barils, 27130 Verneuil-d'Avre-et-d'Iton",
+         "phone": "Tél. 0891 701 600 (réservations, service payant)",
+         "info": "Séjours et réservations en ligne sur le site de Center Parcs.",
+         "site": "https://www.centerparcs.fr/fr-fr/france/fp_BF_vacances-les-bois-francs"
+        },
+        {
+         "category": "Famille & enfants",
+         "image": {
+          "src": "data:framer/asset-reference,Nlgsjhwc9vp7WEvAIz6nmKnEvOc.jpg?originalFilename=etang-saints-peres-saint-evroult.jpg&width=1280&height=909",
+          "alt": "Base de loisirs de Saint-Évroult"
+         },
+         "title": "Base de loisirs de Saint-Évroult",
+         "distance": "30 min",
+         "text": "Autour d'un étang de 7 hectares : accrobranche, tyrolienne, pédalos, mini-golf, jeux gonflables, paintball, pêche et guinguette.",
+         "address": "Étang des Saints-Pères, 61550 Saint-Évroult-Notre-Dame-du-Bois",
+         "phone": "Tél. 06 73 13 70 82",
+         "info": "Ouvert les week-ends et pendant les vacances, d'avril à octobre, de 12 h à 19 h (10 h 30 à 19 h 30 en juillet et août).",
+         "site": "https://www.base-de-loisirs-st-evroult.com/",
+         "instagram": "https://www.instagram.com/labdl61"
+        },
+        {
+         "category": "Famille & enfants",
+         "image": {
+          "src": "data:framer/asset-reference,l5K14DyHd8GJw2mvs3BLcVaLKxk.jpg?originalFilename=manufacture-bohin.jpg&width=1280&height=960",
+          "alt": "Manufacture Bohin"
+         },
+         "title": "Manufacture Bohin",
+         "distance": "15 min",
+         "text": "La dernière fabrique française d'aiguilles et d'épingles se visite : machines en marche, ateliers et expositions.",
+         "address": "1 le Bourg, 61300 Saint-Sulpice-sur-Risle",
+         "phone": "Tél. 02 33 24 89 38",
+         "info": "Visite libre d'environ 2 h à 2 h 30. Parking gratuit.",
+         "site": "https://www.bohin.com/pages/organiser-sa-visite",
+         "facebook": "https://www.facebook.com/BOHINFrance",
+         "instagram": "https://www.instagram.com/bohin_france/"
+        },
+        {
+         "category": "Gastronomie",
+         "image": {
+          "src": "data:framer/asset-reference,2O6OQY0zaEY7JsjZfkRjBHMjuNM.jpg?originalFilename=La-Fabriq-o-delices-1.1.jpg&width=714&height=748",
+          "alt": "La Fabriqu'O Délices"
+         },
+         "title": "La Fabriqu'O Délices",
+         "distance": "15 min",
+         "text": "Une adresse de grillades au cœur de L'Aigle : côte de bœuf, tartare, cervelas et le fameux burger « Mac Doudard ».",
+         "address": "6 bis rue Marcel Le Bourgeois, 61300 L'Aigle",
+         "phone": "Tél. 02 33 84 43 85",
+         "info": "",
+         "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d13122377-Reviews-La_Fabriq_O_Delices-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+        },
+        {
+         "category": "Gastronomie",
+         "image": {
+          "src": "data:framer/asset-reference,ZiGWP3PYFw8EDGdScR4Topdjhjs.jpg?originalFilename=20250114-131348.jpg&width=6000&height=8000",
+          "alt": "Brasserie La Renaissance"
+         },
+         "title": "Brasserie La Renaissance",
+         "distance": "15 min",
+         "text": "Une brasserie au centre de L'Aigle, place de la Halle, avec une cuisine de produits frais à prix doux.",
+         "address": "8 place de la Halle, 61300 L'Aigle",
+         "phone": "Tél. 02 33 24 22 16",
+         "info": "Horaires à vérifier avant de venir.",
+         "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d5414467-Reviews-Brasserie_La_Renaissance-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+        },
+        {
+         "category": "Gastronomie",
+         "image": {
+          "src": "data:framer/asset-reference,QIXdvW3Zn24dvOouC0GnHXKLTgU.jpg?originalFilename=Lucky-Grill-1.jpg&width=516&height=897",
+          "alt": "Lucky Grill"
+         },
+         "title": "Lucky Grill",
+         "distance": "15 min",
+         "text": "Buffet asiatique à volonté dans un décor moderne et épuré, pratique pour un repas en famille ou entre amis.",
+         "address": "Zone artisanale d'Anglures, 61300 Saint-Sulpice-sur-Risle",
+         "phone": "Tél. 02 33 84 10 80",
+         "info": "",
+         "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d23775052-Reviews-Lucky_Grill_buffet_A_Volonte_Asiatique-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+        },
+        {
+         "category": "Gastronomie",
+         "image": {
+          "src": "data:framer/asset-reference,BkzJ5N7jTHDdJTHegIk61NLlRP4.jpg?originalFilename=L-Atelier-Crepes-et-Planches-1.jpg&width=444&height=675",
+          "alt": "L'Atelier Crêpes & Planches"
+         },
+         "title": "L'Atelier Crêpes & Planches",
+         "distance": "15 min",
+         "text": "Crêpes, galettes et planches à partager dans le centre de L'Aigle, avec une terrasse aux beaux jours.",
+         "address": "13 rue de l'Abreuvoir Saint-Martin, 61300 L'Aigle",
+         "phone": "Tél. 07 65 82 65 05",
+         "info": "Horaires à vérifier avant de venir.",
+         "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d24046757-Reviews-L_atelier_Crepes_Planches-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+        },
+        {
+         "category": "Patrimoine & nature",
+         "image": {
+          "src": "data:framer/asset-reference,jbUTdWglb3lQJCWeEC0RzCI00.jpg?originalFilename=photo-1781247834935-569726f4083f%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=800&height=600",
+          "alt": "Étang de la Croix Lamirault"
+         },
+         "title": "Étang de la Croix Lamirault",
+         "distance": "15 min",
+         "text": "Un étang au bord de la Risle, à L'Aigle, pour une balade tranquille au bord de l'eau.",
+         "address": "Avenue du Mont-Saint-Michel, 61300 L'Aigle",
+         "phone": "",
+         "info": "Balade facile, idéale avec des enfants.",
+         "site": "https://www.google.com/maps/search/?api=1&query=48.760336,0.613993"
+        },
+        {
+         "category": "Patrimoine & nature",
+         "image": {
+          "src": "data:framer/asset-reference,gAi8DqmvK3usVdcatFC8FygPvw.jpg?originalFilename=la-Risles-Auvergny%25C2%25A9OT-NSE-3.jpg&width=1200&height=900",
+          "alt": "Randonnées au bord de la Risle"
+         },
+         "title": "Randonnées au bord de la Risle",
+         "distance": "Tout près",
+         "text": "La rivière traverse le pays d'Ouche entre moulins, prairies humides et petits ponts de pierre.",
+         "address": "Départ parking rue de l'Hôpital, 27250 Rugles",
+         "phone": "",
+         "info": "Boucle de l'Agrion de Mercure : environ 3 h, balisage rouge.",
+         "site": "https://www.normandie-sud-tourisme.fr/itineraires-randonnees/lagrion-de-mercure/",
+         "instagram": "https://www.instagram.com/normandie_sud_tourisme/"
+        },
+        {
+         "category": "Patrimoine & nature",
+         "image": {
+          "src": "data:framer/asset-reference,TRF8OG9QQPceJu7rFQ0VK2hKQto.jpg?originalFilename=menhir-neaufles-auvergny.jpg&width=1280&height=960",
+          "alt": "Le menhir de Neaufles‑Auvergny"
+         },
+         "title": "Le menhir de Neaufles‑Auvergny",
+         "distance": "Au village",
+         "text": "La Pierre de Gargantua, menhir classé monument historique, à découvrir au détour d'une balade.",
+         "address": "Dans un champ au nord du village, 27250 Neaufles-Auvergny",
+         "phone": "",
+         "info": "Classé monument historique en 1934. Balade « Sur les pas de Gargantua » proposée par l'office de tourisme.",
+         "site": "https://www.normandie-sud-tourisme.fr/wp-content/uploads/2021/06/Sur-les-pas-de-Gargantua.pdf"
+        },
+        {
+         "category": "Patrimoine & nature",
+         "image": {
+          "src": "data:framer/asset-reference,DZNNwFy7UnSjCCSeabiRdINkLiM.jpg?originalFilename=Rugles---Eye-Eure-Productions-2018.jpg&width=800&height=533",
+          "alt": "Villages et lavoirs normands"
+         },
+         "title": "Villages et lavoirs normands",
+         "distance": "Aux alentours",
+         "text": "Maisons à pans de bois, églises anciennes et lavoirs au fil de l'eau : chaque village a son charme.",
+         "address": "Départ du centre-ville de Rugles (27250)",
+         "phone": "Office de tourisme : 02 32 32 17 17",
+         "info": "Parcours de découverte de Rugles : 2,5 km à pied.",
+         "site": "https://www.normandie-tourisme.fr/itineraire/parcours-de-decouverte-de-la-ville-de-rugles/"
+        },
+        {
+         "category": "Patrimoine & nature",
+         "image": {
+          "src": "data:framer/asset-reference,gBDjPvNoTFP5RN6fMwqUBTm9gog.jpg?originalFilename=laigle-place-de-la-halle.jpg&width=1280&height=853",
+          "alt": "Marchés de pays"
+         },
+         "title": "Marchés de pays",
+         "distance": "15 min",
+         "text": "Le grand marché de L'Aigle le mardi matin et le marché de Verneuil-sur-Avre le samedi matin : produits frais et ambiance normande.",
+         "address": "Centre-ville de L'Aigle (61300) et de Verneuil-sur-Avre (27130)",
+         "phone": "",
+         "info": "L'Aigle : mardi de 8 h à 13 h, et dimanche matin. Verneuil-sur-Avre : samedi de 8 h à 13 h.",
+         "site": "https://www.jours-de-marche.fr/61300-l-aigle/"
+        }
+       ],
+       "$control__dark": "#634543",
+       "$control__light": "#EBE6D7",
+       "$control__accent": "#DBCFB2",
+       "$control__panelHeight": 520
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seAxx4Xgs",
+   "type": "FrameNode",
+   "name": "Ancre contact",
+   "elementId": "contact",
+   "height": "2px",
+   "opacity": 1,
+   "position": "relative",
+   "scrollTargetEnabled": true,
+   "visible": true,
+   "width": "100%"
+  }
+ ]
+}

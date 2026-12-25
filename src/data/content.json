@@ -1,0 +1,1135 @@
+{
+ "menu": {
+  "brand": "Gîtes de Neaufles",
+  "logo": {
+   "src": "/images/FbW7Y6OPlliOoYnehqY8drJZDk4.webp",
+   "alt": ""
+  },
+  "links": [
+   {
+    "label": "Le domaine",
+    "href": "/#domaine"
+   },
+   {
+    "label": "Les gîtes",
+    "href": "/#gites"
+   },
+   {
+    "label": "Alentours",
+    "href": "/#alentours"
+   },
+   {
+    "label": "Contact",
+    "href": "/#contact"
+   }
+  ],
+  "gites": [
+   {
+    "name": "La Vallée",
+    "image": {
+     "src": "/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp",
+     "alt": "La Vallée"
+    },
+    "link": "/gites/la-vallee"
+   },
+   {
+    "name": "Le Grand Clos",
+    "image": {
+     "src": "/images/obHpxKHiyD2uYtYmFAPgTYZWY.webp",
+     "alt": "Le Grand Clos"
+    },
+    "link": "/gites/le-grand-clos"
+   },
+   {
+    "name": "La Marnière",
+    "image": {
+     "src": "/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp",
+     "alt": "La Marnière"
+    },
+    "link": "/gites/la-marniere"
+   }
+  ],
+  "kicker": "Gîtes de charme · Normandie",
+  "tagline": "Trois maisons, trois piscines couvertes, à Neaufles-Auvergny.",
+  "phone": "07 50 28 80 07",
+  "phone2": "06 47 98 50 10",
+  "email": "cng27250@gmail.com",
+  "place": "Neaufles-Auvergny · Normandie",
+  "ctaLabel": "Réserver",
+  "ctaLink": "/#contact",
+  "bar": "#EBE6D7",
+  "ink": "#634543",
+  "overlay": "#634543",
+  "light": "#EBE6D7",
+  "accent": "#CAB88C"
+ },
+ "footer": {
+  "photo": {
+   "src": "/images/MpExWhDtkKFB3xNFa0lJmi2wQ.webp",
+   "alt": ""
+  },
+  "brand": "Gîtes de Neaufles",
+  "eyebrow": "Réservation",
+  "anchorId": "",
+  "headline": "Préparons votre séjour",
+  "subline": "Une question, une envie de dates ? Appelez‑nous ou écrivez‑nous par e‑mail : nous vous répondons rapidement avec les disponibilités et les tarifs.",
+  "phone": "07 50 28 80 07",
+  "phone2": "06 47 98 50 10",
+  "email": "cng27250@gmail.com",
+  "address": "27250 Neaufles-Auvergny, Eure, Normandie",
+  "gites": [
+   {
+    "label": "La Vallée",
+    "href": "/gites/la-vallee"
+   },
+   {
+    "label": "Le Grand Clos",
+    "href": "/gites/le-grand-clos"
+   },
+   {
+    "label": "La Marnière",
+    "href": "/gites/la-marniere"
+   }
+  ],
+  "domaine": [
+   {
+    "label": "Accueil",
+    "href": "/"
+   },
+   {
+    "label": "Le domaine",
+    "href": "/#domaine"
+   },
+   {
+    "label": "Alentours",
+    "href": "/#alentours"
+   },
+   {
+    "label": "Contact",
+    "href": "/#contact"
+   }
+  ],
+  "reserver": [
+   {
+    "label": "La Vallée",
+    "href": "https://www.airbnb.fr/rooms/54159666"
+   },
+   {
+    "label": "Le Grand Clos",
+    "href": "https://www.airbnb.fr/rooms/1769765681364099890"
+   },
+   {
+    "label": "La Marnière",
+    "href": "https://www.airbnb.fr/rooms/35434478"
+   }
+  ],
+  "wordmark": "Neaufles",
+  "copyright": "© 2026 Gîtes de Neaufles",
+  "place": "Neaufles-Auvergny · Normandie",
+  "credits": "Photos : Unsplash, Normandie Tourisme, Office de tourisme Normandie Sud Eure et Wikimedia Commons (CC BY-SA : Poudou99, Djampa, René Dinkel, Loguer)",
+  "tint": "rgb(99, 69, 67)",
+  "ink": "#F4EFE3",
+  "accent": "#DBCFB2"
+ },
+ "intro": {
+  "text": "Gîtes de Neaufles",
+  "background": "#EBE6D7",
+  "ink": "#634543",
+  "brush": "#977F68",
+  "fontFamily": "Marcellus"
+ },
+ "hero": {
+  "brand": "Pays d’Ouche · Normandie",
+  "titleLine1": "Gîtes de charme",
+  "titleLine2": "en Normandie",
+  "captionLine1": "[ Neaufles-Auvergny · Eure ]",
+  "captionLine2": "Trois maisons, trois piscines couvertes",
+  "ctaLabel": "Découvrir les gîtes",
+  "ctaLink": "#gites",
+  "image1": {
+   "src": "/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp",
+   "alt": "La Vallée"
+  },
+  "name1": "La Vallée",
+  "link1": "/gites/la-vallee",
+  "image2": {
+   "src": "/images/obHpxKHiyD2uYtYmFAPgTYZWY.webp",
+   "alt": "Le Grand Clos"
+  },
+  "name2": "Le Grand Clos",
+  "link2": "/gites/le-grand-clos",
+  "image3": {
+   "src": "/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp",
+   "alt": "La Marnière"
+  },
+  "name3": "La Marnière",
+  "link3": "/gites/la-marniere",
+  "background": "#634543",
+  "text": "#EBE6D7",
+  "accent": "#CAB88C",
+  "ctaText": "#634543",
+  "navOffset": 76
+ },
+ "slider": {
+  "items": [
+   {
+    "value": "1h45",
+    "place": "Paris",
+    "detail": "par la N12, via Dreux"
+   },
+   {
+    "value": "15 min",
+    "place": "Verneuil‑sur‑Avre",
+    "detail": "gare, commerces, marché"
+   },
+   {
+    "value": "15 min",
+    "place": "L’Aigle",
+    "detail": "grand marché du mardi"
+   },
+   {
+    "value": "Tout près",
+    "place": "Forêt de Breteuil",
+    "detail": "randonnées et vélo"
+   }
+  ],
+  "perView": 2,
+  "autoplay": true,
+  "delay": 4,
+  "card": "#EBE6D7",
+  "ink": "#634543",
+  "accent": "#634543"
+ },
+ "map": {
+  "query": "Neaufles-Auvergny 27250",
+  "zoom": 14,
+  "satelliteFirst": true,
+  "radius": 16,
+  "ink": "#634543",
+  "light": "#EBE6D7"
+ },
+ "tablet": {
+  "eyebrow": "Sur place",
+  "title": "Une tablette dans chaque gîte",
+  "subtitle": "Infos du gîte, idées de sorties, bonnes tables et contact : tout est réuni sur la tablette qui vous attend à l’arrivée.",
+  "gites": [
+   {
+    "name": "La Vallée",
+    "tagline": "La maison cocon et sa piscine chauffée",
+    "image": {
+     "src": "/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp",
+     "alt": "La Vallée"
+    },
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "equipments": "Piscine intérieure privée et chauffée, ouverte toute l’année\nJardin clos\nDépendance avec chambre et salle de bain privative\nCuisine équipée\nLave-linge\nWifi\nTélévision\nLit parapluie\nDraps et serviettes fournis\nParking gratuit sur place"
+   },
+   {
+    "name": "Le Grand Clos",
+    "tagline": "La grande maison de famille et sa piscine chauffée",
+    "image": {
+     "src": "/images/obHpxKHiyD2uYtYmFAPgTYZWY.webp",
+     "alt": "Le Grand Clos"
+    },
+    "guests": 12,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "equipments": "Piscine intérieure privée et chauffée, avec bâche, ouverte toute l’année\nJardin clos\nDépendance avec chambre et salle de bain privative\nClimatisation\nCuisine équipée\nLave-linge\nWifi\nTélévision\nDraps et serviettes fournis\nParking gratuit sur place"
+   },
+   {
+    "name": "La Marnière",
+    "tagline": "La longère normande et sa piscine couverte",
+    "image": {
+     "src": "/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp",
+     "alt": "La Marnière"
+    },
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "equipments": "Piscine intérieure privée, chauffée selon la saison\nJardin clos avec vue sur la cour et le jardin\nBarbecue\nTerrain de boules\nCuisine équipée\nBuanderie\nEspace de travail\nWifi\nTélévision\nParking gratuit sur place"
+   }
+  ],
+  "activities": [
+   {
+    "title": "Center Parcs Les Bois‑Francs",
+    "distance": "20 min",
+    "phone": "0891 701 600 (réservations, service payant)",
+    "image": {
+     "src": "/images/XDIoSuq8GxPAlUQAJh9nMAWSSJg.webp",
+     "alt": ""
+    },
+    "link": "https://www.centerparcs.fr/fr-fr/france/fp_BF_vacances-les-bois-francs"
+   },
+   {
+    "title": "Base de loisirs de Saint-Évroult",
+    "distance": "30 min",
+    "phone": "06 73 13 70 82",
+    "image": {
+     "src": "/images/Nlgsjhwc9vp7WEvAIz6nmKnEvOc.webp",
+     "alt": ""
+    },
+    "link": "https://www.base-de-loisirs-st-evroult.com/"
+   },
+   {
+    "title": "Manufacture Bohin",
+    "distance": "15 min",
+    "phone": "02 33 24 89 38",
+    "image": {
+     "src": "/images/l5K14DyHd8GJw2mvs3BLcVaLKxk.webp",
+     "alt": ""
+    },
+    "link": "https://www.bohin.com/pages/organiser-sa-visite"
+   },
+   {
+    "title": "Étang de la Croix Lamirault",
+    "distance": "15 min",
+    "phone": "",
+    "image": {
+     "src": "/images/jbUTdWglb3lQJCWeEC0RzCI00.webp",
+     "alt": ""
+    },
+    "link": "https://www.google.com/maps/search/?api=1&query=48.760336,0.613993"
+   },
+   {
+    "title": "Randonnées au bord de la Risle",
+    "distance": "Tout près",
+    "phone": "",
+    "image": {
+     "src": "/images/gAi8DqmvK3usVdcatFC8FygPvw.webp",
+     "alt": ""
+    },
+    "link": "https://www.normandie-sud-tourisme.fr/itineraires-randonnees/lagrion-de-mercure/"
+   },
+   {
+    "title": "Le menhir de Neaufles‑Auvergny",
+    "distance": "Au village",
+    "phone": "",
+    "image": {
+     "src": "/images/TRF8OG9QQPceJu7rFQ0VK2hKQto.webp",
+     "alt": ""
+    },
+    "link": "https://www.normandie-sud-tourisme.fr/wp-content/uploads/2021/06/Sur-les-pas-de-Gargantua.pdf"
+   },
+   {
+    "title": "Villages et lavoirs normands",
+    "distance": "Aux alentours",
+    "phone": "Office de tourisme : 02 32 32 17 17",
+    "image": {
+     "src": "/images/DZNNwFy7UnSjCCSeabiRdINkLiM.webp",
+     "alt": ""
+    },
+    "link": "https://www.normandie-tourisme.fr/itineraire/parcours-de-decouverte-de-la-ville-de-rugles/"
+   },
+   {
+    "title": "Marchés de pays",
+    "distance": "15 min",
+    "phone": "",
+    "image": {
+     "src": "/images/gBDjPvNoTFP5RN6fMwqUBTm9gog.webp",
+     "alt": ""
+    },
+    "link": "https://www.jours-de-marche.fr/61300-l-aigle/"
+   }
+  ],
+  "restaurants": [
+   {
+    "title": "La Fabriqu'O Délices",
+    "distance": "15 min",
+    "phone": "02 33 84 43 85",
+    "image": {
+     "src": "/images/2O6OQY0zaEY7JsjZfkRjBHMjuNM.webp",
+     "alt": ""
+    },
+    "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d13122377-Reviews-La_Fabriq_O_Delices-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "title": "Brasserie La Renaissance",
+    "distance": "15 min",
+    "phone": "02 33 24 22 16",
+    "image": {
+     "src": "/images/ZiGWP3PYFw8EDGdScR4Topdjhjs.webp",
+     "alt": ""
+    },
+    "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d5414467-Reviews-Brasserie_La_Renaissance-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "title": "Lucky Grill",
+    "distance": "15 min",
+    "phone": "02 33 84 10 80",
+    "image": {
+     "src": "/images/QIXdvW3Zn24dvOouC0GnHXKLTgU.webp",
+     "alt": ""
+    },
+    "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d23775052-Reviews-Lucky_Grill_buffet_A_Volonte_Asiatique-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "title": "L'Atelier Crêpes & Planches",
+    "distance": "15 min",
+    "phone": "07 65 82 65 05",
+    "image": {
+     "src": "/images/BkzJ5N7jTHDdJTHegIk61NLlRP4.webp",
+     "alt": ""
+    },
+    "link": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d24046757-Reviews-L_atelier_Crepes_Planches-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   }
+  ],
+  "phone": "07 50 28 80 07",
+  "phone2": "06 47 98 50 10",
+  "email": "cng27250@gmail.com",
+  "dark": "#634543",
+  "light": "#EBE6D7",
+  "paper": "#F3EFE6",
+  "accent": "#A6613C"
+ },
+ "activities": {
+  "items": [
+   {
+    "category": "Famille & enfants",
+    "image": {
+     "src": "/images/XDIoSuq8GxPAlUQAJh9nMAWSSJg.webp",
+     "alt": "Center Parcs Les Bois‑Francs"
+    },
+    "title": "Center Parcs Les Bois‑Francs",
+    "distance": "20 min",
+    "text": "Le grand domaine forestier des Barils, avec son espace aquatique tropical et de nombreuses activités pour petits et grands.",
+    "address": "Les Bois-Francs, Les Barils, 27130 Verneuil-d'Avre-et-d'Iton",
+    "phone": "Tél. 0891 701 600 (réservations, service payant)",
+    "info": "Séjours et réservations en ligne sur le site de Center Parcs.",
+    "site": "https://www.centerparcs.fr/fr-fr/france/fp_BF_vacances-les-bois-francs"
+   },
+   {
+    "category": "Famille & enfants",
+    "image": {
+     "src": "/images/Nlgsjhwc9vp7WEvAIz6nmKnEvOc.webp",
+     "alt": "Base de loisirs de Saint-Évroult"
+    },
+    "title": "Base de loisirs de Saint-Évroult",
+    "distance": "30 min",
+    "text": "Autour d'un étang de 7 hectares : accrobranche, tyrolienne, pédalos, mini-golf, jeux gonflables, paintball, pêche et guinguette.",
+    "address": "Étang des Saints-Pères, 61550 Saint-Évroult-Notre-Dame-du-Bois",
+    "phone": "Tél. 06 73 13 70 82",
+    "info": "Ouvert les week-ends et pendant les vacances, d'avril à octobre, de 12 h à 19 h (10 h 30 à 19 h 30 en juillet et août).",
+    "site": "https://www.base-de-loisirs-st-evroult.com/",
+    "instagram": "https://www.instagram.com/labdl61"
+   },
+   {
+    "category": "Famille & enfants",
+    "image": {
+     "src": "/images/l5K14DyHd8GJw2mvs3BLcVaLKxk.webp",
+     "alt": "Manufacture Bohin"
+    },
+    "title": "Manufacture Bohin",
+    "distance": "15 min",
+    "text": "La dernière fabrique française d'aiguilles et d'épingles se visite : machines en marche, ateliers et expositions.",
+    "address": "1 le Bourg, 61300 Saint-Sulpice-sur-Risle",
+    "phone": "Tél. 02 33 24 89 38",
+    "info": "Visite libre d'environ 2 h à 2 h 30. Parking gratuit.",
+    "site": "https://www.bohin.com/pages/organiser-sa-visite",
+    "facebook": "https://www.facebook.com/BOHINFrance",
+    "instagram": "https://www.instagram.com/bohin_france/"
+   },
+   {
+    "category": "Gastronomie",
+    "image": {
+     "src": "/images/2O6OQY0zaEY7JsjZfkRjBHMjuNM.webp",
+     "alt": "La Fabriqu'O Délices"
+    },
+    "title": "La Fabriqu'O Délices",
+    "distance": "15 min",
+    "text": "Une adresse de grillades au cœur de L'Aigle : côte de bœuf, tartare, cervelas et le fameux burger « Mac Doudard ».",
+    "address": "6 bis rue Marcel Le Bourgeois, 61300 L'Aigle",
+    "phone": "Tél. 02 33 84 43 85",
+    "info": "",
+    "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d13122377-Reviews-La_Fabriq_O_Delices-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "category": "Gastronomie",
+    "image": {
+     "src": "/images/ZiGWP3PYFw8EDGdScR4Topdjhjs.webp",
+     "alt": "Brasserie La Renaissance"
+    },
+    "title": "Brasserie La Renaissance",
+    "distance": "15 min",
+    "text": "Une brasserie au centre de L'Aigle, place de la Halle, avec une cuisine de produits frais à prix doux.",
+    "address": "8 place de la Halle, 61300 L'Aigle",
+    "phone": "Tél. 02 33 24 22 16",
+    "info": "Horaires à vérifier avant de venir.",
+    "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d5414467-Reviews-Brasserie_La_Renaissance-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "category": "Gastronomie",
+    "image": {
+     "src": "/images/QIXdvW3Zn24dvOouC0GnHXKLTgU.webp",
+     "alt": "Lucky Grill"
+    },
+    "title": "Lucky Grill",
+    "distance": "15 min",
+    "text": "Buffet asiatique à volonté dans un décor moderne et épuré, pratique pour un repas en famille ou entre amis.",
+    "address": "Zone artisanale d'Anglures, 61300 Saint-Sulpice-sur-Risle",
+    "phone": "Tél. 02 33 84 10 80",
+    "info": "",
+    "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d23775052-Reviews-Lucky_Grill_buffet_A_Volonte_Asiatique-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "category": "Gastronomie",
+    "image": {
+     "src": "/images/BkzJ5N7jTHDdJTHegIk61NLlRP4.webp",
+     "alt": "L'Atelier Crêpes & Planches"
+    },
+    "title": "L'Atelier Crêpes & Planches",
+    "distance": "15 min",
+    "text": "Crêpes, galettes et planches à partager dans le centre de L'Aigle, avec une terrasse aux beaux jours.",
+    "address": "13 rue de l'Abreuvoir Saint-Martin, 61300 L'Aigle",
+    "phone": "Tél. 07 65 82 65 05",
+    "info": "Horaires à vérifier avant de venir.",
+    "site": "https://www.tripadvisor.fr/Restaurant_Review-g1483696-d24046757-Reviews-L_atelier_Crepes_Planches-L_Aigle_Orne_Basse_Normandie_Normandy.html"
+   },
+   {
+    "category": "Patrimoine & nature",
+    "image": {
+     "src": "/images/jbUTdWglb3lQJCWeEC0RzCI00.webp",
+     "alt": "Étang de la Croix Lamirault"
+    },
+    "title": "Étang de la Croix Lamirault",
+    "distance": "15 min",
+    "text": "Un étang au bord de la Risle, à L'Aigle, pour une balade tranquille au bord de l'eau.",
+    "address": "Avenue du Mont-Saint-Michel, 61300 L'Aigle",
+    "phone": "",
+    "info": "Balade facile, idéale avec des enfants.",
+    "site": "https://www.google.com/maps/search/?api=1&query=48.760336,0.613993"
+   },
+   {
+    "category": "Patrimoine & nature",
+    "image": {
+     "src": "/images/gAi8DqmvK3usVdcatFC8FygPvw.webp",
+     "alt": "Randonnées au bord de la Risle"
+    },
+    "title": "Randonnées au bord de la Risle",
+    "distance": "Tout près",
+    "text": "La rivière traverse le pays d'Ouche entre moulins, prairies humides et petits ponts de pierre.",
+    "address": "Départ parking rue de l'Hôpital, 27250 Rugles",
+    "phone": "",
+    "info": "Boucle de l'Agrion de Mercure : environ 3 h, balisage rouge.",
+    "site": "https://www.normandie-sud-tourisme.fr/itineraires-randonnees/lagrion-de-mercure/",
+    "instagram": "https://www.instagram.com/normandie_sud_tourisme/"
+   },
+   {
+    "category": "Patrimoine & nature",
+    "image": {
+     "src": "/images/TRF8OG9QQPceJu7rFQ0VK2hKQto.webp",
+     "alt": "Le menhir de Neaufles‑Auvergny"
+    },
+    "title": "Le menhir de Neaufles‑Auvergny",
+    "distance": "Au village",
+    "text": "La Pierre de Gargantua, menhir classé monument historique, à découvrir au détour d'une balade.",
+    "address": "Dans un champ au nord du village, 27250 Neaufles-Auvergny",
+    "phone": "",
+    "info": "Classé monument historique en 1934. Balade « Sur les pas de Gargantua » proposée par l'office de tourisme.",
+    "site": "https://www.normandie-sud-tourisme.fr/wp-content/uploads/2021/06/Sur-les-pas-de-Gargantua.pdf"
+   },
+   {
+    "category": "Patrimoine & nature",
+    "image": {
+     "src": "/images/DZNNwFy7UnSjCCSeabiRdINkLiM.webp",
+     "alt": "Villages et lavoirs normands"
+    },
+    "title": "Villages et lavoirs normands",
+    "distance": "Aux alentours",
+    "text": "Maisons à pans de bois, églises anciennes et lavoirs au fil de l'eau : chaque village a son charme.",
+    "address": "Départ du centre-ville de Rugles (27250)",
+    "phone": "Office de tourisme : 02 32 32 17 17",
+    "info": "Parcours de découverte de Rugles : 2,5 km à pied.",
+    "site": "https://www.normandie-tourisme.fr/itineraire/parcours-de-decouverte-de-la-ville-de-rugles/"
+   },
+   {
+    "category": "Patrimoine & nature",
+    "image": {
+     "src": "/images/gBDjPvNoTFP5RN6fMwqUBTm9gog.webp",
+     "alt": "Marchés de pays"
+    },
+    "title": "Marchés de pays",
+    "distance": "15 min",
+    "text": "Le grand marché de L'Aigle le mardi matin et le marché de Verneuil-sur-Avre le samedi matin : produits frais et ambiance normande.",
+    "address": "Centre-ville de L'Aigle (61300) et de Verneuil-sur-Avre (27130)",
+    "phone": "",
+    "info": "L'Aigle : mardi de 8 h à 13 h, et dimanche matin. Verneuil-sur-Avre : samedi de 8 h à 13 h.",
+    "site": "https://www.jours-de-marche.fr/61300-l-aigle/"
+   }
+  ],
+  "dark": "#634543",
+  "light": "#EBE6D7",
+  "accent": "#DBCFB2",
+  "panelHeight": 520
+ },
+ "carousel": {
+  "items": [
+   {
+    "image": {
+     "src": "/images/KRpStKWbwW1kR57XfOLeuhpQM.webp",
+     "alt": "La Vallée : piscine"
+    },
+    "gite": "La Vallée",
+    "room": "Piscine"
+   },
+   {
+    "image": {
+     "src": "/images/UgTkaAkCBYe79xcWiMX6K1fVsrM.webp",
+     "alt": "La Vallée : piscine"
+    },
+    "gite": "La Vallée",
+    "room": "Piscine"
+   },
+   {
+    "image": {
+     "src": "/images/6obmItVCvL47osfUSGAWWS7o0Q.webp",
+     "alt": "La Vallée : extérieur"
+    },
+    "gite": "La Vallée",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/7zGNx4DcbOgH4YKF1cVAXaBI.webp",
+     "alt": "La Vallée : extérieur"
+    },
+    "gite": "La Vallée",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/7NDwE4sQfj1JFR2EHCQGTSz7o.webp",
+     "alt": "La Vallée : extérieur"
+    },
+    "gite": "La Vallée",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp",
+     "alt": "La Vallée : salon"
+    },
+    "gite": "La Vallée",
+    "room": "Salon"
+   },
+   {
+    "image": {
+     "src": "/images/JexGjQ389Wev8Klo4BvNjIoGyGc.webp",
+     "alt": "La Vallée : cuisine"
+    },
+    "gite": "La Vallée",
+    "room": "Cuisine"
+   },
+   {
+    "image": {
+     "src": "/images/zPmhvpBpTFzHBcXnAUyEo3To8.webp",
+     "alt": "La Vallée : espace repas"
+    },
+    "gite": "La Vallée",
+    "room": "Espace repas"
+   },
+   {
+    "image": {
+     "src": "/images/yMQBLZfSp9NgWtdq0jRjBCMaW0c.webp",
+     "alt": "La Vallée : chambre 1"
+    },
+    "gite": "La Vallée",
+    "room": "Chambre 1"
+   },
+   {
+    "image": {
+     "src": "/images/vrDgcaiwhmliSsrPNVZzYWH4GGk.webp",
+     "alt": "La Vallée : chambre 2"
+    },
+    "gite": "La Vallée",
+    "room": "Chambre 2"
+   },
+   {
+    "image": {
+     "src": "/images/U3StCVjSyL0FmVeNlcbwrn15c.webp",
+     "alt": "La Vallée : chambre 3"
+    },
+    "gite": "La Vallée",
+    "room": "Chambre 3"
+   },
+   {
+    "image": {
+     "src": "/images/CMuUiQWMyyVhhpb6a8PXraft5WA.webp",
+     "alt": "La Vallée : chambre 3"
+    },
+    "gite": "La Vallée",
+    "room": "Chambre 3"
+   },
+   {
+    "image": {
+     "src": "/images/jfTHT8t2yaTQ201YRLa7gEUiyg.webp",
+     "alt": "La Vallée : salle de bain"
+    },
+    "gite": "La Vallée",
+    "room": "Salle de bain"
+   },
+   {
+    "image": {
+     "src": "/images/hp1jSprpgqrUadMsfyO6yf3Uf7g.webp",
+     "alt": "La Vallée : jardin"
+    },
+    "gite": "La Vallée",
+    "room": "Jardin"
+   },
+   {
+    "image": {
+     "src": "/images/yBKxA7dMnoeRNNsSTLwaTRA7Q0.webp",
+     "alt": "La Vallée : jardin"
+    },
+    "gite": "La Vallée",
+    "room": "Jardin"
+   },
+   {
+    "image": {
+     "src": "/images/MkNl7LVe8CoLW7Q9x9En1yDo2M.webp",
+     "alt": "Le Grand Clos : piscine"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Piscine"
+   },
+   {
+    "image": {
+     "src": "/images/K9pZKX5vPYBmsGH1DQJACJEaGjw.webp",
+     "alt": "Le Grand Clos : extérieur"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/z1xTv4ShFCVlP7WRjlDXShi4ydY.webp",
+     "alt": "Le Grand Clos : salon"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Salon"
+   },
+   {
+    "image": {
+     "src": "/images/vQG38glQHI3TL0Ac3vSG8gtoE.webp",
+     "alt": "Le Grand Clos : espace repas"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Espace repas"
+   },
+   {
+    "image": {
+     "src": "/images/X7UBQbFFSteTbn2nlrdHYZ4d0k.webp",
+     "alt": "Le Grand Clos : espace repas"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Espace repas"
+   },
+   {
+    "image": {
+     "src": "/images/rEj81VGPfL1DnjomJjEsqBbhY.webp",
+     "alt": "Le Grand Clos : chambre 1"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Chambre 1"
+   },
+   {
+    "image": {
+     "src": "/images/p8KCfI3CguCln0UrtvvGKWdAI.webp",
+     "alt": "Le Grand Clos : chambre 2"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Chambre 2"
+   },
+   {
+    "image": {
+     "src": "/images/9RkzVCljQZwlIwojUsleX1bX1EE.webp",
+     "alt": "Le Grand Clos : chambre 3"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Chambre 3"
+   },
+   {
+    "image": {
+     "src": "/images/O4pxVfDUIPo5uj9khyWZncqJtpY.webp",
+     "alt": "Le Grand Clos : chambre 4"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Chambre 4"
+   },
+   {
+    "image": {
+     "src": "/images/meq4fM6saZdPZg9mWZTnHnGffOY.webp",
+     "alt": "Le Grand Clos : salle de bain 1"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Salle de bain 1"
+   },
+   {
+    "image": {
+     "src": "/images/15PRI5L4J0mixGxUTz4RTmIArlY.webp",
+     "alt": "Le Grand Clos : salle de bain 2"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Salle de bain 2"
+   },
+   {
+    "image": {
+     "src": "/images/3uwi31sUHRyowSjq2tQhIFEWUNA.webp",
+     "alt": "Le Grand Clos : le gîte"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Le gîte"
+   },
+   {
+    "image": {
+     "src": "/images/RrEX38qVTGnMgDvKBdH8WVgh0g.webp",
+     "alt": "Le Grand Clos : le gîte"
+    },
+    "gite": "Le Grand Clos",
+    "room": "Le gîte"
+   },
+   {
+    "image": {
+     "src": "/images/vrHkDY4r5SzAzfwfwIbQ9dLCKQ.webp",
+     "alt": "La Marnière : piscine"
+    },
+    "gite": "La Marnière",
+    "room": "Piscine"
+   },
+   {
+    "image": {
+     "src": "/images/DGKNu9qBPmXggia0RMOlkITv7Q.webp",
+     "alt": "La Marnière : extérieur"
+    },
+    "gite": "La Marnière",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/nOKGGsurugCYMluOPz1BuvCbQg.webp",
+     "alt": "La Marnière : extérieur"
+    },
+    "gite": "La Marnière",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/kpXwlSNwoh2Ux33T3awpcl8m82k.webp",
+     "alt": "La Marnière : extérieur"
+    },
+    "gite": "La Marnière",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/AEq3jYyr2Kb5TSsA6CgPgmj8QU.webp",
+     "alt": "La Marnière : extérieur"
+    },
+    "gite": "La Marnière",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/zU5TafyVmbq7DPASG6Cl3LgSX5Q.webp",
+     "alt": "La Marnière : extérieur"
+    },
+    "gite": "La Marnière",
+    "room": "Extérieur"
+   },
+   {
+    "image": {
+     "src": "/images/8lMifrqLHQAFTCYnSSorWML1vTg.webp",
+     "alt": "La Marnière : salon"
+    },
+    "gite": "La Marnière",
+    "room": "Salon"
+   },
+   {
+    "image": {
+     "src": "/images/EgSI43O3dypqguAoWClWEfVDU2Y.webp",
+     "alt": "La Marnière : cuisine"
+    },
+    "gite": "La Marnière",
+    "room": "Cuisine"
+   },
+   {
+    "image": {
+     "src": "/images/eruB1qpLMCYnbOHZKMchTwOF0c.webp",
+     "alt": "La Marnière : cuisine"
+    },
+    "gite": "La Marnière",
+    "room": "Cuisine"
+   },
+   {
+    "image": {
+     "src": "/images/9JHmMGdyGxMaKGrUFZuiZlUdfw.webp",
+     "alt": "La Marnière : chambre 1"
+    },
+    "gite": "La Marnière",
+    "room": "Chambre 1"
+   },
+   {
+    "image": {
+     "src": "/images/JELQfkLi8nzyeS9MMEM8KQ3Ls.webp",
+     "alt": "La Marnière : chambre 2"
+    },
+    "gite": "La Marnière",
+    "room": "Chambre 2"
+   },
+   {
+    "image": {
+     "src": "/images/thIWr1E24I7zFr4SyN09RlMI.webp",
+     "alt": "La Marnière : chambre 2"
+    },
+    "gite": "La Marnière",
+    "room": "Chambre 2"
+   },
+   {
+    "image": {
+     "src": "/images/OR5hPMFPN4UluUilFqWylrJtwaU.webp",
+     "alt": "La Marnière : chambre 3"
+    },
+    "gite": "La Marnière",
+    "room": "Chambre 3"
+   },
+   {
+    "image": {
+     "src": "/images/m7V74xUe3F2BL1R6v2tahBEq7YQ.webp",
+     "alt": "La Marnière : salle de bain"
+    },
+    "gite": "La Marnière",
+    "room": "Salle de bain"
+   },
+   {
+    "image": {
+     "src": "/images/qTmHrGoXxiw6iNS3BZRIfyvHc.webp",
+     "alt": "La Marnière : jardin"
+    },
+    "gite": "La Marnière",
+    "room": "Jardin"
+   },
+   {
+    "image": {
+     "src": "/images/5h8IWHj7Nxn9VojoYdJthA8VyaU.webp",
+     "alt": "La Marnière : jardin"
+    },
+    "gite": "La Marnière",
+    "room": "Jardin"
+   },
+   {
+    "image": {
+     "src": "/images/b6xcExyEMx6b7ZKIxgwsqkhpj64.webp",
+     "alt": "La Marnière : le gîte"
+    },
+    "gite": "La Marnière",
+    "room": "Le gîte"
+   },
+   {
+    "image": {
+     "src": "/images/nquhykuxS54uz06RUBge7mFZU.webp",
+     "alt": "La Marnière : le gîte"
+    },
+    "gite": "La Marnière",
+    "room": "Le gîte"
+   },
+   {
+    "image": {
+     "src": "/images/xkz8rRK2b6PQPvC9e21MWFGUtrw.webp",
+     "alt": "La Marnière : le gîte"
+    },
+    "gite": "La Marnière",
+    "room": "Le gîte"
+   },
+   {
+    "image": {
+     "src": "/images/Zy4l5J3ZkQWPnWYOlXHmD7fyBM.webp",
+     "alt": "La Marnière : le gîte"
+    },
+    "gite": "La Marnière",
+    "room": "Le gîte"
+   }
+  ],
+  "gites": [
+   {
+    "name": "La Vallée",
+    "caption": "La maison cocon et sa piscine chauffée",
+    "link": "/gites/la-vallee"
+   },
+   {
+    "name": "Le Grand Clos",
+    "caption": "La grande maison de famille et sa piscine chauffée",
+    "link": "/gites/le-grand-clos"
+   },
+   {
+    "name": "La Marnière",
+    "caption": "La longère normande et sa piscine couverte",
+    "link": "/gites/la-marniere"
+   }
+  ],
+  "label": "Le gîte en images",
+  "hint": "Glissez pour découvrir",
+  "allLabel": "Tous",
+  "linkLabel": "Voir le gîte",
+  "bend": 0.55,
+  "background": "#634543",
+  "ink": "#EBE6D7",
+  "accent": "#CAB88C"
+ },
+ "gites": [
+  {
+   "name": "La Vallée",
+   "slug": "la-vallee",
+   "tagline": "La maison cocon et sa piscine chauffée",
+   "image": {
+    "src": "/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp",
+    "alt": "Le gîte La Vallée à Neaufles-Auvergny"
+   },
+   "gallery": [
+    {
+     "src": "/images/ysi71tjxacnlR7UTXdCfu6FH50.webp",
+     "alt": "La Vallée, photo 2"
+    },
+    {
+     "src": "/images/CcjLOBkZUUZXsEU7H9Hlp34ro.webp",
+     "alt": "La Vallée, photo 3"
+    },
+    {
+     "src": "/images/gl174lzZ3QPenBUQkLNcfNabVtA.webp",
+     "alt": "La Vallée, photo 4"
+    },
+    {
+     "src": "/images/pyrsdNluL4XHjf1IHmx7kgFYnRQ.webp",
+     "alt": "La Vallée, photo 5"
+    }
+   ],
+   "guests": 6,
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "surface": 85,
+   "description": [
+    "La Vallée est une maison chaleureuse et calme, pensée pour se retrouver en famille ou entre amis. Son atout : une piscine couverte et chauffée qui donne directement sur le séjour, pour se baigner en toute saison.",
+    "Dans le jardin clos, une dépendance indépendante abrite la troisième chambre, avec lit double et salle de bain privative, idéale pour plus d’intimité. La maison accueille jusqu’à six voyageurs."
+   ],
+   "equipments": [
+    "Piscine intérieure privée et chauffée, ouverte toute l’année",
+    "Jardin clos",
+    "Dépendance avec chambre et salle de bain privative",
+    "Cuisine équipée",
+    "Lave-linge",
+    "Wifi",
+    "Télévision",
+    "Lit parapluie",
+    "Draps et serviettes fournis",
+    "Parking gratuit sur place"
+   ],
+   "video": "",
+   "booking": "https://www.airbnb.fr/rooms/54159666",
+   "order": 1
+  },
+  {
+   "name": "Le Grand Clos",
+   "slug": "le-grand-clos",
+   "tagline": "La grande maison de famille et sa piscine chauffée",
+   "image": {
+    "src": "/images/obHpxKHiyD2uYtYmFAPgTYZWY.webp",
+    "alt": "Le gîte Le Grand Clos à Neaufles-Auvergny"
+   },
+   "gallery": [
+    {
+     "src": "/images/Lc5ypDPaUoRNDhPDiTyT7vePWeI.webp",
+     "alt": "Le Grand Clos, photo 2"
+    },
+    {
+     "src": "/images/wsQNWQPZcFrOYbuL3Pmd2NjYN08.webp",
+     "alt": "Le Grand Clos, photo 3"
+    },
+    {
+     "src": "/images/LSZ0DEQmchFHmzoyJ7AOPOdxw.webp",
+     "alt": "Le Grand Clos, photo 4"
+    },
+    {
+     "src": "/images/9ORdWlwSRMY7lYdombzw16sQjo.webp",
+     "alt": "Le Grand Clos, photo 5"
+    }
+   ],
+   "guests": 12,
+   "bedrooms": 4,
+   "bathrooms": 3,
+   "surface": 160,
+   "description": [
+    "Le Grand Clos est la maison des grandes tablées. Elle accueille jusqu’à douze voyageurs dans quatre chambres, avec une piscine couverte et chauffée qui donne sur le séjour et se profite en toute saison.",
+    "Dans le jardin clos, une dépendance indépendante abrite la quatrième chambre, avec lit double et salle de bain privative. Parfait pour les familles nombreuses, les cousinades et les week-ends entre amis."
+   ],
+   "equipments": [
+    "Piscine intérieure privée et chauffée, avec bâche, ouverte toute l’année",
+    "Jardin clos",
+    "Dépendance avec chambre et salle de bain privative",
+    "Climatisation",
+    "Cuisine équipée",
+    "Lave-linge",
+    "Wifi",
+    "Télévision",
+    "Draps et serviettes fournis",
+    "Parking gratuit sur place"
+   ],
+   "video": "",
+   "booking": "https://www.airbnb.fr/rooms/1769765681364099890",
+   "order": 2
+  },
+  {
+   "name": "La Marnière",
+   "slug": "la-marniere",
+   "tagline": "La longère normande et sa piscine couverte",
+   "image": {
+    "src": "/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp",
+    "alt": "Le gîte La Marnière à Neaufles-Auvergny"
+   },
+   "gallery": [
+    {
+     "src": "/images/MpExWhDtkKFB3xNFa0lJmi2wQ.webp",
+     "alt": "La Marnière, photo 2"
+    },
+    {
+     "src": "/images/fjvUoyIOm8BycLN4cPEQuHHb8M.webp",
+     "alt": "La Marnière, photo 3"
+    },
+    {
+     "src": "/images/vuLglAbzcu1eDryuLqpGqTTI8.webp",
+     "alt": "La Marnière, photo 4"
+    },
+    {
+     "src": "/images/fokzsKQs9XHO9Fva5QOvoOt7rM.webp",
+     "alt": "La Marnière, photo 5"
+    }
+   ],
+   "guests": 6,
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "surface": 110,
+   "description": [
+    "La Marnière est une longère normande de caractère pour six voyageurs. Au rez-de-chaussée : salle à manger, salon, cuisine, deux salles de bain et buanderie. À l’étage : trois chambres, dont une en enfilade.",
+    "Côté détente, une piscine couverte chauffée selon la saison, un barbecue et un terrain de boules dans le jardin clos. Le linge de maison n’est pas fourni."
+   ],
+   "equipments": [
+    "Piscine intérieure privée, chauffée selon la saison",
+    "Jardin clos avec vue sur la cour et le jardin",
+    "Barbecue",
+    "Terrain de boules",
+    "Cuisine équipée",
+    "Buanderie",
+    "Espace de travail",
+    "Wifi",
+    "Télévision",
+    "Parking gratuit sur place"
+   ],
+   "video": "",
+   "booking": "https://www.airbnb.fr/rooms/35434478",
+   "order": 3
+  }
+ ],
+ "photos": {
+  "bienvenue": "/images/i75gMq605Ig2xqH8LTubDo7iGE.webp",
+  "bandeau": "/images/BTxany3pSa3JBx7BvL3iStT5EFQ.webp",
+  "toit": "/images/ThdEmMaOkzLeHnRtBnFOEBFP9MQ.webp"
+ }
+}

@@ -1,0 +1,182 @@
+/* Gîtes de Neaufles : styles repris des réglages Framer (couleurs, polices, tailles par format). */
+:root {
+    --brun: #634543;
+    --blanc: #EBE6D7;
+    --beige: #CAB88C;
+    --pale: #DBCFB2;
+    --bar: 76px;
+    --ease: cubic-bezier(.22, 1, .36, 1);
+}
+@media (max-width: 1199px) { :root { --bar: 64px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--blanc); color: var(--brun); font-family: Montserrat, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; }
+p, h1, h2, h3 { margin: 0; }
+:focus-visible { outline: 2px solid var(--beige); outline-offset: 3px; }
+
+.menu-sticky { position: sticky; top: 0; z-index: 5; height: var(--bar); }
+.ancre-contact { height: 2px; }
+main { display: block; }
+
+/* ---------- Typographie (styles de texte Framer) ---------- */
+.eyebrow { font-size: 12px; font-weight: 500; letter-spacing: .3em; line-height: 1.4; text-transform: uppercase; color: var(--brun); }
+.h2 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 56px; line-height: 1.06; letter-spacing: -.01em; color: var(--brun); text-wrap: balance; }
+.h1-gite { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 88px; line-height: 1; letter-spacing: -.01em; color: var(--brun); }
+.lead { font-size: 18px; line-height: 1.7; color: var(--brun); }
+.body { font-size: 16px; line-height: 1.7; color: var(--brun); }
+.small { font-size: 13px; line-height: 1.5; letter-spacing: .01em; color: var(--brun); }
+.figure { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 52px; line-height: 1; color: var(--brun); }
+.card-title { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 32px; line-height: 1.1; color: var(--brun); }
+.quote { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-size: 46px; line-height: 1.2; color: var(--blanc); text-align: center; text-wrap: balance; }
+.btn-label { font-size: 12px; font-weight: 600; letter-spacing: .16em; line-height: 1; text-transform: uppercase; text-decoration: none; }
+.brand-small { font-family: Marcellus, serif; font-size: 17px; letter-spacing: .14em; line-height: 1; text-transform: uppercase; color: var(--brun); }
+.center { text-align: center; }
+.light, .blanc { color: var(--blanc) !important; }
+.light-85 { color: rgba(235, 230, 215, .85) !important; }
+.light-80 { color: rgba(235, 230, 215, .8) !important; }
+.pale-text { color: var(--pale) !important; }
+.max-760 { max-width: 760px; }
+.max-560 { max-width: 560px; }
+.link-underline { color: var(--brun); text-decoration: underline; text-underline-offset: 4px; transition: color .25s; }
+
+@media (max-width: 1199px) {
+    .h2 { font-size: 48px; } .h1-gite { font-size: 72px; } .figure { font-size: 48px; } .card-title { font-size: 30px; } .quote { font-size: 40px; }
+}
+@media (max-width: 809px) {
+    .h2 { font-size: 42px; } .h1-gite { font-size: 60px; } .figure { font-size: 44px; } .card-title { font-size: 28px; } .quote { font-size: 34px; } .lead { font-size: 17px; }
+}
+@media (max-width: 639px) {
+    .h2 { font-size: 38px; } .h1-gite { font-size: 52px; } .figure { font-size: 40px; } .quote { font-size: 30px; }
+}
+@media (max-width: 539px) {
+    .h2 { font-size: 36px; } .h1-gite { font-size: 46px; } .card-title { font-size: 26px; } .quote { font-size: 28px; } .lead { font-size: 16px; }
+}
+
+/* ---------- Boutons ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: 17px 30px; border-radius: 999px; border: none; cursor: pointer; font-size: 12px; font-weight: 600; letter-spacing: .16em; line-height: 1; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: background .35s cubic-bezier(.22,.61,.36,1), transform .35s cubic-bezier(.22,.61,.36,1); }
+.btn-foret { background: var(--brun); color: var(--blanc); }
+.btn-clair { background: var(--blanc); color: var(--brun); }
+@media (hover: hover) {
+    .btn:hover { transform: translateY(-2px); }
+    .btn-clair:hover { background: var(--pale); }
+    .link-underline:hover { color: #3f2b2a; }
+}
+
+/* ---------- Animations d'apparition ---------- */
+.rv { opacity: 0; transform: translate3d(var(--rv-x), var(--rv-y), 0) scale(var(--rv-s)) rotate(var(--rv-r)); transition: opacity var(--rv-t) var(--ease) var(--rv-d), transform var(--rv-t) var(--rv-ease) var(--rv-d); }
+.rv.rv-in { opacity: 1; transform: none; }
+.st .st-t { display: inline-block; opacity: 0; filter: blur(10px); transform: translateY(28px); transition: opacity 1s var(--ease), transform 1s cubic-bezier(.3,1.25,.5,1), filter 1s var(--ease); }
+.st-char .st-t { filter: blur(4px); transform: translateX(-6px); transition-duration: .6s; white-space: pre; }
+.st.st-in .st-t { opacity: 1; filter: blur(0); transform: none; }
+@media (prefers-reduced-motion: reduce) {
+    .rv, .st .st-t { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+}
+
+/* ---------- Sections ---------- */
+.section { position: relative; display: flex; flex-direction: column; align-items: center; padding: 128px 40px; background: var(--blanc); overflow: clip; }
+.section.pale { background: var(--pale); }
+.section.brun { background: var(--brun); }
+.content { width: 1200px; max-width: 100%; }
+.stack-center { display: flex; flex-direction: column; align-items: center; }
+.stack-start { display: flex; flex-direction: column; align-items: flex-start; }
+.gap-24 { gap: 24px; } .gap-28 { gap: 28px; } .gap-36 { gap: 36px; } .gap-56 { gap: 56px; } .gap-64 { gap: 64px; }
+.col-text { flex: 1 1 0; min-width: 320px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.entete { width: 680px; max-width: 100%; display: flex; flex-direction: column; gap: 18px; }
+.entete.narrow { width: 640px; gap: 16px; }
+.entete > * { width: 100%; }
+@media (max-width: 1199px) { .section { padding: 104px 32px; } }
+@media (max-width: 809px) { .section { padding: 80px 20px; } .col-text { min-width: 0; } }
+
+.hero-wrap { height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 560px; }
+@media (max-width: 999px) { .hero-wrap { min-height: 620px; } }
+
+/* Bienvenue */
+.bienvenue { display: flex; flex-wrap: wrap; align-items: center; gap: 80px; }
+.chiffres { display: flex; flex-wrap: wrap; gap: 20px; padding-top: 12px; width: 100%; }
+.chiffre { flex: 1 1 0; min-width: 140px; display: flex; flex-direction: column; gap: 8px; padding: 22px 20px 22px 0; border-top: 1px solid var(--beige); }
+.chiffre.rv-in { transition: transform .5s var(--ease), opacity 1s var(--ease); }
+.bienvenue-photo { width: 440px; height: 550px; max-width: 100%; border-radius: 20px; overflow: hidden; }
+.bienvenue-photo img { width: 100%; height: 100%; object-fit: cover; }
+.bienvenue-photo.rv-in { transition: transform .7s var(--ease), box-shadow .7s var(--ease), opacity 1s; }
+@media (hover: hover) {
+    .chiffre.rv-in:hover { transform: translateY(-4px); }
+    .bienvenue-photo.rv-in:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -12px rgba(99, 69, 67, .28); }
+}
+@media (max-width: 1199px) { .bienvenue { flex-direction: column; align-items: stretch; gap: 56px; } .bienvenue-photo { width: 100%; height: 400px; } }
+@media (max-width: 809px) { .bienvenue { gap: 44px; } .bienvenue-photo { height: 340px; } .chiffre { min-width: 100px; padding-right: 8px; } }
+
+/* Localisation */
+.localisation { display: flex; flex-wrap: wrap; align-items: center; gap: 72px; }
+.localisation .col-text > :last-child { width: 100%; }
+.carte { position: relative; flex: 1 1 0; min-width: 320px; height: 560px; border: 6px solid var(--blanc); border-radius: 22px; overflow: hidden; background: var(--beige); filter: grayscale(45%) sepia(22%); }
+.badge { position: absolute; left: 24px; bottom: 24px; z-index: 2; display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 14px; background: var(--blanc); box-shadow: 0 8px 18px -10px rgba(40, 26, 24, .45); }
+.badge > div { display: flex; flex-direction: column; gap: 4px; }
+.toit { width: 46px; height: 15px; object-fit: contain; animation: toitBob 1.8s cubic-bezier(.44,0,.56,1) infinite alternate; }
+@keyframes toitBob { to { transform: translateY(-4px); } }
+@media (max-width: 1199px) { .localisation { flex-direction: column; align-items: stretch; gap: 56px; } .carte { flex: none; width: 100%; height: 480px; } }
+@media (max-width: 809px) { .carte { min-width: 0; height: 420px; } .badge { left: 12px; right: 12px; bottom: 12px; gap: 12px; padding: 12px 14px; } .badge .brand-small { font-size: 14px; } }
+
+/* Les gîtes */
+.grille-gites { width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+.carte-gite { position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 560px; padding: 28px; border-radius: 20px; overflow: hidden; background: var(--brun); text-decoration: none; cursor: pointer; }
+.carte-gite.rv-in { transition: transform .6s var(--ease), box-shadow .6s var(--ease), opacity 1.2s; }
+.carte-gite-photo { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform .9s var(--ease); }
+.carte-gite-voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(99, 69, 67, 0) 35%, rgba(99, 69, 67, .88) 100%); pointer-events: none; }
+.carte-gite-texte { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 10px; pointer-events: none; }
+.carte-gite-infos { display: flex; gap: 18px; padding: 4px 0 6px; }
+@media (hover: hover) {
+    .carte-gite.rv-in:hover { transform: translateY(-10px); box-shadow: 0 24px 48px -12px rgba(99, 69, 67, .35); }
+    .carte-gite:hover .carte-gite-photo { transform: scale(1.08); }
+}
+@media (max-width: 1199px) { .grille-gites { grid-template-columns: repeat(3, 1fr); gap: 16px; } .carte-gite { height: 500px; padding: 22px; } }
+@media (max-width: 809px) { .grille-gites { grid-template-columns: 1fr; } .carte-gite { height: 440px; } }
+
+/* Bandeau */
+.bandeau { position: relative; height: 72vh; min-height: 460px; display: flex; align-items: center; justify-content: center; padding: 128px 40px; overflow: hidden; background: var(--brun); }
+.bandeau-photo { position: absolute; left: 0; right: 0; top: -15%; height: 130%; background-size: cover; background-position: center; }
+.bandeau-voile { position: absolute; inset: 0; background: rgba(99, 69, 67, .5); }
+.bandeau .quote { position: relative; z-index: 1; width: 900px; max-width: 100%; }
+@media (max-width: 809px) { .bandeau { padding: 80px 20px; min-height: 420px; height: 64vh; } }
+
+/* ---------- Fiche gîte ---------- */
+.gite-entete { padding: 48px 40px 40px; }
+.retour { display: inline-flex; align-items: center; gap: 10px; color: var(--brun); transition: transform .35s var(--ease); }
+@media (hover: hover) { .retour:hover { transform: translateX(-4px); } }
+.titres { width: 100%; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.titre { flex: 1 1 0; max-width: 760px; min-width: 320px; display: flex; flex-direction: column; gap: 14px; }
+.photo-principale { width: 100%; height: 560px; border: none; padding: 0; border-radius: 22px; overflow: hidden; cursor: zoom-in; background: var(--pale); }
+.photo-principale img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+@media (hover: hover) { .photo-principale:hover img { transform: scale(1.01); } }
+.carrousel-wrap { height: 760px; }
+.gite-contenu { padding: 40px 40px 96px; }
+.caracteristiques { width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
+.caracteristique { display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 16px; background: var(--pale); color: var(--brun); }
+.caracteristique.rv-in { transition: transform .5s var(--ease), box-shadow .5s var(--ease), opacity 1s; }
+@media (hover: hover) { .caracteristique.rv-in:hover { transform: translateY(-5px); box-shadow: 0 14px 30px -10px rgba(99, 69, 67, .25); } }
+.colonnes { width: 100%; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 64px; }
+.description { flex: 1 1 0; min-width: 320px; display: flex; flex-direction: column; gap: 18px; }
+.equipements { width: 420px; max-width: 100%; display: flex; flex-direction: column; gap: 16px; padding: 32px; border-radius: 20px; background: var(--pale); }
+.equipements ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.video .video-a-venir, .video .video-frame { position: relative; width: 100%; height: 560px; border-radius: 22px; overflow: hidden; background: var(--brun); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-a-venir-photo { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: .45; }
+.lecture { position: relative; z-index: 1; width: 84px; height: 84px; border-radius: 999px; background: rgba(235, 230, 215, .94); display: flex; align-items: center; justify-content: center; animation: lecture 1.4s cubic-bezier(.44,0,.56,1) infinite alternate; }
+@keyframes lecture { to { transform: scale(1.06); } }
+.video-a-venir .btn-label { position: relative; z-index: 1; }
+.boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding-top: 8px; }
+.lightbox { position: fixed; inset: 0; z-index: 1100; display: flex; align-items: center; justify-content: center; padding: 40px; background: rgba(30, 20, 18, .92); cursor: zoom-out; animation: lbIn .4s var(--ease); }
+.lightbox img { max-width: min(800px, 100%); max-height: 100%; border-radius: 14px; object-fit: contain; animation: lbImg .5s var(--ease); }
+@keyframes lbIn { from { opacity: 0; } }
+@keyframes lbImg { from { transform: scale(.92); opacity: 0; } }
+@media (max-width: 1199px) { .carrousel-wrap { height: 680px; } .photo-principale { height: 460px; } .gite-entete { padding: 40px 32px 32px; } .gite-contenu { padding: 32px 32px 88px; } .equipements { width: 100%; } }
+@media (max-width: 809px) {
+    .carrousel-wrap { height: 620px; } .photo-principale { height: 340px; } .gite-entete { padding: 32px 20px 28px; } .gite-contenu { padding: 28px 20px 72px; }
+    .titre { min-width: 0; } .description { min-width: 0; } .colonnes { gap: 40px; } .equipements { padding: 24px; }
+    .caracteristiques { grid-template-columns: 1fr 1fr; } .caracteristique { padding: 18px; }
+    .video .video-a-venir, .video .video-frame { height: 300px; }
+    .boutons .btn { width: 100%; }
+}

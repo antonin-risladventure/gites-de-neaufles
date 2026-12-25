@@ -1,0 +1,231 @@
+{
+ "id": "OML1wHh6m",
+ "type": "FrameNode",
+ "name": "Desktop",
+ "constraintsLocked": false,
+ "fill": "var(--token-MLzqV0YQR)",
+ "gap": "0px",
+ "height": "1000px",
+ "layout": "stack",
+ "left": "0px",
+ "opacity": 1,
+ "overflow": "clip",
+ "padding": "0px",
+ "paddingBottom": "0px",
+ "paddingLeft": "0px",
+ "paddingRight": "0px",
+ "paddingTop": "0px",
+ "stackAlignment": "center",
+ "stackDirection": "vertical",
+ "stackDistribution": "start",
+ "stackWrapEnabled": false,
+ "top": "0px",
+ "transition": {
+  "type": "spring",
+  "duration": "0.4s",
+  "bounce": 0.2,
+  "delay": "0s"
+ },
+ "visible": true,
+ "width": "1200px",
+ "children": [
+  {
+   "id": "FDjTFpm5v",
+   "type": "ComponentInstanceNode",
+   "name": "Menu plein écran",
+   "$componentDisplayName": "MenuPleinEcran",
+   "centerAnchorX": "0%",
+   "centerAnchorY": "0%",
+   "component": "codeFile/WmvuDw6:default",
+   "constraintsLocked": false,
+   "height": "76px",
+   "opacity": 1,
+   "position": "sticky",
+   "positionStickyTop": "0px",
+   "visible": true,
+   "width": "100%",
+   "zIndex": 5,
+   "$control__brand": "Gîtes de Neaufles",
+   "$control__logo": {
+    "src": "data:framer/asset-reference,FbW7Y6OPlliOoYnehqY8drJZDk4.png?originalFilename=toit-brun.png&width=684&height=219",
+    "alt": ""
+   },
+   "$control__links": [
+    {
+     "label": "Le domaine",
+     "href": "/#domaine"
+    },
+    {
+     "label": "Les gîtes",
+     "href": "/#gites"
+    },
+    {
+     "label": "Alentours",
+     "href": "/#alentours"
+    },
+    {
+     "label": "Contact",
+     "href": "/#contact"
+    }
+   ],
+   "$control__gites": [
+    {
+     "name": "La Vallée",
+     "image": {
+      "src": "data:framer/asset-reference,Y3guzdj7Ij2o6VYV6aQ1PEXY.jpg?originalFilename=a7595c33-75fe-4c8c-b458-fad4c02e961c.jpg&width=1920&height=2560",
+      "alt": "La Vallée"
+     },
+     "link": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "la-vallee"
+     }
+    },
+    {
+     "name": "Le Grand Clos",
+     "image": {
+      "src": "data:framer/asset-reference,obHpxKHiyD2uYtYmFAPgTYZWY.jpg?originalFilename=dc16d1b4-7aa3-4ae4-8314-4d5ccc64cd6b.jpg&width=1920&height=2560",
+      "alt": "Le Grand Clos"
+     },
+     "link": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "le-grand-clos"
+     }
+    },
+    {
+     "name": "La Marnière",
+     "image": {
+      "src": "data:framer/asset-reference,iBy8XfNZUUxXbZro2zgGB6t87yQ.jpg?originalFilename=72a84bb7-d95e-4345-b331-19fcba0e75d6.jpg&width=1920&height=1440",
+      "alt": "La Marnière"
+     },
+     "link": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "la-marniere"
+     }
+    }
+   ],
+   "$control__kicker": "Gîtes de charme · Normandie",
+   "$control__tagline": "Trois maisons, trois piscines couvertes, à Neaufles-Auvergny.",
+   "$control__phone": "07 50 28 80 07",
+   "$control__phone2": "06 47 98 50 10",
+   "$control__email": "cng27250@gmail.com",
+   "$control__place": "Neaufles-Auvergny · Normandie",
+   "$control__ctaLabel": "Réserver",
+   "$control__ctaLink": "/#contact",
+   "$control__bar": "#EBE6D7",
+   "$control__ink": "#634543",
+   "$control__overlay": "#634543",
+   "$control__light": "#EBE6D7",
+   "$control__accent": "#CAB88C"
+  },
+  {
+   "id": "HBZ9tRXVi",
+   "type": "ComponentInstanceNode",
+   "$componentDisplayName": "Navigation",
+   "centerAnchorX": "0%",
+   "centerAnchorY": "0%",
+   "component": "NgCYXMlgG",
+   "constraintsLocked": false,
+   "height": "auto",
+   "opacity": 1,
+   "position": "sticky",
+   "positionStickyTop": "0px",
+   "visible": false,
+   "width": "100%",
+   "zIndex": 5,
+   "$control__variant": "rmpr0KQnz"
+  },
+  {
+   "id": "VUVPJXPSI",
+   "type": "PlaceholderNode",
+   "position": "relative",
+   "visible": true
+  },
+  {
+   "id": "VIRKjQqU5",
+   "type": "ComponentInstanceNode",
+   "name": "Pied de page verre",
+   "$componentDisplayName": "PiedDePageVerre",
+   "component": "codeFile/qEH_cot:default",
+   "height": "auto",
+   "opacity": 1,
+   "position": "relative",
+   "visible": true,
+   "width": "100%",
+   "$control__photo": {
+    "src": "data:framer/asset-reference,MpExWhDtkKFB3xNFa0lJmi2wQ.jpg?originalFilename=fd768d9c-0307-49d7-84d1-c206b344ca79.jpg&width=1920&height=933",
+    "alt": ""
+   },
+   "$control__brand": "Gîtes de Neaufles",
+   "$control__eyebrow": "Réservation",
+   "$control__anchorId": "",
+   "$control__headline": "Préparons votre séjour",
+   "$control__subline": "Une question, une envie de dates ? Appelez‑nous ou écrivez‑nous par e‑mail : nous vous répondons rapidement avec les disponibilités et les tarifs.",
+   "$control__phone": "07 50 28 80 07",
+   "$control__phone2": "06 47 98 50 10",
+   "$control__email": "cng27250@gmail.com",
+   "$control__address": "27250 Neaufles-Auvergny, Eure, Normandie",
+   "$control__gites": [
+    {
+     "label": "La Vallée",
+     "href": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "la-vallee"
+     }
+    },
+    {
+     "label": "Le Grand Clos",
+     "href": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "le-grand-clos"
+     }
+    },
+    {
+     "label": "La Marnière",
+     "href": {
+      "href": "/gites/:PuxAdwFPp",
+      "collectionItem": "la-marniere"
+     }
+    }
+   ],
+   "$control__domaine": [
+    {
+     "label": "Accueil",
+     "href": "/"
+    },
+    {
+     "label": "Le domaine",
+     "href": "/#domaine"
+    },
+    {
+     "label": "Alentours",
+     "href": "/#alentours"
+    },
+    {
+     "label": "Contact",
+     "href": "/"
+    }
+   ],
+   "$control__reserver": [
+    {
+     "label": "La Vallée",
+     "href": "https://www.airbnb.fr/rooms/54159666"
+    },
+    {
+     "label": "Le Grand Clos",
+     "href": "https://www.airbnb.fr/rooms/1769765681364099890"
+    },
+    {
+     "label": "La Marnière",
+     "href": "https://www.airbnb.fr/rooms/35434478"
+    }
+   ],
+   "$control__wordmark": "Neaufles",
+   "$control__copyright": "© 2026 Gîtes de Neaufles",
+   "$control__place": "Neaufles-Auvergny · Normandie",
+   "$control__credits": "Photos : Unsplash, Normandie Tourisme, Office de tourisme Normandie Sud Eure et Wikimedia Commons (CC BY-SA : Poudou99, Djampa, René Dinkel, Loguer)",
+   "$control__tint": "rgb(99, 69, 67)",
+   "$control__ink": "#F4EFE3",
+   "$control__accent": "#DBCFB2"
+  }
+ ]
+}
