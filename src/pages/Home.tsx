@@ -2,7 +2,6 @@ import * as React from "react"
 import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
-import IntroPinceau from "../framer/IntroPinceau"
 import HeroLuxe from "../components/HeroLuxe"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
@@ -46,19 +45,15 @@ export default function Home() {
     const gites = C.gites as any[]
     return (
         <>
-            <IntroPinceau {...C.intro} />
             <HeroLuxe
-                photos={[
-                    { image: withBase("/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp"), position: "50% 45%", label: "La Vallée · la piscine" },
-                    { image: withBase("/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp"), position: "50% 50%", label: "La Marnière" },
-                    { image: withBase("/images/MkNl7LVe8CoLW7Q9x9En1yDo2M.webp"), position: "50% 55%", label: "Le Grand Clos · la piscine" },
-                    { image: withBase("/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp"), position: "50% 60%", label: "La Vallée · le salon" },
-                ]}
-                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i] }))}
-                kicker="Neaufles‑Auvergny · Normandie"
-                title="Gîtes de charme"
-                accent="en Normandie"
+                photo={withBase("/images/TRF8OG9QQPceJu7rFQ0VK2hKQto.webp")}
+                position="50% 40%"
+                legend="Le menhir de Neaufles‑Auvergny · la Pierre de Gargantua"
+                logo={C.menu.logo.src}
+                brand={C.menu.brand}
+                kicker="Gîtes de charme · Normandie"
                 text="Trois maisons, trois piscines couvertes, au bout d’un chemin de campagne. À 1h45 de Paris."
+                gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i] }))}
                 ctaLabel={C.hero.ctaLabel}
                 ctaLink="#gites"
             />

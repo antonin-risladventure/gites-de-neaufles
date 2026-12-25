@@ -1,91 +1,107 @@
 import * as React from "react"
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useLayoutEffect, useRef, useState } from "react"
 
 /**
- * Hero « plein écran luxe » : une grande photo plein écran qui avance très lentement,
- * les photos se relaient en fondu, titre centré élégant, les trois gîtes en bas.
- * Tout en CSS (opacité + transform) : aucun calcul au défilement.
+ * Hero « plein écran luxe » avec l'intro intégrée.
+ *
+ * Intro (une fois par visite) : écran beige, le logo (le toit) apparaît et « GÎTES DE NEAUFLES »
+ * s'écrit lettre par lettre dans la typo du menu (Marcellus). Puis le beige se lève comme un rideau
+ * et dévoile la photo du menhir : le logo ne bouge pas, il passe simplement du brun au blanc.
+ * Visites suivantes : on arrive directement sur le hero.
+ *
+ * Tout en CSS (opacité, transform, clip-path) : aucun calcul au défilement.
  * Styles : préfixe .hl- dans src/styles.css.
  */
 
-type Photo = { image: string; position?: string; label: string }
 type Gite = { name: string; link: string }
-
-const DUREE = 6500
 
 function sized(src: string, w: number) {
     return src.replace(/\.webp$/, "-" + w + ".webp")
 }
 
-export default function HeroLuxe({ photos, gites, kicker, title, accent, text, ctaLabel, ctaLink }: {
-    photos: Photo[]; gites: Gite[]; kicker: string; title: string; accent: string; text: string; ctaLabel: string; ctaLink: string
+type Phase = "intro" | "rideau" | "in"
+
+// Décidé une seule fois par chargement de page (et une fois par visite grâce à sessionStorage).
+let jouerIntro: boolean | null = null
+function doitJouerIntro(): boolean {
+    if (jouerIntro !== null) return jouerIntro
+    let played = false
+    try { played = !!sessionStorage.getItem("gdn-intro"); sessionStorage.setItem("gdn-intro", "1") } catch (e) {}
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    jouerIntro = !played && !reduce
+    return jouerIntro
+}
+
+export default function HeroLuxe({ photo, position, legend, logo, brand, kicker, text, gites, ctaLabel, ctaLink }: {
+    photo: string; position?: string; legend: string; logo: string; brand: string; kicker: string; text: string; gites: Gite[]; ctaLabel: string; ctaLink: string
 }) {
     const rootRef = useRef<HTMLElement>(null)
-    const [ready, setReady] = useState(false)
-    const [i, setI] = useState(0)
-    const [visible, setVisible] = useState(true)
-    const [loaded, setLoaded] = useState<Set<number>>(() => new Set([0]))
+    const [phase, setPhase] = useState<Phase>("in")
+    const [intro, setIntro] = useState(false)
+    const [shown, setShown] = useState(false)
 
-    // Attend la fin de l'intro au pinceau avant l'entrée en scène.
-    useEffect(() => {
-        const go = () => setReady(true)
-        if ((window as any).__gdnIntroActive) {
-            window.addEventListener("gdn:intro-done", go, { once: true })
-            const safety = setTimeout(go, 6000)
-            return () => { window.removeEventListener("gdn:intro-done", go); clearTimeout(safety) }
+    // Décision avant le premier affichage : intro ou arrivée directe.
+    useLayoutEffect(() => {
+        if (!doitJouerIntro()) {
+            const t = setTimeout(() => setShown(true), 40)
+            return () => clearTimeout(t)
         }
-        const t = setTimeout(go, 80)
-        return () => clearTimeout(t)
+        setIntro(true)
+        setPhase("intro")
+        const html = document.documentElement
+        html.style.overflow = "hidden"
+        window.scrollTo(0, 0)
+        const timers: any[] = []
+        // Les lettres s'écrivent dès que la police est prête (ou au bout d'1 s au pire).
+        const start = () => {
+            setShown(true)
+            timers.push(setTimeout(() => setPhase("rideau"), 2100))
+            timers.push(setTimeout(() => { setPhase("in"); html.style.overflow = "" }, 3300))
+            timers.push(setTimeout(() => { setIntro(false); jouerIntro = false }, 3500))
+        }
+        const fonts: any = (document as any).fonts
+        let started = false
+        const go = () => { if (!started) { started = true; start() } }
+        const fallback = setTimeout(go, 1000)
+        if (fonts && fonts.load) fonts.load("40px Marcellus").then(go).catch(go)
+        return () => { clearTimeout(fallback); timers.forEach(clearTimeout); html.style.overflow = "" }
     }, [])
 
-    useEffect(() => {
-        const el = rootRef.current
-        if (!el) return
-        const io = new IntersectionObserver((e) => setVisible(e[0].isIntersecting), { threshold: 0.05 })
-        io.observe(el)
-        return () => io.disconnect()
-    }, [])
+    const letters = (s: string, offset: number) =>
+        Array.from(s).map((c, k) => (
+            <span key={k} className="hl-l" style={{ transitionDelay: (offset + k * 0.055).toFixed(3) + "s" }}>{c === " " ? "\u00a0" : c}</span>
+        ))
 
-    // Diaporama : on ne charge que la photo suivante, juste avant d'en avoir besoin.
-    useEffect(() => {
-        const next = (i + 1) % photos.length
-        setLoaded((o) => (o.has(next) ? o : new Set([...o, next])))
-        if (!ready || !visible || photos.length < 2) return
-        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
-        const t = setTimeout(() => setI(next), DUREE)
-        return () => clearTimeout(t)
-    }, [ready, visible, i, photos.length])
+    const words = brand.split(" ")
+    // « Gîtes de » sur la première ligne, « Neaufles » sur la deuxième (téléphone) ; une seule ligne sur grand écran.
+    const first = words.slice(0, -1).join(" ")
+    const last = words[words.length - 1]
 
-    const words = title.split(" ")
     return (
-        <section ref={rootRef} className={"hl" + (ready ? " in" : "")} aria-label="Bienvenue aux Gîtes de Neaufles">
-            {photos.map((p, k) => (
-                <div key={k} className={"hl-slide" + (k === i ? " on" : "") + (k % 2 ? " hl-alt" : "")} aria-hidden="true">
-                    {loaded.has(k) ? (
-                        <img
-                            src={sized(p.image, 2048)}
-                            srcSet={sized(p.image, 1024) + " 1024w, " + sized(p.image, 2048) + " 2048w"}
-                            sizes="(max-width: 809px) 60vw, 100vw"
-                            alt=""
-                            style={{ objectPosition: p.position || "50% 50%" }}
-                            decoding={k === 0 ? "sync" : "async"}
-                            {...({ fetchpriority: k === 0 ? "high" : "low" } as any)}
-                        />
-                    ) : null}
-                </div>
-            ))}
+        <section ref={rootRef} className={"hl hl-" + phase + (shown ? " in" : "") + (intro ? " hl-avec-intro" : "")} aria-label="Bienvenue aux Gîtes de Neaufles">
+            <div className="hl-photo" aria-hidden="true">
+                <img
+                    src={sized(photo, 2048)}
+                    srcSet={sized(photo, 1024) + " 1024w, " + sized(photo, 2048) + " 1280w"}
+                    sizes="100vw"
+                    alt=""
+                    style={{ objectPosition: position || "50% 50%" }}
+                    decoding="sync"
+                    {...({ fetchpriority: "high" } as any)}
+                />
+            </div>
             <div className="hl-voile" aria-hidden="true" />
+            {intro ? <div className="hl-store" aria-hidden="true" /> : null}
 
             <div className="hl-centre">
-                <span className="hl-kicker"><span className="hl-trait" />{kicker}<span className="hl-trait" /></span>
-                <h1 className="hl-titre" aria-label={title + " " + accent}>
-                    <span className="hl-ligne" aria-hidden="true">
-                        {words.map((w, k) => <span key={k} className="hl-mot"><span style={{ transitionDelay: (0.35 + k * 0.08) + "s" }}>{w}</span></span>)}
-                    </span>
-                    <span className="hl-ligne" aria-hidden="true">
-                        <span className="hl-mot"><span className="accent" style={{ transitionDelay: (0.4 + words.length * 0.08) + "s" }}>{accent}</span></span>
-                    </span>
+                <img className="hl-logo" src={logo} alt="" />
+                <h1 className="hl-marque" aria-label={brand}>
+                    <span className="hl-marque-l1" aria-hidden="true">{letters(first, 0.35)}</span>
+                    <span className="hl-espace" aria-hidden="true"> </span>
+                    <span className="hl-marque-l2" aria-hidden="true">{letters(last, 0.35 + (first.length + 1) * 0.055)}</span>
                 </h1>
+                <span className="hl-filet" aria-hidden="true" />
+                <span className="hl-kicker">{kicker}</span>
                 <p className="hl-chapo">{text}</p>
                 <a className="hl-cta" href={ctaLink}>
                     <span className="hl-cta-fond" aria-hidden="true" />
@@ -94,10 +110,7 @@ export default function HeroLuxe({ photos, gites, kicker, title, accent, text, c
             </div>
 
             <div className="hl-bas">
-                <span className="hl-legende" aria-hidden="true">
-                    <span className="hl-legende-num">{String(i + 1).padStart(2, "0")} / {String(photos.length).padStart(2, "0")}</span>
-                    <span key={i} className="hl-legende-nom">{photos[i].label}</span>
-                </span>
+                <span className="hl-legende">{legend}</span>
                 <nav className="hl-gites" aria-label="Nos trois gîtes">
                     {gites.map((g, k) => (
                         <React.Fragment key={k}>
