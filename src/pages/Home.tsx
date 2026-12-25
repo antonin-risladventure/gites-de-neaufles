@@ -3,14 +3,14 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
 import IntroPinceau from "../framer/IntroPinceau"
-import HeroCadre from "../components/HeroCadre"
+import HeroMot from "../components/HeroMot"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
 import TabletteMurale from "../components/TabletteMurale"
 import { Reveal } from "../components/Reveal"
 import { Eyebrow, Lines, Marquee, Para, ScrollWords, Volets } from "../components/Motion"
-import { BigFigure, GitesHorizontal, Stamp, Statement } from "../components/Editorial"
+import { BigFigure, GitesHorizontal, Stamp } from "../components/Editorial"
 
 const C: any = content
 
@@ -47,14 +47,20 @@ export default function Home() {
     return (
         <>
             <IntroPinceau {...C.intro} />
-            <HeroCadre
-                scenes={SCENES}
+            <HeroMot
+                word="Neaufles"
+                photos={[
+                    withBase("/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp"),
+                    withBase("/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp"),
+                    withBase("/images/MkNl7LVe8CoLW7Q9x9En1yDo2M.webp"),
+                    withBase("/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp"),
+                ]}
                 gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i], image: C.hero["image" + i].src }))}
                 kicker="Pays d’Ouche · Normandie"
                 caption={C.hero.captionLine1}
-                title="Gîtes de charme"
-                accent="en Normandie"
-                text="Trois maisons, trois piscines couvertes, à Neaufles‑Auvergny dans l’Eure."
+                title="Gîtes de charme à"
+                accent="Neaufles‑Auvergny"
+                text="Trois maisons, trois piscines couvertes, au bout d’un chemin de campagne dans l’Eure. À 15 minutes de Center Parcs."
                 ctaLabel={C.hero.ctaLabel}
                 ctaLink="#gites"
                 logo={C.photos.toit}
@@ -63,17 +69,14 @@ export default function Home() {
             <section className="section ed-sec" id="intro">
                 <div className="content ed-manifeste">
                     <div className="ed-kick"><span className="ed-num">(01)</span><Eyebrow text="Bienvenue" /></div>
-                    <Statement
-                        className="ed-giant"
-                        parts={[
-                            "Le *calme*",
-                            { img: img(withBase("/images/hp1jSprpgqrUadMsfyO6yf3Uf7g.webp"), 512), shape: "arch" },
-                            "de la campagne, le confort",
-                            { img: img(withBase("/images/8lMifrqLHQAFTCYnSSorWML1vTg.webp"), 512), shape: "pill" },
-                            "d’une *maison*",
-                            { img: img(withBase("/images/KRpStKWbwW1kR57XfOLeuhpQM.webp"), 512), shape: "circle" },
-                        ]}
-                    />
+                    <div className="ed-bv">
+                        <Lines className="ed-giant ed-bv-titre" text="Le *calme* de la campagne, le confort d’une *maison*" />
+                        <div className="ed-bv-photo">
+                            <Volets className="ed-bv-arche" delay={0.15}>
+                                <img src={img(C.photos.bienvenue, 1024)} srcSet={img(C.photos.bienvenue, 1024) + " 1024w, " + img(C.photos.bienvenue, 2048) + " 2048w"} sizes="(max-width: 809px) 90vw, 420px" alt="La campagne normande autour des gîtes" loading="lazy" />
+                            </Volets>
+                        </div>
+                    </div>
                     <div className="ed-manifeste-bas">
                         <Stamp text="GÎTES DE NEAUFLES · PAYS D’OUCHE · NORMANDIE · " logo={C.photos.toit} />
                         <Para className="lead ed-manifeste-texte" delay={0.2}>
