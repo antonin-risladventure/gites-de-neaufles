@@ -382,7 +382,7 @@ export default function CarrouselGites(props) {
                 border: "1px solid " + (filter === value ? ink : "rgba(235,230,215,0.28)"), cursor: "pointer", borderRadius: 999,
                 padding: mobile ? "8px 13px" : "9px 16px", whiteSpace: "nowrap", flex: "0 0 auto",
                 background: filter === value ? ink : "transparent", color: filter === value ? background : ink,
-                fontFamily: "Montserrat, sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase",
+                fontFamily: "var(--sans)", fontSize: 11, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase",
                 transition: "background .25s, color .25s, border-color .25s",
             }}
         >
@@ -408,9 +408,9 @@ export default function CarrouselGites(props) {
             role="region"
             aria-roledescription="carrousel"
             aria-label={label}
-            style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden", background: background, color: ink, fontFamily: "Montserrat, sans-serif", outline: "none" }}
+            style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden", background: background, color: ink, fontFamily: "var(--sans)", outline: "none" }}
         >
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&display=swap');" +
+            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');" +
                 ".cg-btn{transition:transform .3s cubic-bezier(.3,1.6,.5,1),background .3s}@media (hover:hover){.cg-btn:hover{transform:translateY(-2px);background:rgba(235,230,215,0.18)!important}}" +
                 ".cg-tabs{scrollbar-width:none}.cg-tabs::-webkit-scrollbar{display:none}" +
                 "@keyframes cgIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.cg-in>*{animation:cgIn .7s cubic-bezier(.2,.9,.1,1) both}.cg-in>*:nth-child(2){animation-delay:.06s}.cg-in>*:nth-child(3){animation-delay:.12s}" +
@@ -435,7 +435,7 @@ export default function CarrouselGites(props) {
             <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: mobile ? "0 20px 22px" : "0 48px 36px", display: "flex", flexDirection: mobile ? "column" : "row", gap: mobile ? 16 : 24, justifyContent: "space-between", alignItems: mobile ? "stretch" : "flex-end", pointerEvents: "none" }}>
                 <div key={filter + "-" + cur} className={live ? "cg-in" : undefined} aria-live="polite" style={{ display: "flex", flexDirection: "column", gap: 6, maxWidth: 520, textShadow: "0 2px 18px rgba(40,26,24,0.45)" }}>
                     <span style={{ fontSize: 11, fontWeight: 600, letterSpacing: "0.2em", textTransform: "uppercase", color: accent }}>{item.gite}</span>
-                    <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: mobile ? 34 : 52, lineHeight: 1 }}>{item.room}</span>
+                    <span style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? 34 : 52, lineHeight: 1 }}>{item.room}</span>
                     {info.caption || (info.link && !fixed) ? (
                         <span style={{ display: "flex", flexWrap: "wrap", gap: "4px 14px", alignItems: "baseline", fontSize: 13, opacity: 0.9 }}>
                             {info.caption ? <span>{info.caption}</span> : null}
@@ -444,8 +444,8 @@ export default function CarrouselGites(props) {
                     ) : null}
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 18, justifyContent: "space-between", pointerEvents: "auto" }}>
-                    <span style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 22, fontWeight: 600, minWidth: 74 }}>
-                        {pad2(Math.min(cur, n - 1) + 1)} <span style={{ fontSize: 14, opacity: 0.55, fontFamily: "Montserrat, sans-serif", fontWeight: 400 }}>/ {pad2(n)}</span>
+                    <span style={{ fontFamily: "var(--display)", fontSize: 22, fontWeight: 600, minWidth: 74 }}>
+                        {pad2(Math.min(cur, n - 1) + 1)} <span style={{ fontSize: 14, opacity: 0.55, fontFamily: "var(--sans)", fontWeight: 400 }}>/ {pad2(n)}</span>
                     </span>
                     <span aria-hidden="true" style={{ width: mobile ? 90 : 130, height: 2, borderRadius: 2, background: "rgba(235,230,215,0.2)", overflow: "hidden" }}>
                         <span style={{ display: "block", height: "100%", width: "100%", background: ink, transformOrigin: "0 50%", transform: "scaleX(" + (n ? (Math.min(cur, n - 1) + 1) / n : 0) + ")", transition: "transform .7s cubic-bezier(.2,.9,.1,1)" }} />

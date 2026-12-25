@@ -291,35 +291,35 @@ const CSS = `
 .ha-caption{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.08em;color:rgba(235,230,215,.85)}
 .ha-copy{position:absolute;z-index:10;left:40px;bottom:56px;width:min(640px,52%);display:grid}
 .ha-copy>.ha-text{grid-area:1/1;align-self:end}
-.ha-kicker{display:flex;align-items:center;gap:14px;font-family:Montserrat,sans-serif;font-size:12px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#DBCFB2;margin:0 0 18px}
+.ha-kicker{display:flex;align-items:center;gap:14px;font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#DBCFB2;margin:0 0 18px}
 .ha-num{font-family:'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.06em;color:rgba(235,230,215,.6);font-size:11px}
-.ha-title{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(46px,6.4vw,104px);line-height:.98;letter-spacing:-.015em;color:#EBE6D7;margin:0;text-wrap:balance;text-shadow:0 2px 30px rgba(20,12,10,.25)}
-.ha-h1{font-size:clamp(52px,7.6vw,124px)}
+.ha-title{font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,100px);line-height:.92;letter-spacing:-.045em;color:#EBE6D7;margin:0;text-wrap:balance;text-shadow:0 2px 30px rgba(20,12,10,.25)}
+.ha-h1{font-size:clamp(50px,7.4vw,128px)}
 .ha-line{display:block;overflow:hidden;padding-bottom:.06em}
 .ha-line>span{display:block;transform:translateY(105%);transition:transform 1.3s cubic-bezier(.22,1,.36,1)}
 .ha-ready .ha-line>span{transform:none}
-.ha-body{font-family:Montserrat,sans-serif;font-size:17px;line-height:1.65;color:rgba(235,230,215,.88);margin:20px 0 0;max-width:480px}
+.ha-body{font-family:var(--sans);font-size:17px;line-height:1.65;color:rgba(235,230,215,.88);margin:20px 0 0;max-width:480px}
 .ha-text:first-child .ha-kicker,.ha-text:first-child .ha-body{opacity:0;transform:translateY(14px);transition:opacity 1s ease .7s,transform 1s cubic-bezier(.22,1,.36,1) .7s}
 .ha-ready .ha-text:first-child .ha-kicker,.ha-ready .ha-text:first-child .ha-body{opacity:1;transform:none}
 .ha-cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:30px}
-.ha-btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;border-radius:999px;background:#EBE6D7;color:#634543;text-decoration:none;font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;transition:transform .35s cubic-bezier(.22,1,.36,1),background .35s}
+.ha-btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;border-radius:999px;background:#EBE6D7;color:#634543;text-decoration:none;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;transition:transform .35s cubic-bezier(.22,1,.36,1),background .35s}
 .ha-btn span{transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .ha-chips{display:flex;flex-wrap:wrap;gap:8px}
-.ha-chip{padding:10px 16px;border-radius:999px;border:1px solid rgba(235,230,215,.45);color:#EBE6D7;text-decoration:none;font-family:Montserrat,sans-serif;font-size:12px;font-weight:500;letter-spacing:.06em;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:rgba(235,230,215,.08);transition:background .3s,border-color .3s}
+.ha-chip{padding:10px 16px;border-radius:999px;border:1px solid rgba(235,230,215,.45);color:#EBE6D7;text-decoration:none;font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.06em;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:rgba(235,230,215,.08);transition:background .3s,border-color .3s}
 @media (hover:hover){.ha-btn:hover{transform:translateY(-2px);background:#fff}.ha-btn:hover span{transform:translateX(4px)}.ha-chip:hover{background:rgba(235,230,215,.2);border-color:rgba(235,230,215,.8)}}
-.ha-doorlabel{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-family:Montserrat,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#EBE6D7;text-shadow:0 1px 12px rgba(20,12,10,.5);pointer-events:none}
+.ha-doorlabel{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#EBE6D7;text-shadow:0 1px 12px rgba(20,12,10,.5);pointer-events:none}
 .ha-dot{width:7px;height:7px;border-radius:9px;background:#EBE6D7;animation:haDot 1.8s ease-out infinite}
 @keyframes haDot{0%{box-shadow:0 0 0 0 rgba(235,230,215,.7)}70%{box-shadow:0 0 0 10px rgba(235,230,215,0)}100%{box-shadow:0 0 0 0 rgba(235,230,215,0)}}
 .ha-rail{position:absolute;z-index:10;right:40px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:26px;padding-left:22px;opacity:0;transition:opacity 1s ease 1.1s}
 .ha-ready .ha-rail{opacity:1}
 .ha-rail-line{position:absolute;left:0;top:6px;bottom:6px;width:1px;background:rgba(235,230,215,.25)}
 .ha-rail-line span{position:absolute;left:0;top:0;width:1px;background:#EBE6D7}
-.ha-rail-item{display:flex;align-items:baseline;gap:10px;font-family:Montserrat,sans-serif;color:rgba(235,230,215,.45);transition:color .5s}
+.ha-rail-item{display:flex;align-items:baseline;gap:10px;font-family:var(--sans);color:rgba(235,230,215,.45);transition:color .5s}
 .ha-rail-item.on,.ha-rail-item.done{color:#EBE6D7}
 .ha-rail-num{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10px}
 .ha-rail-label{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .6s cubic-bezier(.22,1,.36,1)}
 .ha-rail-item.on .ha-rail-label{max-width:140px}
-.ha-hint{position:absolute;z-index:10;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(235,230,215,.8);white-space:nowrap}
+.ha-hint{position:absolute;z-index:10;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(235,230,215,.8);white-space:nowrap}
 .ha-hint{visibility:hidden}.ha-ready .ha-hint{visibility:visible;animation:haIn 1s ease 1.4s both}
 @keyframes haIn{from{opacity:0}}
 .ha-mouse{width:18px;height:28px;border:1.5px solid rgba(235,230,215,.7);border-radius:10px;position:relative}

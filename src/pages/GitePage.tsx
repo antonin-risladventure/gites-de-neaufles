@@ -2,7 +2,8 @@ import * as React from "react"
 import { useEffect, useState } from "react"
 import content, { withBase } from "../data/site"
 import CarrouselGites from "../framer/CarrouselGites"
-import { Reveal, SplitText } from "../components/Reveal"
+import { Counter, DrawIcon, Eyebrow, Letters, Lines, Para, TickList, Unveil, Volets } from "../components/Motion"
+import { Stamp } from "../components/Editorial"
 import { IconArrowLeft, IconBath, IconBed, IconPlay, IconRuler, IconUsers } from "../components/Icons"
 
 const C: any = content
@@ -46,20 +47,21 @@ export default function GitePage({ slug }: { slug: string }) {
         <>
             <section className="section gite-entete">
                 <div className="content stack-start gap-28">
-                    <a href={withBase("/#gites")} className="retour btn-label">
+                    <Para as="a" href={withBase("/#gites")} className="retour btn-label" delay={0}>
                         <IconArrowLeft />Tous les gîtes
-                    </a>
+                    </Para>
                     <div className="titres">
                         <div className="titre">
-                            <p className="eyebrow">Gîte de charme · Neaufles‑Auvergny</p>
-                            <SplitText as="h1" className="h1-gite" text={gite.name} />
-                            <Reveal as="p" className="lead" delay={0.2}>{gite.tagline}</Reveal>
+                            <div className="ed-kick"><span className="ed-num">({String((C.gites as any[]).indexOf(gite) + 1).padStart(2, "0")})</span><Eyebrow text="Gîte de charme · Neaufles‑Auvergny" /></div>
+                            <Letters className="h1-gite" text={gite.name} delay={0.15} />
+                            <Para className="ed-tagline" delay={0.45}>{gite.tagline}</Para>
                         </div>
-                        <a className="btn btn-foret" href="#contact">Demander les disponibilités</a>
+                        <Para as="a" className="btn btn-foret" href="#contact" delay={0.6}>Demander les disponibilités</Para>
                     </div>
-                    <Reveal as="button" className="photo-principale" y={30} delay={0.1} onClick={() => setLightbox(true)} aria-label={"Agrandir la photo de " + gite.name}>
+                    <Volets as="button" className="photo-principale" delay={0.3} onClick={() => setLightbox(true)} aria-label={"Agrandir la photo de " + gite.name}>
                         <img src={img(gite.image, 2048)} srcSet={img(gite.image, 1024) + " 1024w, " + img(gite.image, 2048) + " 2048w"} sizes="(max-width: 1279px) 100vw, 1200px" alt={"Le gîte " + gite.name + " à Neaufles-Auvergny"} />
-                    </Reveal>
+                    </Volets>
+                    <Stamp className="ed-gite-stamp" text={(gite.name + " · Gîte de charme · Normandie · ").toUpperCase()} logo={C.photos.toit} size={150} />
                 </div>
             </section>
 
@@ -71,24 +73,22 @@ export default function GitePage({ slug }: { slug: string }) {
                 <div className="content stack-start gap-56">
                     <div className="caracteristiques">
                         {feats.map((f, i) => (
-                            <Reveal key={i} className="caracteristique" y={30} bounce delay={0.08 * i}>
-                                {f.icon}
-                                <p className="figure">{f.value}</p>
+                            <Para as="div" key={i} className="caracteristique" delay={0.08 * i}>
+                                <DrawIcon delay={0.15 + 0.1 * i}>{f.icon}</DrawIcon>
+                                <p className="figure"><Counter value={f.value} delay={0.2 + 0.1 * i} /></p>
                                 <p className="small">{f.label}</p>
-                            </Reveal>
+                            </Para>
                         ))}
                     </div>
                     <div className="colonnes">
                         <div className="description">
-                            <SplitText as="h3" className="card-title" text="Bienvenue à la maison" />
-                            {(gite.description as string[]).map((p, i) => <Reveal as="p" key={i} className="lead" delay={0.1 + i * 0.1}>{p}</Reveal>)}
+                            <Lines as="h3" className="ed-mid" text="Bienvenue à la *maison*" />
+                            {(gite.description as string[]).map((p, i) => <Para key={i} className="lead" delay={0.15 + i * 0.1}>{p}</Para>)}
                         </div>
-                        <Reveal className="equipements" x={40} y={0} delay={0.15}>
-                            <h3 className="card-title">Équipements</h3>
-                            <ul className="body">
-                                {(gite.equipments as string[]).map((e, i) => <li key={i}>{e}</li>)}
-                            </ul>
-                        </Reveal>
+                        <Para as="div" className="equipements" delay={0.15}>
+                            <Lines as="h3" className="ed-mid ed-mid-s" text="Équipements" />
+                            <TickList items={gite.equipments as string[]} />
+                        </Para>
                     </div>
                 </div>
             </section>
@@ -96,34 +96,34 @@ export default function GitePage({ slug }: { slug: string }) {
             <section className="section pale video">
                 <div className="content stack-center gap-36">
                     <div className="entete narrow">
-                        <SplitText as="p" className="eyebrow center" mode="char" text="Visite virtuelle" />
-                        <SplitText as="h2" className="h2 center" text="La visite en vidéo" />
+                        <Eyebrow text="Visite virtuelle" center />
+                        <Lines className="ed-giant center" text="La visite en *vidéo*" />
                     </div>
                     {gite.video ? (
                         <div className="video-frame">
                             <iframe src={"https://www.youtube-nocookie.com/embed/" + String(gite.video).replace(/^.*(?:v=|youtu\.be\/|embed\/)([\w-]{6,}).*$/, "$1")} title={"Visite vidéo du gîte " + gite.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
                         </div>
                     ) : (
-                        <Reveal className="video-a-venir" y={40}>
-                            <span className="video-a-venir-photo" style={{ backgroundImage: "url(" + img(gite.image, 1024) + ")" }} />
+                        <Unveil className="video-a-venir" delay={0.1}>
+                            <span className="video-a-venir-photo m-u-photo" style={{ backgroundImage: "url(" + img(gite.image, 1024) + ")" }} />
                             <span className="lecture"><IconPlay color="#634543" /></span>
                             <span className="btn-label blanc">Visite vidéo bientôt disponible</span>
-                        </Reveal>
+                        </Unveil>
                     )}
                 </div>
             </section>
 
             <section className="section brun">
                 <div className="content stack-center gap-24">
-                    <p className="eyebrow center pale-text">Réservation</p>
-                    <SplitText as="h2" className="h2 center blanc max-760" text={"Envie de séjourner au gîte " + gite.name + " ?"} />
-                    <Reveal as="p" className="body center light-80 max-560" delay={0.2}>
+                    <Eyebrow text="Réservation" center light />
+                    <Lines className="ed-giant center blanc max-960" text={"Envie de séjourner au gîte " + gite.name.split(" ").map((w: string) => "*" + w + "*").join(" ") + " ?"} />
+                    <Para className="body center light-80 max-560" delay={0.3}>
                         Indiquez‑nous vos dates et le nombre de voyageurs, nous revenons vers vous rapidement avec les disponibilités et le tarif.
-                    </Reveal>
-                    <div className="boutons">
+                    </Para>
+                    <Para as="div" className="boutons" delay={0.45}>
                         <a className="btn btn-clair" href="#contact">Demander les disponibilités</a>
                         {gite.booking ? <a className="btn btn-clair" href={gite.booking} target="_blank" rel="noopener">Réserver en ligne</a> : null}
-                    </div>
+                    </Para>
                 </div>
             </section>
 

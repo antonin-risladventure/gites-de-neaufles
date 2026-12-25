@@ -260,7 +260,7 @@ export default function TabletteMurale(props: any) {
 
     // ---------- Écran : l'application du gîte ----------
     const card: React.CSSProperties = { background: "#fff", borderRadius: 14, padding: narrow ? "12px 14px" : "14px 16px", boxShadow: "0 1px 0 rgba(0,0,0,0.04), 0 6px 16px rgba(60,40,38,0.08)" }
-    const h3: React.CSSProperties = { fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: narrow ? 26 : 32, margin: "0 0 12px", color: dark, lineHeight: 1.05 }
+    const h3: React.CSSProperties = { fontFamily: "var(--display)", fontWeight: 800, fontSize: narrow ? 26 : 32, margin: "0 0 12px", color: dark, lineHeight: 1.05 }
     const grid2 = narrow || sw < 760 ? "1fr" : "1fr 1fr"
 
     const screen = () => {
@@ -329,13 +329,13 @@ export default function TabletteMurale(props: any) {
                     <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(40,26,24,0) 30%, rgba(40,26,24,0.85) 100%)" }} />
                     <div style={{ position: "absolute", left: 18, right: 18, bottom: 16, color: light }}>
                         <div style={{ fontSize: 11, letterSpacing: "0.16em", textTransform: "uppercase", opacity: 0.85 }}>Bienvenue à</div>
-                        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: narrow ? 36 : 50, lineHeight: 1 }}>{gite.name}</div>
+                        <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: narrow ? 36 : 50, lineHeight: 1 }}>{gite.name}</div>
                         <div style={{ fontSize: 13, marginTop: 4, opacity: 0.9 }}>{gite.tagline}</div>
                     </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: narrow ? "1fr 1fr" : "repeat(4, 1fr)", gap: 8 }}>
                     {TABS.slice(1).map((t) => (
-                        <button key={t.id} onClick={() => setTab(t.id)} className="tm-tile" style={{ ...card, border: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8, textAlign: "left", fontFamily: "Montserrat, sans-serif" }}>
+                        <button key={t.id} onClick={() => setTab(t.id)} className="tm-tile" style={{ ...card, border: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8, textAlign: "left", fontFamily: "var(--sans)" }}>
                             <span style={{ width: 34, height: 34, borderRadius: 999, background: paper, display: "flex", alignItems: "center", justifyContent: "center" }}><TabIcon id={t.id} color={dark} /></span>
                             <span style={{ fontSize: 13, fontWeight: 600, color: dark }}>{t.label}</span>
                         </button>
@@ -346,11 +346,11 @@ export default function TabletteMurale(props: any) {
     }
 
     const app = (
-        <div style={{ position: "absolute", inset: 0, background: paper, display: "flex", flexDirection: narrow ? "column" : "row", fontFamily: "Montserrat, sans-serif" }}>
+        <div style={{ position: "absolute", inset: 0, background: paper, display: "flex", flexDirection: narrow ? "column" : "row", fontFamily: "var(--sans)" }}>
             {!narrow ? (
                 <div style={{ width: 96, background: dark, display: "flex", flexDirection: "column", alignItems: "center", padding: "34px 0 18px", gap: 6 }}>
                     {TABS.map((t) => (
-                        <button key={t.id} onClick={() => setTab(t.id)} aria-current={tab === t.id ? "page" : undefined} className="tm-side" style={{ width: 76, border: "none", cursor: "pointer", borderRadius: 14, padding: "10px 0", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 5, fontFamily: "Montserrat, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: "0.04em" }}>
+                        <button key={t.id} onClick={() => setTab(t.id)} aria-current={tab === t.id ? "page" : undefined} className="tm-side" style={{ width: 76, border: "none", cursor: "pointer", borderRadius: 14, padding: "10px 0", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 5, fontFamily: "var(--sans)", fontSize: 10, fontWeight: 600, letterSpacing: "0.04em" }}>
                             <TabIcon id={t.id} color={light} />{t.label}
                         </button>
                     ))}
@@ -364,7 +364,7 @@ export default function TabletteMurale(props: any) {
                     <span style={{ fontFamily: "Marcellus, serif", fontSize: 12, letterSpacing: "0.16em", textTransform: "uppercase", color: dark }}>Gîtes de Neaufles</span>
                     <div style={{ display: "flex", gap: 4, background: "rgba(99,69,67,0.08)", borderRadius: 999, padding: 3 }}>
                         {list.map((it, i) => (
-                            <button key={i} onClick={() => setG(i)} style={{ border: "none", cursor: "pointer", borderRadius: 999, padding: narrow ? "6px 9px" : "6px 12px", fontFamily: "Montserrat, sans-serif", fontSize: narrow ? 10 : 11, fontWeight: 600, background: g === i ? dark : "transparent", color: g === i ? light : dark, transition: "background .25s, color .25s" }}>{it.name}</button>
+                            <button key={i} onClick={() => setG(i)} style={{ border: "none", cursor: "pointer", borderRadius: 999, padding: narrow ? "6px 9px" : "6px 12px", fontFamily: "var(--sans)", fontSize: narrow ? 10 : 11, fontWeight: 600, background: g === i ? dark : "transparent", color: g === i ? light : dark, transition: "background .25s, color .25s" }}>{it.name}</button>
                         ))}
                     </div>
                 </div>
@@ -374,7 +374,7 @@ export default function TabletteMurale(props: any) {
                 {narrow ? (
                     <div style={{ display: "flex", justifyContent: "space-around", background: dark, padding: "8px 4px 14px" }}>
                         {TABS.map((t) => (
-                            <button key={t.id} onClick={() => setTab(t.id)} aria-current={tab === t.id ? "page" : undefined} style={{ border: "none", cursor: "pointer", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", borderRadius: 10, padding: "6px 4px", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 3, fontFamily: "Montserrat, sans-serif", fontSize: 9.5, fontWeight: 600 }}>
+                            <button key={t.id} onClick={() => setTab(t.id)} aria-current={tab === t.id ? "page" : undefined} style={{ border: "none", cursor: "pointer", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", borderRadius: 10, padding: "6px 4px", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 3, fontFamily: "var(--sans)", fontSize: 9.5, fontWeight: 600 }}>
                                 <TabIcon id={t.id} color={light} />{t.label}
                             </button>
                         ))}
@@ -394,7 +394,7 @@ export default function TabletteMurale(props: any) {
             animate={{ opacity: unlocked ? 0 : 1, y: unlocked ? -sh * 0.05 : 0 }}
             transition={{ duration: unlocked ? 0.55 : 0.45, ease: [0.22, 1, 0.36, 1] }}
             onClick={() => { if (isOpen) setUnlocked(true) }}
-            style={{ position: "absolute", inset: 0, overflow: "hidden", background: "#2a1d1b", color: light, pointerEvents: unlocked ? "none" : "auto", fontFamily: "Montserrat, sans-serif" }}
+            style={{ position: "absolute", inset: 0, overflow: "hidden", background: "#2a1d1b", color: light, pointerEvents: unlocked ? "none" : "auto", fontFamily: "var(--sans)" }}
         >
             {list.map((it, i) => (
                 <div key={i} className={"tm-lockimg" + (i === g ? " on" : "")} style={{ position: "absolute", inset: 0, backgroundImage: "url(" + sized(srcOf(it.image), 1024) + ")", backgroundSize: "cover", backgroundPosition: "center" }} />
@@ -406,12 +406,12 @@ export default function TabletteMurale(props: any) {
             </div>
             <div style={{ position: "absolute", left: 0, right: 0, top: D.portrait ? u * 13 : u * 9, textAlign: "center", textShadow: "0 2px 24px rgba(20,12,10,0.35)" }}>
                 <div style={{ fontSize: u * (D.portrait ? 4.2 : 3.4), fontWeight: 500, letterSpacing: "0.02em", opacity: 0.92 }}>{date}</div>
-                <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: u * (D.portrait ? 26 : 22), lineHeight: 0.95, letterSpacing: "-0.01em" }}>{time}</div>
+                <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: u * (D.portrait ? 26 : 22), lineHeight: 0.95, letterSpacing: "-0.01em" }}>{time}</div>
             </div>
             <div style={{ position: "absolute", left: u * 4, right: u * 4, bottom: u * (D.portrait ? 6 : 5), display: "flex", flexDirection: D.portrait ? "column" : "row", alignItems: D.portrait ? "flex-start" : "flex-end", justifyContent: "space-between", gap: u * 3 }}>
                 <div key={g} className="tm-lockname">
                     <div style={{ fontSize: u * (D.portrait ? 3 : 2.3), letterSpacing: "0.18em", textTransform: "uppercase", opacity: 0.85 }}>Bienvenue à</div>
-                    <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: u * (D.portrait ? 11 : 8), lineHeight: 1 }}>{gite.name}</div>
+                    <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: u * (D.portrait ? 11 : 8), lineHeight: 1 }}>{gite.name}</div>
                     <div style={{ fontSize: u * (D.portrait ? 3.4 : 2.4), marginTop: u * 0.6, opacity: 0.9 }}>{gite.tagline}</div>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", alignItems: D.portrait ? "flex-start" : "flex-end", gap: u * 1.8 }}>
@@ -459,7 +459,7 @@ export default function TabletteMurale(props: any) {
     )
 
     return (
-        <section ref={rootRef} aria-labelledby="tm-title" style={{ position: "relative", width: "100%", overflow: "clip", fontFamily: "Montserrat, sans-serif", background: "#DCD1BC", boxSizing: "border-box" }}>
+        <section ref={rootRef} aria-labelledby="tm-title" style={{ position: "relative", width: "100%", overflow: "clip", fontFamily: "var(--sans)", background: "#DCD1BC", boxSizing: "border-box" }}>
             <style>{CSS}</style>
             {/* Le mur : enduit à la chaux, lumière d'une fenêtre, plinthe. */}
             <motion.div aria-hidden="true" style={{ position: "absolute", inset: "-6%", scale: camScale, transformOrigin: "50% 62%" }}>
@@ -477,7 +477,7 @@ export default function TabletteMurale(props: any) {
             <div style={{ position: "relative", padding: w < 760 ? "84px 20px 110px" : w < 1200 ? "104px 32px 130px" : "128px 40px 150px", display: "flex", flexDirection: "column", alignItems: "center" }}>
                 <div style={{ textAlign: "center", maxWidth: 760, marginBottom: w < 760 ? 40 : 64 }}>
                     <div style={{ fontSize: 12, fontWeight: 500, letterSpacing: "0.3em", textTransform: "uppercase", color: dark, marginBottom: 16 }}>{eyebrow}</div>
-                    <h2 id="tm-title" style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: w < 540 ? 36 : w < 640 ? 38 : w < 810 ? 42 : w < 1200 ? 48 : 56, lineHeight: 1.06, letterSpacing: "-0.01em", color: dark, margin: 0, textWrap: "balance" as any }}>{title}</h2>
+                    <h2 id="tm-title" style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: w < 540 ? 36 : w < 640 ? 38 : w < 810 ? 42 : w < 1200 ? 48 : 56, lineHeight: 1.06, letterSpacing: "-0.01em", color: dark, margin: 0, textWrap: "balance" as any }}>{title}</h2>
                     <p style={{ fontSize: w < 640 ? 16 : 18, lineHeight: 1.7, color: dark, opacity: 0.9, margin: "18px auto 0", maxWidth: 600 }}>{subtitle}</p>
                 </div>
 
@@ -533,6 +533,6 @@ const CSS =
     ".tm-hint{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}" +
     "@keyframes tmTap{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-3px) scale(1)}55%{transform:translateY(1px) scale(.92)}70%{transform:translateY(0) scale(1)}}.tm-finger{display:inline-flex;animation:tmTap 2.2s ease-in-out infinite}" +
     "@keyframes tmSun{0%,100%{opacity:.55}45%{opacity:.42}60%{opacity:.6}}.tm-sun{animation:tmSun 14s ease-in-out infinite}" +
-    ".tm-close{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;border-radius:999px;border:1px solid rgba(235,230,215,.35);background:rgba(235,230,215,.14);color:#EBE6D7;font-family:Montserrat,sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .25s}" +
+    ".tm-close{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;border-radius:999px;border:1px solid rgba(235,230,215,.35);background:rgba(235,230,215,.14);color:#EBE6D7;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .25s}" +
     "@media (hover:hover){.tm-close:hover{background:rgba(235,230,215,.26)}}" +
     "@media (prefers-reduced-motion: reduce){.tm-lockimg,.tm-lockname,.tm-dot,.tm-swap,.tm-finger,.tm-sun{animation:none!important;transition:none!important}}"

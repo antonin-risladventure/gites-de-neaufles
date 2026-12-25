@@ -81,7 +81,7 @@ export default function SelecteurActivites(props) {
     }
 
     return (
-        <div ref={ref} style={{ width: "100%", fontFamily: "Montserrat, sans-serif", color: light }}>
+        <div ref={ref} style={{ width: "100%", fontFamily: "var(--sans)", color: light }}>
             <div role="tablist" style={{ display: "flex", flexWrap: mobile ? "nowrap" : "wrap", overflowX: mobile ? "auto" : "visible", scrollbarWidth: "none", justifyContent: mobile ? "flex-start" : "center", gap: 6, margin: "0 auto 28px", padding: 6, background: "rgba(255,255,255,0.45)", borderRadius: 999, width: "fit-content", maxWidth: "100%" }}>
                 {cats.map((c) => (
                     <button
@@ -91,7 +91,7 @@ export default function SelecteurActivites(props) {
                         onClick={() => setCat(c)}
                         style={{
                             border: "none", cursor: "pointer", borderRadius: 999, padding: mobile ? "10px 14px" : "12px 22px", flex: "0 0 auto", whiteSpace: "nowrap",
-                            fontFamily: "Montserrat, sans-serif", fontSize: mobile ? 11 : 12, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase",
+                            fontFamily: "var(--sans)", fontSize: mobile ? 11 : 12, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase",
                             background: c === cat ? dark : "transparent", color: c === cat ? light : dark, transition: "background .3s, color .3s",
                         }}
                     >
@@ -132,7 +132,7 @@ export default function SelecteurActivites(props) {
                                     <Icon cat={cat} color={light} />
                                 </div>
                                 <div style={{ minWidth: 0, opacity: on ? 1 : mobile ? 1 : 0, transform: on ? "translateX(0)" : "translateX(20px)", transition: "opacity .6s ease .1s, transform .6s ease .1s", pointerEvents: on ? "auto" : "none", maxWidth: 560 }}>
-                                    <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: on ? (mobile ? 26 : 34) : 18, lineHeight: 1.05, whiteSpace: on ? "normal" : "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{it.title}</div>
+                                    <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: on ? (mobile ? 26 : 34) : 18, lineHeight: 1.05, whiteSpace: on ? "normal" : "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{it.title}</div>
                                     {on ? (
                                         <div>
                                             {it.text ? <p style={{ margin: "8px 0 0", fontSize: 14, lineHeight: 1.5, color: light, opacity: 0.92 }}>{it.text}</p> : null}

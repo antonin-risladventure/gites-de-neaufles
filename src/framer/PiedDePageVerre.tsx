@@ -150,7 +150,7 @@ export default function PiedDePageVerre(props) {
             style={{
                 position: "relative", width: "100%", padding: mobile ? "56px 16px 20px" : "110px 48px 28px", boxSizing: "border-box",
                 backgroundColor: "#3a2826", backgroundImage: bg ? "linear-gradient(180deg, rgba(30,20,18,0.35), rgba(30,20,18,0.55)), url(" + bg + ")" : undefined,
-                backgroundSize: "cover", backgroundPosition: "center", color: ink, fontFamily: "Montserrat, sans-serif", overflow: "hidden",
+                backgroundSize: "cover", backgroundPosition: "center", color: ink, fontFamily: "var(--sans)", overflow: "hidden",
             }}
         >
             <footer style={{ ...glass(0.42, true), position: "relative", maxWidth: 1180, margin: "0 auto", borderRadius: mobile ? 22 : 28, overflow: "hidden" }}>
@@ -161,7 +161,7 @@ export default function PiedDePageVerre(props) {
                             <span style={{ fontFamily: "Marcellus, serif", fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase" }}>{brand}</span>
                         </a>
                         {eyebrow ? <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: accent, marginBottom: -8 }}>{eyebrow}</div> : null}
-                        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: mobile ? 34 : 44, lineHeight: 1.02, letterSpacing: "-0.01em" }}>{headline}</div>
+                        <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? 34 : 44, lineHeight: 1.02, letterSpacing: "-0.01em" }}>{headline}</div>
                         <div style={{ fontSize: 14, lineHeight: 1.6, opacity: 0.9, maxWidth: 400 }}>{subline}</div>
                         <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 4 }}>
                             {phone ? contact(phone, phoneHref || "tel:" + phone.replace(/\s/g, ""), "Appeler") : null}
@@ -184,7 +184,7 @@ export default function PiedDePageVerre(props) {
                     <div ref={wordRef} style={{ position: "absolute", left: 0, right: 0, top: mobile ? 0 : "-2%", textAlign: "center", transformStyle: "preserve-3d", willChange: "transform", userSelect: "none" }} aria-hidden="true">
                         <div
                             style={{
-                                fontFamily: "'Cormorant Garamond', serif", fontWeight: 700, fontSize: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250)), lineHeight: 1, letterSpacing: "-0.02em",
+                                fontFamily: "var(--display)", fontWeight: 800, fontSize: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250)), lineHeight: 1, letterSpacing: "-0.02em",
                                 color: "rgba(255,255,255,0.14)", WebkitTextStroke: "1.5px rgba(255,255,255,0.55)",
                                 textShadow: "0 1px 0 rgba(255,255,255,0.35), 0 -1px 0 rgba(0,0,0,0.15), 0 14px 22px rgba(20,10,8,0.35)",
                             }}
@@ -195,7 +195,7 @@ export default function PiedDePageVerre(props) {
                             ref={shineRef}
                             className={touch ? "pdpv-shine-auto" : undefined}
                             style={{
-                                position: "absolute", inset: 0, fontFamily: "'Cormorant Garamond', serif", fontWeight: 700, fontSize: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250)), lineHeight: 1, letterSpacing: "-0.02em",
+                                position: "absolute", inset: 0, fontFamily: "var(--display)", fontWeight: 800, fontSize: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250)), lineHeight: 1, letterSpacing: "-0.02em",
                                 color: "transparent", backgroundImage: "radial-gradient(circle at center, rgba(255,255,255,0.95) 0, rgba(255,240,220,0.55) 9%, rgba(255,255,255,0) 26%)",
                                 backgroundSize: "220% 260%", backgroundPosition: "50% 40%", WebkitBackgroundClip: "text", backgroundClip: "text", mixBlendMode: "screen",
                             }}
@@ -208,7 +208,7 @@ export default function PiedDePageVerre(props) {
             </footer>
             {credits ? <div style={{ maxWidth: 1180, margin: "14px auto 0", fontSize: 10.5, lineHeight: 1.5, color: ink, opacity: 0.8, textAlign: mobile ? "left" : "right" }}>{credits}</div> : null}
 
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&display=swap');"}</style>
+            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');"}</style>
             <style>{".pdpv-link .pdpv-arrow{opacity:0;transition:opacity .2s}.pdpv-link:hover .pdpv-arrow{opacity:1}.pdpv-link:hover span:first-child{text-decoration:underline;text-underline-offset:4px}" +
                 ".pdpv-contact{transition:transform .25s}@media (hover: hover){.pdpv-contact:hover{transform:translateY(-2px)}}" +
                 "@keyframes pdpvShine{0%{background-position:0% 40%}100%{background-position:100% 40%}}.pdpv-shine-auto{animation:pdpvShine 7s ease-in-out infinite alternate}" +

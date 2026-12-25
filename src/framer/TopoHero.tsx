@@ -153,13 +153,13 @@ export default function TopoHero(props) {
             { x: 58, y: 6, r: 9, z: 2 },
         ]
         return (
-            <div ref={rootRef} style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden", background: background, color: text, fontFamily: "Montserrat, sans-serif", display: "flex", flexDirection: "column", padding: (navOffset + 22) + "px 22px 26px", boxSizing: "border-box" }}>
+            <div ref={rootRef} style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden", background: background, color: text, fontFamily: "var(--sans)", display: "flex", flexDirection: "column", padding: (navOffset + 22) + "px 22px 26px", boxSizing: "border-box" }}>
                 <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
                     <filter id={grainId}><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves={3} stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
                 </svg>
                 <div className={live ? "topo-m-rings" : undefined} style={{ position: "absolute", left: "-40%", right: "-40%", top: "30%", bottom: "-30%", backgroundImage: "repeating-radial-gradient(circle at 50% 50%, transparent 0, transparent 30px, " + accent + " 31px, transparent 32px)", opacity: 0.22, pointerEvents: "none" }} />
                 <div className={live ? "topo-m-in" : undefined} style={{ position: "relative", fontFamily: "Marcellus, serif", letterSpacing: "0.14em", fontSize: 11, textTransform: "uppercase", opacity: 0.9 }}>{brand}</div>
-                <h1 className={live ? "topo-m-in" : undefined} style={{ position: "relative", margin: "14px 0 0", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "clamp(2.9rem, 14vw, 4.4rem)", lineHeight: 0.95, letterSpacing: "-0.02em", textShadow: "0 8px 30px rgba(0,0,0,0.35)", animationDelay: "0.1s" }}>
+                <h1 className={live ? "topo-m-in" : undefined} style={{ position: "relative", margin: "14px 0 0", fontFamily: "var(--display)", fontWeight: 800, fontSize: "clamp(2.9rem, 14vw, 4.4rem)", lineHeight: 0.95, letterSpacing: "-0.02em", textShadow: "0 8px 30px rgba(0,0,0,0.35)", animationDelay: "0.1s" }}>
                     {titleLine1}<br />{titleLine2}
                 </h1>
                 {captionLine2 ? <div className={live ? "topo-m-in" : undefined} style={{ position: "relative", marginTop: 12, fontSize: 14, lineHeight: 1.5, opacity: 0.85, animationDelay: "0.2s" }}>{captionLine2}</div> : null}
@@ -191,7 +191,7 @@ export default function TopoHero(props) {
             ref={rootRef}
             style={{
                 position: "relative", width: "100%", height: "100%", overflow: "hidden",
-                background: background, color: text, fontFamily: "Montserrat, sans-serif",
+                background: background, color: text, fontFamily: "var(--sans)",
             }}
         >
             <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
@@ -270,7 +270,7 @@ export default function TopoHero(props) {
                 <h1
                     style={{
                         gridColumn: mobile ? "1 / -1" : "1 / 2", alignSelf: mobile ? "start" : "center", margin: mobile ? "28px 0 0" : 0,
-                        fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, color: text,
+                        fontFamily: "var(--display)", fontWeight: 800, color: text,
                         fontSize: mobile ? "clamp(3rem, 15vw, 4.6rem)" : "clamp(4.5rem, 8.4vw, 9rem)", lineHeight: 0.92, letterSpacing: "-0.02em",
                         textShadow: "0 2px 0 rgba(0,0,0,0.15), 0 10px 40px rgba(0,0,0,0.45)",
                     }}

@@ -70,7 +70,7 @@ export default function TabletteGites(props) {
     const photo = sized(srcOf(gite.image), 1024)
 
     const card: React.CSSProperties = { background: "#fff", borderRadius: 14, padding: mobile ? "12px 14px" : "14px 16px", boxShadow: "0 1px 0 rgba(0,0,0,0.04), 0 6px 16px rgba(60,40,38,0.08)" }
-    const h3: React.CSSProperties = { fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: mobile ? 24 : 30, margin: "0 0 12px", color: dark, lineHeight: 1.05 }
+    const h3: React.CSSProperties = { fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? 24 : 30, margin: "0 0 12px", color: dark, lineHeight: 1.05 }
 
     const screen = () => {
         if (tab === "gite") {
@@ -136,13 +136,13 @@ export default function TabletteGites(props) {
                     <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(40,26,24,0) 30%, rgba(40,26,24,0.85) 100%)" }} />
                     <div style={{ position: "absolute", left: 18, right: 18, bottom: 16, color: light }}>
                         <div style={{ fontSize: 11, letterSpacing: "0.16em", textTransform: "uppercase", opacity: 0.85 }}>Bienvenue à</div>
-                        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: mobile ? 34 : 46, lineHeight: 1 }}>{gite.name}</div>
+                        <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? 34 : 46, lineHeight: 1 }}>{gite.name}</div>
                         <div style={{ fontSize: 13, marginTop: 4, opacity: 0.9 }}>{gite.tagline}</div>
                     </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: mobile ? "1fr 1fr" : "repeat(4, 1fr)", gap: 8 }}>
                     {TABS.slice(1).map((t) => (
-                        <button key={t.id} onClick={() => setTab(t.id)} style={{ ...card, border: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8, textAlign: "left", fontFamily: "Montserrat, sans-serif" }}>
+                        <button key={t.id} onClick={() => setTab(t.id)} style={{ ...card, border: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8, textAlign: "left", fontFamily: "var(--sans)" }}>
                             <span style={{ width: 34, height: 34, borderRadius: 999, background: paper, display: "flex", alignItems: "center", justifyContent: "center" }}><TabIcon id={t.id} color={dark} /></span>
                             <span style={{ fontSize: 13, fontWeight: 600, color: dark }}>{t.label}</span>
                         </button>
@@ -156,11 +156,11 @@ export default function TabletteGites(props) {
     const tabletH = mobile ? Math.round(tabletW * 1.5) : Math.round(tabletW * 0.68)
 
     return (
-        <div ref={ref} style={{ width: "100%", fontFamily: "Montserrat, sans-serif", padding: mobile ? "70px 0 40px" : "120px 0 60px", perspective: 1000, boxSizing: "border-box" }}>
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&display=swap');"}</style>
+        <div ref={ref} style={{ width: "100%", fontFamily: "var(--sans)", padding: mobile ? "70px 0 40px" : "120px 0 60px", perspective: 1000, boxSizing: "border-box" }}>
+            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');"}</style>
             <motion.div style={{ y: lift, textAlign: "center", maxWidth: 760, margin: "0 auto", padding: "0 20px", marginBottom: mobile ? 30 : 56 }}>
                 <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: dark, marginBottom: 14 }}>{eyebrow}</div>
-                <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: mobile ? 42 : w < 1000 ? 58 : 72, lineHeight: 0.98, color: dark, margin: 0 }}>{title}</h2>
+                <h2 style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? 42 : w < 1000 ? 58 : 72, lineHeight: 0.98, color: dark, margin: 0 }}>{title}</h2>
                 <p style={{ fontSize: mobile ? 15 : 17, lineHeight: 1.6, color: dark, opacity: 0.85, margin: "18px auto 0", maxWidth: 600 }}>{subtitle}</p>
             </motion.div>
 
@@ -176,7 +176,7 @@ export default function TabletteGites(props) {
                     {!mobile ? (
                         <div style={{ width: 92, background: dark, display: "flex", flexDirection: "column", alignItems: "center", padding: "18px 0", gap: 6 }}>
                             {TABS.map((t) => (
-                                <button key={t.id} onClick={() => setTab(t.id)} style={{ width: 72, border: "none", cursor: "pointer", borderRadius: 14, padding: "10px 0", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 5, fontFamily: "Montserrat, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: "0.04em" }}>
+                                <button key={t.id} onClick={() => setTab(t.id)} style={{ width: 72, border: "none", cursor: "pointer", borderRadius: 14, padding: "10px 0", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 5, fontFamily: "var(--sans)", fontSize: 10, fontWeight: 600, letterSpacing: "0.04em" }}>
                                     <TabIcon id={t.id} color={light} />{t.label}
                                 </button>
                             ))}
@@ -187,7 +187,7 @@ export default function TabletteGites(props) {
                             <span style={{ fontFamily: "Marcellus, serif", fontSize: 12, letterSpacing: "0.16em", textTransform: "uppercase", color: dark }}>Gîtes de Neaufles</span>
                             <div style={{ display: "flex", gap: 4, background: "rgba(99,69,67,0.08)", borderRadius: 999, padding: 3 }}>
                                 {list.map((x, i) => (
-                                    <button key={i} onClick={() => setG(i)} style={{ border: "none", cursor: "pointer", borderRadius: 999, padding: mobile ? "5px 9px" : "6px 12px", fontFamily: "Montserrat, sans-serif", fontSize: mobile ? 10 : 11, fontWeight: 600, background: g === i ? dark : "transparent", color: g === i ? light : dark }}>{x.name}</button>
+                                    <button key={i} onClick={() => setG(i)} style={{ border: "none", cursor: "pointer", borderRadius: 999, padding: mobile ? "5px 9px" : "6px 12px", fontFamily: "var(--sans)", fontSize: mobile ? 10 : 11, fontWeight: 600, background: g === i ? dark : "transparent", color: g === i ? light : dark }}>{x.name}</button>
                                 ))}
                             </div>
                         </div>
@@ -195,7 +195,7 @@ export default function TabletteGites(props) {
                         {mobile ? (
                             <div style={{ display: "flex", justifyContent: "space-around", background: dark, padding: "8px 4px" }}>
                                 {TABS.map((t) => (
-                                    <button key={t.id} onClick={() => setTab(t.id)} style={{ border: "none", cursor: "pointer", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", borderRadius: 10, padding: "6px 4px", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 3, fontFamily: "Montserrat, sans-serif", fontSize: 9, fontWeight: 600 }}>
+                                    <button key={t.id} onClick={() => setTab(t.id)} style={{ border: "none", cursor: "pointer", background: tab === t.id ? "rgba(255,255,255,0.14)" : "transparent", borderRadius: 10, padding: "6px 4px", color: light, display: "flex", flexDirection: "column", alignItems: "center", gap: 3, fontFamily: "var(--sans)", fontSize: 9, fontWeight: 600 }}>
                                         <TabIcon id={t.id} color={light} />{t.label}
                                     </button>
                                 ))}

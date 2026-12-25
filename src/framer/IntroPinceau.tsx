@@ -115,7 +115,7 @@ export default function IntroPinceau(props) {
     // Dans l'éditeur Framer : simple repère, l'intro ne se joue que dans l'aperçu et sur le site.
     if (!isPreview) {
         return (
-            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 12px", borderRadius: 999, background: ink, color: background, fontFamily: "Montserrat, sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", whiteSpace: "nowrap" }}>
+            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 12px", borderRadius: 999, background: ink, color: background, fontFamily: "var(--sans)", fontSize: 11, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", whiteSpace: "nowrap" }}>
                 Intro pinceau · visible dans l’aperçu
             </div>
         )
@@ -132,7 +132,7 @@ export default function IntroPinceau(props) {
             onClick={finish}
             style={{ position: "fixed", inset: 0, zIndex: 1000, pointerEvents: "auto", cursor: "pointer" }}
         >
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&display=swap');" +
+            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');" +
                 "@keyframes gdnBrush{0%{stroke-dashoffset:1;opacity:0}4%{opacity:1}39%{stroke-dashoffset:0}96%{opacity:1}100%{stroke-dashoffset:-1;opacity:0}}" +
                 "@keyframes gdnLetter{from{opacity:0;transform:translateY(0.32em);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}"}</style>
             <div style={{ position: "absolute", inset: 0, background: background, opacity: fading ? 0 : 1, transition: "opacity .7s cubic-bezier(.22,1,.36,1)" }} />

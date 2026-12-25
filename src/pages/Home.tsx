@@ -8,7 +8,9 @@ import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
 import TabletteMurale from "../components/TabletteMurale"
-import { Reveal, SplitText } from "../components/Reveal"
+import { Reveal } from "../components/Reveal"
+import { Eyebrow, Lines, Marquee, Para, ScrollWords, Volets } from "../components/Motion"
+import { BigFigure, GitesHorizontal, Stamp, Statement } from "../components/Editorial"
 
 const C: any = content
 
@@ -25,7 +27,9 @@ function Bandeau() {
         <section ref={ref} className="bandeau">
             <motion.div className="bandeau-photo" style={{ y, backgroundImage: "image-set(url(" + img(C.photos.bandeau, 1024) + ") 1x, url(" + img(C.photos.bandeau, 2048) + ") 2x)" }} aria-hidden="true" />
             <div className="bandeau-voile" aria-hidden="true" />
-            <SplitText as="p" className="quote" text="Ici, le temps se compte en chants d’oiseaux, en balades au bord de l’eau et en longues soirées au coin du feu." delay={0.1} />
+            <span className="ed-guillemet" aria-hidden="true">“</span>
+            <Stamp className="ed-bandeau-stamp" text="LE TEMPS RALENTIT ICI · LE TEMPS RALENTIT ICI · " logo={C.photos.toit} size={130} dark />
+            <ScrollWords className="quote" text="Ici, le temps se compte en chants d’oiseaux, en balades au bord de l’eau et en longues soirées au coin du feu." />
         </section>
     )
 }
@@ -51,96 +55,95 @@ export default function Home() {
                 scenes={SCENES}
             />
 
-            <section className="section" id="intro">
-                <div className="content bienvenue">
-                    <div className="col-text">
-                        <SplitText as="p" className="eyebrow" mode="char" text="Bienvenue" />
-                        <SplitText as="h2" className="h2" text="Le calme de la campagne, le confort d’une maison" />
-                        <Reveal as="p" className="lead" delay={0.25}>
+            <section className="section ed-sec" id="intro">
+                <div className="content ed-manifeste">
+                    <div className="ed-kick"><span className="ed-num">(01)</span><Eyebrow text="Bienvenue" /></div>
+                    <Statement
+                        className="ed-giant"
+                        parts={[
+                            "Le *calme*",
+                            { img: img(withBase("/images/hp1jSprpgqrUadMsfyO6yf3Uf7g.webp"), 512), shape: "arch" },
+                            "de la campagne, le confort",
+                            { img: img(withBase("/images/8lMifrqLHQAFTCYnSSorWML1vTg.webp"), 512), shape: "pill" },
+                            "d’une *maison*",
+                            { img: img(withBase("/images/KRpStKWbwW1kR57XfOLeuhpQM.webp"), 512), shape: "circle" },
+                        ]}
+                    />
+                    <div className="ed-manifeste-bas">
+                        <Stamp text="GÎTES DE NEAUFLES · PAYS D’OUCHE · NORMANDIE · " logo={C.photos.toit} />
+                        <Para className="lead ed-manifeste-texte" delay={0.2}>
                             Au bout d’un chemin de campagne, nos trois gîtes partagent le même esprit : de vieux murs pleins d’histoire, des intérieurs chaleureux et de grands espaces verts pour souffler. En famille, entre amis ou en amoureux, chacun trouve sa maison.
-                        </Reveal>
-                        <div className="chiffres">
-                            {[["3", "gîtes de charme"], ["1h45", "de Paris"], ["15 min", "de Center Parcs"]].map(([a, b], i) => (
-                                <Reveal key={i} className="chiffre" y={40} scale={0.8} bounce delay={0.2 + i * 0.12}>
-                                    <p className="figure">{a}</p>
-                                    <p className="small">{b}</p>
-                                </Reveal>
-                            ))}
+                        </Para>
+                        <Para as="div" className="ed-figs" delay={0}>
+                            <BigFigure value="3" label="gîtes de charme" delay={0.2} />
+                            <BigFigure value="1h45" label="de Paris" delay={0.35} />
+                            <BigFigure value="15 min" label="de Center Parcs" delay={0.5} />
+                        </Para>
+                    </div>
+                </div>
+            </section>
+
+            <section className="section pale ed-sec" id="domaine">
+                <div className="content ed-loc">
+                    <div className="ed-kick"><span className="ed-num">(02)</span><Eyebrow text="Localisation & accès" /></div>
+                    <h2 className="ed-loc-titre" aria-label="Neaufles‑Auvergny, entre bocage et forêts">
+                        <Lines as="span" className="ed-giant ed-l1" text="Neaufles‑" />
+                        <Lines as="span" className="ed-giant ed-l2" text="Auvergny," />
+                        <Lines as="span" className="ed-giant ed-l3" text="entre *bocage* et *forêts*" />
+                    </h2>
+                    <div className="ed-loc-grille">
+                        <div className="ed-loc-texte">
+                            <Para className="body" delay={0.3}>
+                                Le domaine se trouve à Neaufles‑Auvergny (27250), petit village de l’Eure niché dans le pays d’Ouche. Ici, les routes serpentent entre prairies et vergers, la Risle coule à quelques minutes et les grandes forêts normandes invitent à la balade.
+                            </Para>
+                            <Para as="div" delay={0.45} className="slider-wrap"><SliderReperes {...C.slider} /></Para>
+                        </div>
+                        <div className="carte-wrap ed-arche-wrap">
+                            <Volets className="carte ed-arche" delay={0.1}>
+                                <CarteGoogle {...C.map} />
+                            </Volets>
+                            <Reveal className="badge" y={24} scale={0.85} bounce delay={1.3}>
+                                <img className="toit" src={C.photos.toit} alt="" />
+                                <div>
+                                    <p className="brand-small">Gîtes de Neaufles</p>
+                                    <p className="small">27250 Neaufles‑Auvergny</p>
+                                </div>
+                                <a className="btn-label link-underline" href="https://www.google.com/maps/dir/?api=1&destination=Neaufles-Auvergny+27250" target="_blank" rel="noopener">Itinéraire</a>
+                            </Reveal>
                         </div>
                     </div>
-                    <Reveal className="bienvenue-photo" y={70} scale={0.9} rotate={-3} bounce duration={1.3} delay={0.15}>
-                        <img src={img(C.photos.bienvenue, 1024)} srcSet={img(C.photos.bienvenue, 1024) + " 1024w, " + img(C.photos.bienvenue, 2048) + " 2048w"} sizes="(max-width: 1199px) 100vw, 440px" alt="La campagne normande autour des gîtes" loading="lazy" />
-                    </Reveal>
                 </div>
             </section>
 
-            <section className="section pale" id="domaine">
-                <div className="content localisation">
-                    <div className="col-text">
-                        <SplitText as="p" className="eyebrow" mode="char" text="Localisation & accès" />
-                        <SplitText as="h2" className="h2" text="Neaufles‑Auvergny, entre bocage et forêts" />
-                        <Reveal as="p" className="body" delay={0.25}>
-                            Le domaine se trouve à Neaufles‑Auvergny (27250), petit village de l’Eure niché dans le pays d’Ouche. Ici, les routes serpentent entre prairies et vergers, la Risle coule à quelques minutes et les grandes forêts normandes invitent à la balade.
-                        </Reveal>
-                        <SliderReperes {...C.slider} />
-                    </div>
-                    <Reveal className="carte" x={80} y={0} scale={0.95} bounce duration={1.3} delay={0.15}>
-                        <CarteGoogle {...C.map} />
-                        <Reveal className="badge" y={24} scale={0.85} bounce delay={0.8}>
-                            <img className="toit" src={C.photos.toit} alt="" />
-                            <div>
-                                <p className="brand-small">Gîtes de Neaufles</p>
-                                <p className="small">27250 Neaufles‑Auvergny</p>
-                            </div>
-                            <a className="btn-label link-underline" href="https://www.google.com/maps/dir/?api=1&destination=Neaufles-Auvergny+27250" target="_blank" rel="noopener">Itinéraire</a>
-                        </Reveal>
-                    </Reveal>
-                </div>
-            </section>
-
-            <section className="section" id="gites">
-                <div className="content stack-center gap-64">
-                    <div className="entete">
-                        <SplitText as="p" className="eyebrow center" mode="char" text="Nos maisons" />
-                        <SplitText as="h2" className="h2 center" text="Trois gîtes, trois atmosphères" />
-                        <Reveal as="p" className="body center" delay={0.25}>
+            <GitesHorizontal
+                gites={gites.map((g) => ({ ...g, href: withBase("/gites/" + g.slug) }))}
+                header={
+                    <>
+                        <div className="ed-kick"><span className="ed-num">(03)</span><Eyebrow text="Nos maisons" /></div>
+                        <Lines className="ed-giant" text="Trois gîtes, trois *atmosphères*" />
+                        <Para className="body" delay={0.3}>
                             Chaque maison a son caractère. Ouvrez une fiche pour découvrir ses photos, sa visite vidéo et tous ses équipements.
-                        </Reveal>
-                    </div>
-                    <div className="grille-gites">
-                        {gites.map((g, i) => (
-                            <Reveal as="a" key={g.slug} href={withBase("/gites/" + g.slug)} className="carte-gite" y={90} scale={0.94} bounce duration={1.2} delay={0.1 + i * 0.15}>
-                                <span className="carte-gite-photo" style={{ backgroundImage: "url(" + img(g.image, 1024) + ")" }} />
-                                <span className="carte-gite-voile" />
-                                <span className="carte-gite-texte">
-                                    <h3 className="card-title light">{g.name}</h3>
-                                    <span className="body light-85">{g.tagline}</span>
-                                    <span className="carte-gite-infos small light">
-                                        <span>{g.guests} voyageurs</span>
-                                        <span>{g.bedrooms} chambres</span>
-                                    </span>
-                                    <span className="btn-label pale-text">Découvrir  →</span>
-                                </span>
-                            </Reveal>
-                        ))}
-                    </div>
-                </div>
-            </section>
+                        </Para>
+                        <span className="ed-ghint btn-label" aria-hidden="true">Continuez à défiler <span>→</span></span>
+                    </>
+                }
+            />
 
             <TabletteMurale {...C.tablet} />
 
             <Bandeau />
 
             <section className="section pale" id="alentours">
+                <Marquee items={["Center Parcs", "Manufacture Bohin", "Saint‑Évroult", "L’Aigle", "La Risle", "Pays d’Ouche"]} logo={C.photos.toit} />
                 <div className="content stack-center gap-56">
-                    <div className="entete">
-                        <SplitText as="p" className="eyebrow center" mode="char" text="Autour des gîtes" />
-                        <SplitText as="h2" className="h2 center" text="Que faire autour de Neaufles ?" />
-                        <Reveal as="p" className="body center" delay={0.25}>
+                    <div className="ed-alent-tete">
+                        <div className="ed-kick"><span className="ed-num">(04)</span><Eyebrow text="Autour des gîtes" /></div>
+                        <Lines className="ed-giant" text="Que faire autour de *Neaufles* ?" />
+                        <Para className="body ed-alent-texte" delay={0.3}>
                             Notre petit guide pour profiter du pays d’Ouche et de ses environs, avec les enfants, à table ou au grand air.
-                        </Reveal>
+                        </Para>
                     </div>
-                    <SelecteurActivites {...C.activities} />
+                    <Para as="div" delay={0.2} className="selecteur-wrap"><SelecteurActivites {...C.activities} /></Para>
                 </div>
             </section>
         </>

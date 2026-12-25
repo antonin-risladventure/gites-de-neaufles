@@ -141,8 +141,8 @@ export default function MenuPleinEcran(props) {
     ))
 
     return (
-        <div ref={rootRef} style={{ position: "relative", width: "100%", height: "100%", fontFamily: "Montserrat, sans-serif" }}>
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&display=swap');" +
+        <div ref={rootRef} style={{ position: "relative", width: "100%", height: "100%", fontFamily: "var(--sans)" }}>
+            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');" +
                 ".mpe-roll{position:relative;display:inline-block;overflow:hidden;vertical-align:middle;line-height:1.08}" +
                 ".mpe-ch{position:relative;display:inline-block;white-space:pre;text-shadow:0 1.2em currentColor;transition:transform .5s cubic-bezier(.625,.05,0,1)}" +
                 "@media (hover:hover){.mpe-link:hover .mpe-ch,.mpe-link:focus-visible .mpe-ch{transform:translateY(-1.2em)}}" +
@@ -234,7 +234,7 @@ export default function MenuPleinEcran(props) {
                         <div style={{ display: "flex", flexDirection: tablet ? "column" : "row", alignItems: tablet ? "flex-start" : "center", justifyContent: "space-between", gap: tablet ? 36 : 48 }}>
                             <div style={{ display: "flex", flexDirection: "column" }}>
                                 {linkList.map((l, i) => (
-                                    <div key={i} style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: mobile ? "13vw" : tablet ? "9vw" : "min(6.4vw, 96px)", letterSpacing: "-0.01em", ...reveal(D + i * 0.07, "translateY(30px)") }}>
+                                    <div key={i} style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? "13vw" : tablet ? "9vw" : "min(6.4vw, 96px)", letterSpacing: "-0.01em", ...reveal(D + i * 0.07, "translateY(30px)") }}>
                                         <span style={{ display: "contents" }} onClickCapture={(e) => go(e, hrefOf(l.href))}><Link href={hrefOf(l.href)}><a className="mpe-link" tabIndex={isOpen ? 0 : -1}>
                                             <span style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clip: "rect(0,0,0,0)" }}>{l.label}</span>
                                             <span className="mpe-roll" aria-hidden="true">{char(String(l.label || ""))}</span>

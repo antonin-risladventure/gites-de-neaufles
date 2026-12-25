@@ -21,7 +21,7 @@ export default function CarteGoogle(props) {
             aria-pressed={on}
             style={{
                 border: "none", cursor: "pointer", borderRadius: 999, padding: "9px 16px", display: "flex", alignItems: "center", gap: 7,
-                fontFamily: "Montserrat, sans-serif", fontSize: 12, fontWeight: 600, letterSpacing: "0.06em",
+                fontFamily: "var(--sans)", fontSize: 12, fontWeight: 600, letterSpacing: "0.06em",
                 background: on ? ink : light, color: on ? light : ink, boxShadow: "0 6px 18px rgba(40,26,24,0.25)", transition: "background .25s, color .25s",
             }}
         >

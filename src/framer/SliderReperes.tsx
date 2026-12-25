@@ -71,8 +71,8 @@ export default function SliderReperes(props) {
     )
 
     return (
-        <div style={{ width: "100%", fontFamily: "Montserrat, sans-serif", color: ink }} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&display=swap');" +
+        <div style={{ width: "100%", fontFamily: "var(--sans)", color: ink }} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');" +
                 ".srp-track{scrollbar-width:none}.srp-track::-webkit-scrollbar{display:none}.srp-arrow:hover{background:" + ink + "!important;color:" + card + "!important}"}</style>
             <div
                 ref={trackRef}
@@ -88,7 +88,7 @@ export default function SliderReperes(props) {
                             boxShadow: "0 1px 0 rgba(0,0,0,0.03), 0 10px 24px rgba(99,69,67,0.08)", minHeight: 150, display: "flex", flexDirection: "column", gap: 6,
                         }}
                     >
-                        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: 40, lineHeight: 1, color: ink }}>{it.value}</div>
+                        <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: 40, lineHeight: 1, color: ink }}>{it.value}</div>
                         <div style={{ fontSize: 16, fontWeight: 600, color: ink, marginTop: 4 }}>{it.place}</div>
                         <div style={{ fontSize: 13, lineHeight: 1.5, color: ink, opacity: 0.75 }}>{it.detail}</div>
                     </div>
