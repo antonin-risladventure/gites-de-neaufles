@@ -2,6 +2,7 @@ import * as React from "react"
 import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
+import { LogoTexte } from "../components/Logo"
 import HeroLuxe from "../components/HeroLuxe"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
@@ -98,17 +99,17 @@ export default function Home() {
                             </Para>
                             <Para as="div" delay={0.45} className="slider-wrap"><SliderReperes {...C.slider} /></Para>
                         </div>
-                        <div className="carte-wrap ed-arche-wrap">
-                            <Volets className="carte ed-arche" delay={0.1}>
-                                <CarteGoogle {...C.map} />
+                        <div className="ed-carte-wrap">
+                            <Volets className="ed-carte" delay={0.1}>
+                                <CarteGoogle {...C.map} satelliteFirst={false} radius={0} />
                             </Volets>
-                            <Reveal className="badge" y={24} scale={0.85} bounce delay={1.3}>
+                            <Reveal className="ed-carte-badge" y={18} delay={1.1}>
                                 <img className="toit" src={C.photos.toit} alt="" />
-                                <div>
-                                    <p className="brand-small">Gîtes de Neaufles</p>
-                                    <p className="small">27250 Neaufles‑Auvergny</p>
+                                <div className="ed-carte-badge-txt">
+                                    <LogoTexte style={{ fontSize: 19 }} />
+                                    <span className="small">27250 Neaufles‑Auvergny</span>
                                 </div>
-                                <a className="btn-label link-underline" href="https://www.google.com/maps/dir/?api=1&destination=Neaufles-Auvergny+27250" target="_blank" rel="noopener">Itinéraire</a>
+                                <a className="ed-carte-go" href="https://www.google.com/maps/dir/?api=1&destination=Neaufles-Auvergny+27250" target="_blank" rel="noopener">Itinéraire <span aria-hidden="true">↗</span></a>
                             </Reveal>
                         </div>
                     </div>

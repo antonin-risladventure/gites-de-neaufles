@@ -87,8 +87,6 @@ export function Volets({ children, className = "", style, delay = 0, as = "div",
     return (
         <Tag ref={ref} className={"m-volets" + (inView ? " in" : "") + (className ? " " + className : "")} style={{ ...style, ["--vd" as any]: delay + "s" }} {...rest}>
             <span className="m-volets-scene">{children}</span>
-            <span className="m-volet m-volet-l" aria-hidden="true"><span className="m-volet-z" /></span>
-            <span className="m-volet m-volet-r" aria-hidden="true"><span className="m-volet-z" /></span>
         </Tag>
     )
 }
@@ -107,7 +105,7 @@ export function Counter({ value, className = "", delay = 0 }: { value: string | 
                     return (
                         <span key={i} className="m-digit" aria-hidden="true">
                             <span className="m-digit-size">{c}</span>
-                            <span className="m-digit-col" style={{ ["--to" as any]: -(10 + d) + "em", transitionDelay: (delay + idx * 0.12).toFixed(2) + "s" }}>
+                            <span className="m-digit-col" style={{ ["--to" as any]: -(10 + d) * 1.2 + "em", transitionDelay: (delay + idx * 0.12).toFixed(2) + "s" }}>
                                 {Array.from({ length: 20 }, (_, n) => <span key={n}>{n % 10}</span>)}
                             </span>
                         </span>

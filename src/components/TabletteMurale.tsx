@@ -1,6 +1,7 @@
 import * as React from "react"
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react"
-import { animate, motion, useMotionValue, useScroll, useTransform } from "framer-motion"
+import { animate, motion, useMotionValue } from "framer-motion"
+import { LogoTexte } from "./Logo"
 
 /**
  * Section « Une tablette dans chaque gîte » : une vraie tablette fixée au mur d'un gîte,
@@ -30,7 +31,8 @@ const TABS = [
 ]
 const CAMERA: [number, number, number, number] = [0.76, 0, 0.24, 1]
 const ZOOM_S = 1.05
-const TOP_ROOM = 66
+// Marge au-dessus et au-dessous de la tablette agrandie (le bouton « Remettre au mur » tient dans celle du haut).
+const MARGE = 64
 
 function TabIcon({ id, color, size = 20 }: { id: string; color: string; size?: number }) {
     const p = { width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: color, strokeWidth: 1.7, strokeLinecap: "round" as const, strokeLinejoin: "round" as const }
@@ -53,7 +55,7 @@ function StatusIcons({ color, h }: { color: string; h: number }) {
 /** Taille réelle de la tablette une fois zoomée, d'après la fenêtre. */
 function deviceSize(vw: number, vh: number) {
     const portrait = vw < 760 || (vh > vw * 1.1 && vw < 1100)
-    const availH = Math.max(320, vh - TOP_ROOM - 22)
+    const availH = Math.max(320, vh - 2 * MARGE)
     if (portrait) {
         const R = 0.7
         const w = Math.round(Math.min(600, vw - 24, availH * R))
@@ -66,8 +68,6 @@ function deviceSize(vw: number, vh: number) {
 
 const WALL_NOISE =
     "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0 0.18 0 0 0 0.55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\")"
-const WALL_MOTTLE =
-    "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='0.006' numOctaves='4' seed='7'/><feColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.32 0 0 0 0 0.24 0 0 0 0.9 -0.32'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>\")"
 
 export default function TabletteMurale(props: any) {
     const { eyebrow, title, subtitle, gites, activities, restaurants, phone, phone2, email, dark, light, paper, accent } = props
@@ -142,14 +142,8 @@ export default function TabletteMurale(props: any) {
     const sh = D.h - 2 * (D.bezel + D.rim)
 
     // Défilement : la caméra s'approche du mur, la lumière de la fenêtre glisse.
-    const { scrollYProgress } = useScroll({ target: rootRef, offset: ["start end", "end start"] })
-    // Pas de zoom lié au défilement : agrandir un gros bloc à chaque image forçait le navigateur à tout redessiner.
+    // Rien n'est lié au défilement ici : le mur est une image fixe, seule la tablette bouge (fluide sur iPad).
     const approach = useMotionValue(1)
-    const wallScale = useMotionValue(1)
-    const lightX = useTransform(scrollYProgress, [0, 1], [-70, 70])
-    const glareX = useTransform(scrollYProgress, [0, 1], ["-30%", "30%"])
-    const camera = useMotionValue(1)
-    const camScale = useTransform([wallScale, camera] as any, ([a, b]: any) => a * b)
 
     const x = useMotionValue(0)
     const y = useMotionValue(0)
@@ -175,7 +169,7 @@ export default function TabletteMurale(props: any) {
         const a = approach.get()
         return { x: r.left + (inlineW * (1 - a)) / 2, y: r.top + (inlineH * (1 - a)) / 2, s: s0 * a }
     }
-    const target = () => ({ x: Math.round((win.vw - D.w) / 2), y: Math.round(TOP_ROOM + (win.vh - TOP_ROOM - 22 - D.h) / 2) })
+    const target = () => ({ x: Math.round((win.vw - D.w) / 2), y: Math.round((win.vh - D.h) / 2) })
 
     const lockScroll = (on: boolean) => {
         const html = document.documentElement
@@ -210,9 +204,8 @@ export default function TabletteMurale(props: any) {
         const a1 = animate(x, t.x, opts)
         const a2 = animate(y, t.y, opts)
         const a3 = animate(scale, 1, { ...opts, onComplete: () => setZoom("open") })
-        const a4 = animate(camera, 1.35, opts)
         const un = setTimeout(() => setUnlocked(true), reduce ? 0 : dur * 620)
-        return () => { a1.stop(); a2.stop(); a3.stop(); a4.stop(); clearTimeout(un) }
+        return () => { a1.stop(); a2.stop(); a3.stop(); clearTimeout(un) }
     }, [zoom === "zooming"])
 
     const close = () => {
@@ -228,9 +221,8 @@ export default function TabletteMurale(props: any) {
         const lockT = setTimeout(() => setUnlocked(false), reduce ? 0 : 120)
         const a1 = animate(x, back.x, opts)
         const a2 = animate(y, back.y, opts)
-        const a4 = animate(camera, 1, opts)
         const a3 = animate(scale, back.s, { ...opts, onComplete: () => { lockScroll(false); setZoom("wall"); setTab("accueil"); if (openBtnRef.current) openBtnRef.current.focus({ preventScroll: true }) } })
-        return () => { a1.stop(); a2.stop(); a3.stop(); a4.stop(); clearTimeout(lockT) }
+        return () => { a1.stop(); a2.stop(); a3.stop(); clearTimeout(lockT) }
     }, [zoom === "closing"])
 
     useEffect(() => {
@@ -326,7 +318,7 @@ export default function TabletteMurale(props: any) {
         const photo = sized(srcOf(gite.image), sw > 900 ? 2048 : 1024)
         return (
             <div className="tm-page" style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-                <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", height: narrow ? Math.max(210, Math.round(sh * 0.36)) : Math.max(260, Math.round(sh * 0.62)), backgroundColor: dark, backgroundImage: photo ? "url(" + photo + ")" : undefined, backgroundSize: "cover", backgroundPosition: "center" }}>
+                <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", height: narrow ? Math.max(210, Math.round(sh * (D.portrait ? 0.5 : 0.36))) : Math.max(260, Math.round(sh * 0.62)), backgroundColor: dark, backgroundImage: photo ? "url(" + photo + ")" : undefined, backgroundSize: "cover", backgroundPosition: "center" }}>
                     <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(40,26,24,0) 30%, rgba(40,26,24,0.85) 100%)" }} />
                     <div style={{ position: "absolute", left: 18, right: 18, bottom: 16, color: light }}>
                         <div style={{ fontSize: 11, letterSpacing: "0.16em", textTransform: "uppercase", opacity: 0.85 }}>Bienvenue à</div>
@@ -362,7 +354,7 @@ export default function TabletteMurale(props: any) {
                     <span>{time}</span><StatusIcons color={dark} h={10} />
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, padding: narrow ? "6px 14px 12px" : "6px 22px 14px", borderBottom: "1px solid rgba(99,69,67,0.12)", flexWrap: "wrap" }}>
-                    <span style={{ fontFamily: "Marcellus, serif", fontSize: 12, letterSpacing: "0.16em", textTransform: "uppercase", color: dark }}>Gîtes de Neaufles</span>
+                    <LogoTexte style={{ fontSize: 16, color: dark }} />
                     <div style={{ display: "flex", gap: 4, background: "rgba(99,69,67,0.08)", borderRadius: 999, padding: 3 }}>
                         {list.map((it, i) => (
                             <button key={i} onClick={() => setG(i)} style={{ border: "none", cursor: "pointer", borderRadius: 999, padding: narrow ? "6px 9px" : "6px 12px", fontFamily: "var(--sans)", fontSize: narrow ? 10 : 11, fontWeight: 600, background: g === i ? dark : "transparent", color: g === i ? light : dark, transition: "background .25s, color .25s" }}>{it.name}</button>
@@ -402,7 +394,7 @@ export default function TabletteMurale(props: any) {
             ))}
             <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(30,20,18,0.55) 0%, rgba(30,20,18,0.05) 38%, rgba(30,20,18,0.1) 55%, rgba(30,20,18,0.8) 100%)" }} />
             <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: u * 6, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 " + u * 3 + "px", fontSize: u * 2.2, fontWeight: 600 }}>
-                <span style={{ fontFamily: "Marcellus, serif", letterSpacing: "0.14em", textTransform: "uppercase" }}>Gîtes de Neaufles</span>
+                <LogoTexte style={{ fontSize: u * 2.9 }} />
                 <StatusIcons color={light} h={u * 2.1} />
             </div>
             <div style={{ position: "absolute", left: 0, right: 0, top: D.portrait ? u * 13 : u * 9, textAlign: "center", textShadow: "0 2px 24px rgba(20,12,10,0.35)" }}>
@@ -449,7 +441,7 @@ export default function TabletteMurale(props: any) {
                     {app}
                     {lock}
                     <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "#050404", opacity: screenOn ? 0 : 1, transition: "opacity .9s ease .1s", pointerEvents: "none" }} />
-                    <motion.div aria-hidden="true" style={{ position: "absolute", inset: "-20% -40%", x: glareX, background: "linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,250,240,0.16) 41%, rgba(255,255,255,0.04) 47%, rgba(255,255,255,0) 56%)", opacity: isOpen ? 0.25 : 1, transition: "opacity .6s", pointerEvents: "none" }} />
+                    <div aria-hidden="true" style={{ position: "absolute", inset: "-20% -40%", background: "linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,250,240,0.16) 41%, rgba(255,255,255,0.04) 47%, rgba(255,255,255,0) 56%)", opacity: isOpen ? 0.25 : 1, transition: "opacity .6s", pointerEvents: "none" }} />
                     <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "linear-gradient(160deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0) 35%)", pointerEvents: "none", opacity: isOpen ? 0.3 : 1 }} />
                 </div>
             </div>
@@ -463,16 +455,14 @@ export default function TabletteMurale(props: any) {
         <section ref={rootRef} aria-labelledby="tm-title" style={{ position: "relative", width: "100%", overflow: "clip", fontFamily: "var(--sans)", background: "#DCD1BC", boxSizing: "border-box" }}>
             <style>{CSS}</style>
             {/* Le mur : enduit à la chaux, lumière d'une fenêtre, plinthe. */}
-            <motion.div aria-hidden="true" style={{ position: "absolute", inset: "-6%", scale: camScale, transformOrigin: "50% 62%" }}>
+            <div aria-hidden="true" style={{ position: "absolute", inset: 0 }}>
                 <div style={{ position: "absolute", inset: 0, background: "radial-gradient(70% 60% at 50% 45%, #E9E0CD 0%, #DDD2BD 45%, #C9BBA0 100%)" }} />
-                <div style={{ position: "absolute", inset: 0, backgroundImage: WALL_MOTTLE, backgroundSize: "900px 900px", opacity: 0.55 }} />
-                <div style={{ position: "absolute", inset: 0, backgroundImage: WALL_NOISE, backgroundSize: "240px 240px", opacity: 0.35 }} />
-                <motion.div className={reduce ? undefined : "tm-sun"} style={{ position: "absolute", left: w < 760 ? "-30%" : "-8%", top: "-12%", width: w < 760 ? "120%" : "62%", height: "95%", x: lightX, skewX: -24, filter: "blur(" + (w < 760 ? 14 : 22) + "px)", display: "grid", gridTemplateColumns: "1fr 1fr", gridTemplateRows: "1fr 1fr", gap: w < 760 ? 14 : 26, padding: 10, opacity: 0.55 }}>
-                    {[0, 1, 2, 3].map((i) => <span key={i} style={{ background: "linear-gradient(180deg, rgba(255,246,226,0.95), rgba(255,240,210,0.55))", borderRadius: 4 }} />)}
-                </motion.div>
+                <div style={{ position: "absolute", inset: 0, backgroundImage: WALL_NOISE, backgroundSize: "240px 240px", opacity: 0.22 }} />
+                {/* Lumière douce d'une fenêtre, en dégradés simples (pas de flou à recalculer) */}
+                <div style={{ position: "absolute", inset: 0, background: "radial-gradient(38% 46% at 24% 30%, rgba(255,244,222,0.55) 0%, rgba(255,244,222,0.18) 55%, rgba(255,244,222,0) 100%)" }} />
                 <div style={{ position: "absolute", left: 0, right: 0, bottom: "6%", height: 46, background: "linear-gradient(180deg, #CDBFA4 0%, #BFAF92 60%, #A89878 100%)", boxShadow: "0 -1px 0 rgba(255,255,255,0.35), 0 -10px 24px rgba(60,40,28,0.12)" }} />
                 <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: "6%", background: "linear-gradient(180deg, #8C735E, #6E5847)" }} />
-            </motion.div>
+            </div>
             <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "radial-gradient(90% 80% at 50% 50%, rgba(0,0,0,0) 55%, rgba(60,40,28,0.22) 100%)", pointerEvents: "none" }} />
 
             <div style={{ position: "relative", padding: w < 760 ? "84px 20px 110px" : w < 1200 ? "104px 32px 130px" : "128px 40px 150px", display: "flex", flexDirection: "column", alignItems: "center" }}>
@@ -503,7 +493,7 @@ export default function TabletteMurale(props: any) {
                 animate={{ opacity: floating && zoom !== "closing" ? 1 : 0 }}
                 transition={{ duration: zoom === "closing" ? 0.8 : 0.9, ease: CAMERA }}
                 onClick={close}
-                style={{ position: "fixed", inset: 0, zIndex: 1000, pointerEvents: isOpen ? "auto" : "none", visibility: floating ? "visible" : "hidden", background: "radial-gradient(80% 70% at 50% 55%, rgba(52,34,30,0.72), rgba(22,14,12,0.92))", backdropFilter: w >= 760 ? "blur(6px)" : undefined, WebkitBackdropFilter: w >= 760 ? "blur(6px)" : undefined }}
+                style={{ position: "fixed", inset: 0, zIndex: 1000, pointerEvents: isOpen ? "auto" : "none", visibility: floating ? "visible" : "hidden", background: "radial-gradient(80% 70% at 50% 55%, rgba(52,34,30,0.86), rgba(22,14,12,0.95))" }}
             />
             <motion.button
                 ref={closeBtnRef}
@@ -512,7 +502,7 @@ export default function TabletteMurale(props: any) {
                 animate={{ opacity: isOpen ? 1 : 0, y: isOpen ? 0 : -10 }}
                 transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
                 className="tm-close"
-                style={{ position: "fixed", top: 14, left: "50%", marginLeft: -88, width: 176, zIndex: 1002, pointerEvents: isOpen ? "auto" : "none", visibility: floating ? "visible" : "hidden" }}
+                style={{ position: "fixed", top: 11, left: "50%", marginLeft: -88, width: 176, zIndex: 1002, pointerEvents: isOpen ? "auto" : "none", visibility: floating ? "visible" : "hidden" }}
             >
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
                 Remettre au mur
@@ -533,7 +523,6 @@ const CSS =
     ".tm-scroll{scrollbar-width:thin;scrollbar-color:rgba(99,69,67,.25) transparent}" +
     ".tm-hint{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}" +
     "@keyframes tmTap{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-3px) scale(1)}55%{transform:translateY(1px) scale(.92)}70%{transform:translateY(0) scale(1)}}.tm-finger{display:inline-flex;animation:tmTap 2.2s ease-in-out infinite}" +
-    "@keyframes tmSun{0%,100%{opacity:.55}45%{opacity:.42}60%{opacity:.6}}.tm-sun{animation:tmSun 14s ease-in-out infinite}" +
-    ".tm-close{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;border-radius:999px;border:1px solid rgba(235,230,215,.35);background:rgba(235,230,215,.14);color:#EBE6D7;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .25s}" +
+        ".tm-close{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;border-radius:999px;border:1px solid rgba(235,230,215,.35);background:rgba(235,230,215,.14);color:#EBE6D7;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .25s}" +
     "@media (hover:hover){.tm-close:hover{background:rgba(235,230,215,.26)}}" +
-    "@media (prefers-reduced-motion: reduce){.tm-lockimg,.tm-lockname,.tm-dot,.tm-swap,.tm-finger,.tm-sun{animation:none!important;transition:none!important}}"
+    "@media (prefers-reduced-motion: reduce){.tm-lockimg,.tm-lockname,.tm-dot,.tm-swap,.tm-finger{animation:none!important;transition:none!important}}"

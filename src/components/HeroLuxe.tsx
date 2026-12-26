@@ -5,7 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react"
  * Hero « plein écran luxe » avec l'intro intégrée.
  *
  * Intro (une fois par visite) : écran beige, le logo (le toit) apparaît et « GÎTES DE NEAUFLES »
- * s'écrit lettre par lettre dans la typo du menu (Marcellus). Puis le beige se lève comme un rideau
+ * s'écrit lettre par lettre dans la typo du site (« Gîtes de » en grasse, « Neaufles » en italique). Puis le beige se lève comme un rideau
  * et dévoile la photo du menhir : le logo ne bouge pas, il passe simplement du brun au blanc.
  * Visites suivantes : on arrive directement sur le hero.
  *
@@ -63,7 +63,7 @@ export default function HeroLuxe({ photo, position, legend, logo, brand, kicker,
         let started = false
         const go = () => { if (!started) { started = true; start() } }
         const fallback = setTimeout(go, 1000)
-        if (fonts && fonts.load) fonts.load("40px Marcellus").then(go).catch(go)
+        if (fonts && fonts.load) Promise.all([fonts.load("800 40px 'Bricolage Grotesque'"), fonts.load("italic 40px 'Instrument Serif'")]).then(go).catch(go)
         return () => { clearTimeout(fallback); timers.forEach(clearTimeout); html.style.overflow = "" }
     }, [])
 
@@ -96,9 +96,9 @@ export default function HeroLuxe({ photo, position, legend, logo, brand, kicker,
             <div className="hl-centre">
                 <img className="hl-logo" src={logo} alt="" />
                 <h1 className="hl-marque" aria-label={brand}>
-                    <span className="hl-marque-l1" aria-hidden="true">{letters(first, 0.35)}</span>
+                    <span className="hl-marque-l1 logo-txt-g" aria-hidden="true">{letters(first, 0.35)}</span>
                     <span className="hl-espace" aria-hidden="true"> </span>
-                    <span className="hl-marque-l2" aria-hidden="true">{letters(last, 0.35 + (first.length + 1) * 0.055)}</span>
+                    <span className="hl-marque-l2 logo-txt-i" aria-hidden="true">{letters(last, 0.35 + (first.length + 1) * 0.055)}</span>
                 </h1>
                 <span className="hl-filet" aria-hidden="true" />
                 <span className="hl-kicker">{kicker}</span>

@@ -1,4 +1,5 @@
 import * as React from "react"
+import { LogoTexte } from "../components/Logo"
 import { useEffect, useLayoutEffect, useRef, useState } from "react"
 import { addPropertyControls, ControlType, RenderTarget, Link } from "framer"
 
@@ -165,7 +166,7 @@ export default function MenuPleinEcran(props) {
                     {logoSrc ? (
                         <img src={logoSrc} alt="" style={{ height: mobile ? 18 : 20, width: "auto", filter: lightBar ? "brightness(0) invert(0.92) sepia(0.15)" : "none", transition: "filter .3s ease " + dLeft }} />
                     ) : null}
-                    <span style={{ fontFamily: "Marcellus, serif", fontSize: mobile ? 15 : 17, letterSpacing: "0.14em", textTransform: "uppercase", whiteSpace: "nowrap" }}>{brand}</span>
+                    <LogoTexte text={brand} style={{ fontSize: mobile ? 19 : 22, whiteSpace: "nowrap" }} />
                 </a></Link></span>
                 <div style={{ display: "flex", alignItems: "center", gap: mobile ? 0 : 18 }}>
                     {mobile ? null : (

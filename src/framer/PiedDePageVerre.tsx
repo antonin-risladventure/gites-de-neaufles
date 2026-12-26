@@ -1,4 +1,5 @@
 import * as React from "react"
+import { LogoTexte } from "../components/Logo"
 import { useEffect, useLayoutEffect, useRef, useState } from "react"
 import { useNear } from "../components/useNear"
 import { addPropertyControls, ControlType, RenderTarget } from "framer"
@@ -160,7 +161,7 @@ export default function PiedDePageVerre(props) {
                     <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
                         <a href={((import.meta as any).env.BASE_URL || "/")} style={{ display: "flex", alignItems: "center", gap: 12, color: ink, textDecoration: "none" }}>
                             {logoSrc ? <img src={logoSrc} alt="" style={{ height: 30, width: "auto" }} /> : null}
-                            <span style={{ fontFamily: "Marcellus, serif", fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase" }}>{brand}</span>
+                            <LogoTexte text={brand} style={{ fontSize: 20 }} />
                         </a>
                         {eyebrow ? <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: accent, marginBottom: -8 }}>{eyebrow}</div> : null}
                         <div style={{ fontFamily: "var(--display)", fontWeight: 800, fontSize: mobile ? 34 : 44, lineHeight: 1.02, letterSpacing: "-0.01em" }}>{headline}</div>
