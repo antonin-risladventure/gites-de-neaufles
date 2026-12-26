@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import content, { withBase } from "../data/site"
 import { LogoTexte } from "../components/Logo"
 import HeroLuxe from "../components/HeroLuxe"
+import FilmDefilement from "../components/FilmDefilement"
 import SliderReperes from "../framer/SliderReperes"
 import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
@@ -57,6 +58,16 @@ export default function Home() {
                 gites={[1, 2, 3].map((i) => ({ name: C.hero["name" + i], link: C.hero["link" + i] }))}
                 ctaLabel={C.hero.ctaLabel}
                 ctaLink="#gites"
+            />
+
+            {/* Film de l'arrivée au domaine : n'apparaît que quand la vidéo a été déposée (sh scripts/film.sh). */}
+            <FilmDefilement
+                nom="arrivee"
+                legendes={[
+                    { de: 0.04, a: 0.34, kicker: "L’arrivée", titre: "Au bout d’un chemin de *campagne*" },
+                    { de: 0.40, a: 0.68, kicker: "Le domaine", titre: "Poussez la *porte*" },
+                    { de: 0.74, a: 1.02, kicker: "Neaufles‑Auvergny", titre: "Bienvenue à la *maison*" },
+                ]}
             />
 
             <section className="section ed-sec" id="intro">
