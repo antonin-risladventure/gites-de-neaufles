@@ -824,3 +824,13 @@ main { display: block; }
 /* La vignette blanche de Google (en haut à gauche) sort du cadre ; les mentions Google restent visibles en bas */
 .ed-carte iframe { top: -112px !important; height: calc(100% + 112px) !important; }
 .ed-carte-badge { position: relative; left: auto; right: auto; bottom: auto; margin-top: 14px; }
+/* Fiche gîte sur petit écran : le titre prend toute la ligne, le bouton passe dessous */
+@media (max-width: 809px) { .titres .titre { flex: 1 1 100%; } }
+/* Hero : la légende reste sur une ligne, sinon elle se cache */
+.hl-legende { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 1199px) { .hl-legende { display: none; } .hl-bas { grid-template-columns: 1fr auto 1fr; } .hl-gites { grid-column: 2; } .hl-defiler { grid-column: 3; } }
+/* Carte en une colonne (tablette) : format plus large que haut */
+@media (min-width: 810px) and (max-width: 1199px) { .ed-carte { aspect-ratio: 16 / 10; } }
+@media (min-width: 560px) and (max-width: 809px) { .ed-carte { aspect-ratio: 4 / 3; } }
+/* Fiche gîte : les 4 chiffres occupent toute la largeur (avant, ils laissaient un vide à droite) */
+@media (min-width: 810px) { .caracteristiques { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

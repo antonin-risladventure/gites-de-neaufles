@@ -253,7 +253,7 @@ export default function MenuPleinEcran(props) {
                                         <span style={{ display: "block", position: "relative", overflow: "hidden", borderRadius: mobile ? 8 : 12, width: mobile ? "38vw" : tablet ? "26vw" : "15vw", aspectRatio: "4 / 5", background: "rgba(0,0,0,0.15)" }}>
                                             {srcOf(g.image) ? <img src={sized(srcOf(g.image), 512)} alt={g.name || ""} loading="lazy" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : null}
                                         </span>
-                                        <span style={{ fontFamily: "Marcellus, serif", fontSize: 12, letterSpacing: "0.14em", textTransform: "uppercase" }}>{g.name}</span>
+                                        <span style={{ fontFamily: "var(--serif)", fontStyle: "italic", fontSize: 19 }}>{g.name}</span>
                                     </a></Link></span>
                                 ))}
                             </div>

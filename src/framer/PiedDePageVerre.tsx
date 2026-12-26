@@ -183,7 +183,7 @@ export default function PiedDePageVerre(props) {
                     <span style={pill}><span style={{ width: 6, height: 6, borderRadius: 999, background: accent }} />{place}</span>
                 </div>
 
-                <div style={{ position: "relative", height: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250) * 0.78), marginTop: mobile ? 6 : 0, overflow: "hidden" }}>
+                <div style={{ position: "relative", height: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250) * 0.9), marginTop: mobile ? 6 : 0, overflow: "hidden" }}>
                     <div ref={wordRef} style={{ position: "absolute", left: 0, right: 0, top: mobile ? 0 : "-2%", textAlign: "center", transformStyle: "preserve-3d", willChange: "transform", userSelect: "none" }} aria-hidden="true">
                         <div
                             style={{

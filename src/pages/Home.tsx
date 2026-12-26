@@ -49,7 +49,7 @@ export default function Home() {
             <HeroLuxe
                 photo={withBase("/images/TRF8OG9QQPceJu7rFQ0VK2hKQto.webp")}
                 position="50% 40%"
-                legend="Le menhir de Neaufles‑Auvergny · la Pierre de Gargantua"
+                legend="La Pierre de Gargantua, Neaufles‑Auvergny"
                 logo={C.menu.logo.src}
                 brand={C.menu.brand}
                 kicker="Gîtes de charme · Normandie"
