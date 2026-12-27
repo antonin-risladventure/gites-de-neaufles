@@ -73,7 +73,6 @@ function FilmScene({ nom, film, legendes, longueur }: { nom: string; film: Film;
     const { scrollYProgress } = useScroll({ target: secRef, offset: ["start start", "end end"] })
     // Le film suit directement le défilement (aucun amorti : pas de retard sous le doigt).
     const p = scrollYProgress
-    const bar = useTransform(p, [0, 1], ["0%", "100%"])
 
     const draw = (i: number) => {
         const c = canvasRef.current
@@ -142,7 +141,7 @@ function FilmScene({ nom, film, legendes, longueur }: { nom: string; film: Film;
                 <canvas ref={canvasRef} className="fd-canvas" aria-hidden="true" />
                 <div className="fd-voile" aria-hidden="true" />
                 {legendes.map((l, i) => <LegendeFilm key={i} p={p} l={l} />)}
-                <div className="fd-barre" aria-hidden="true"><motion.span style={{ width: bar }} /></div>
+                <div className="fd-barre" aria-hidden="true"><motion.span style={{ scaleX: p }} /></div>
             </div>
         </section>
     )

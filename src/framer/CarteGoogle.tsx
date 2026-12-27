@@ -21,12 +21,20 @@ export default function CarteGoogle(props) {
         const el = boxRef.current
         if (!el || mount) return
         let t: any = 0
+        let last = 0
+        const onScroll = () => { last = performance.now() }
+        // On attend aussi que le défilement soit arrêté : le démarrage de la carte ne coupe jamais un geste.
+        const tryMount = () => {
+            if (performance.now() - last < 350) { t = setTimeout(tryMount, 350); return }
+            setMount(true); io.disconnect()
+        }
         const io = new IntersectionObserver((e) => {
             clearTimeout(t)
-            if (e[0].isIntersecting) t = setTimeout(() => { setMount(true); io.disconnect() }, 1400)
+            if (e[0].isIntersecting) t = setTimeout(tryMount, 1200)
         }, { threshold: 0.35 })
         io.observe(el)
-        return () => { clearTimeout(t); io.disconnect() }
+        window.addEventListener("scroll", onScroll, { passive: true })
+        return () => { clearTimeout(t); io.disconnect(); window.removeEventListener("scroll", onScroll) }
     }, [mount])
     const src = "https://maps.google.com/maps?q=" + encodeURIComponent(query) + "&t=" + (sat ? "k" : "m") + "&z=" + zoom + "&hl=fr&output=embed"
 

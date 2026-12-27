@@ -59,7 +59,7 @@ export default function GitePage({ slug }: { slug: string }) {
                         <Para as="a" className="btn btn-foret" href="#contact" delay={0.6}>Demander les disponibilités</Para>
                     </div>
                     <Volets as="button" className="photo-principale" delay={0.3} onClick={() => setLightbox(true)} aria-label={"Agrandir la photo de " + gite.name}>
-                        <img src={img(gite.image, 2048)} srcSet={img(gite.image, 1024) + " 1024w, " + img(gite.image, 2048) + " 2048w"} sizes="(max-width: 1279px) 100vw, 1200px" alt={"Le gîte " + gite.name + " à Neaufles-Auvergny"} />
+                        <img decoding="async" src={img(gite.image, 2048)} srcSet={img(gite.image, 1024) + " 1024w, " + img(gite.image, 2048) + " 2048w"} sizes="(max-width: 1279px) 100vw, 1200px" alt={"Le gîte " + gite.name + " à Neaufles-Auvergny"} />
                     </Volets>
                     <Stamp className="ed-gite-stamp" text={(gite.name + " · Gîte de charme · Normandie · ").toUpperCase()} logo={C.photos.toit} size={150} />
                 </div>
@@ -105,7 +105,7 @@ export default function GitePage({ slug }: { slug: string }) {
                         </div>
                     ) : (
                         <Unveil className="video-a-venir" delay={0.1}>
-                            <span className="video-a-venir-photo m-u-photo" style={{ backgroundImage: "url(" + img(gite.image, 1024) + ")" }} />
+                            <img className="video-a-venir-photo m-u-photo" src={img(gite.image, 1024)} alt="" loading="lazy" decoding="async" />
                             <span className="lecture"><IconPlay color="#634543" /></span>
                             <span className="btn-label blanc">Visite vidéo bientôt disponible</span>
                         </Unveil>

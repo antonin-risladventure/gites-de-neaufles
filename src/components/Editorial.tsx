@@ -93,7 +93,7 @@ function GiteCard({ g, i, n }: { g: Gite; i: number; n: number }) {
         <a className="ed-gcard" href={g.href}>
             <span className="ed-gnum" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
             <span className="ed-gphoto">
-                <img src={src(g.image, 1024)} srcSet={src(g.image, 1024) + " 1024w, " + src(g.image, 2048) + " 2048w"} sizes="(max-width: 809px) 90vw, 32vw" alt={"Le gîte " + g.name} loading="lazy" />
+                <img decoding="async" src={src(g.image, 1024)} srcSet={src(g.image, 1024) + " 1024w, " + src(g.image, 2048) + " 2048w"} sizes="(max-width: 809px) 90vw, 32vw" alt={"Le gîte " + g.name} loading="lazy" />
                 <span className="ed-gtag">{String(i + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}</span>
             </span>
             <span className="ed-gmeta">
@@ -138,7 +138,6 @@ export function GitesHorizontal({ gites, header }: { gites: Gite[]; header: Reac
     const { scrollYProgress } = useScroll({ target: secRef, offset: ["start start", "end end"] })
     const p = useSpring(scrollYProgress, { stiffness: 160, damping: 34, mass: 0.3 })
     const x = useTransform(p, (v) => -v * dist)
-    const bar = useTransform(p, [0, 1], ["0%", "100%"])
 
     if (mobile) {
         return (
@@ -158,7 +157,7 @@ export function GitesHorizontal({ gites, header }: { gites: Gite[]; header: Reac
                     {gites.map((g, i) => <GiteCard key={g.slug} g={g} i={i} n={gites.length} />)}
                     <div className="ed-gend" aria-hidden="true" />
                 </motion.div>
-                <div className="ed-gbar" aria-hidden="true"><motion.span style={{ width: bar }} /></div>
+                <div className="ed-gbar" aria-hidden="true"><motion.span style={{ scaleX: p }} /></div>
             </div>
         </section>
     )

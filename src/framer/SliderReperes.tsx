@@ -28,7 +28,7 @@ export default function SliderReperes(props) {
     useEffect(() => {
         const el = trackRef.current
         if (!el) return
-        const ro = new ResizeObserver((e) => setW(e[0].contentRect.width))
+        const ro = new ResizeObserver((e) => setW((e[0].target as HTMLElement).getBoundingClientRect().width))
         ro.observe(el)
         return () => ro.disconnect()
     }, [])
@@ -72,7 +72,7 @@ export default function SliderReperes(props) {
 
     return (
         <div style={{ width: "100%", fontFamily: "var(--sans)", color: ink }} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');" +
+            <style>{
                 ".srp-track{scrollbar-width:none}.srp-track::-webkit-scrollbar{display:none}.srp-arrow:hover{background:" + ink + "!important;color:" + card + "!important}"}</style>
             <div
                 ref={trackRef}

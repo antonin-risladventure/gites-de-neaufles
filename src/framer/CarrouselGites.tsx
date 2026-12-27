@@ -94,7 +94,7 @@ export default function CarrouselGites(props) {
         if (!el) return
         setW(el.getBoundingClientRect().width)
         if (RenderTarget.current() === RenderTarget.preview) setLive(true)
-        const ro = new ResizeObserver((e) => { const nw = Math.round(e[0].contentRect.width); setW((o) => (Math.abs(o - nw) > 1 ? nw : o)) })
+        const ro = new ResizeObserver((e) => { const nw = Math.round((e[0].target as HTMLElement).getBoundingClientRect().width); setW((o) => (Math.abs(o - nw) > 1 ? nw : o)) })
         ro.observe(el)
         return () => ro.disconnect()
     }, [])
@@ -138,6 +138,17 @@ export default function CarrouselGites(props) {
         let dragging = false, startX = 0, startPos = 0, lastX = 0, lastT = 0, fling = 0
         let raf = 0, lastFrame = 0, visible = !isPreview, shown = -1
 
+        const uploads: (() => void)[] = []
+        let pumping = 0
+        const pump = () => {
+            if (pumping || disposed) return
+            pumping = requestAnimationFrame(() => {
+                pumping = 0
+                const job = uploads.shift()
+                if (job) job()
+                if (uploads.length) pump()
+            })
+        }
         const tex = all.map((it) => {
             const t = gl.createTexture()
             gl.bindTexture(gl.TEXTURE_2D, t)
@@ -156,11 +167,18 @@ export default function CarrouselGites(props) {
                 img.decoding = "async"
                 img.onload = () => {
                     if (disposed) return
-                    gl.bindTexture(gl.TEXTURE_2D, t)
-                    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img)
-                    rec.aspect = img.naturalWidth / img.naturalHeight
-                    rec.ready = true
-                    kick()
+                    // Photo décodée en arrière-plan, puis envoyée à la carte graphique une seule par image affichée :
+                    // plus de gel quand toutes les photos arrivent en même temps.
+                    const up = () => uploads.push(() => {
+                        if (disposed) return
+                        gl.bindTexture(gl.TEXTURE_2D, t)
+                        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img)
+                        rec.aspect = img.naturalWidth / img.naturalHeight
+                        rec.ready = true
+                        kick()
+                    })
+                    const p = (img as any).decode ? img.decode() : Promise.resolve()
+                    p.then(up, up).then(pump)
                 }
                 img.src = s.charAt(0) === "/" && s.indexOf("/images/") !== -1 ? s.replace(/\.webp$/, (W < 640 ? "-512" : "-1024") + ".webp") : s.indexOf("framerusercontent.com/images/") >= 0 ? s.split("?")[0] + "?scale-down-to=" + (W < 640 ? 512 : 1024) : s
             }

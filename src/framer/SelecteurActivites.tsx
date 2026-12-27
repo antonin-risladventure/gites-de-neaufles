@@ -58,7 +58,7 @@ export default function SelecteurActivites(props) {
     useEffect(() => {
         const el = ref.current
         if (!el) return
-        const ro = new ResizeObserver((e) => setW(e[0].contentRect.width))
+        const ro = new ResizeObserver((e) => setW((e[0].target as HTMLElement).getBoundingClientRect().width))
         ro.observe(el)
         return () => ro.disconnect()
     }, [])

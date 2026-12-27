@@ -10,6 +10,7 @@ import CarteGoogle from "../framer/CarteGoogle"
 import SelecteurActivites from "../framer/SelecteurActivites"
 import TabletteMurale from "../components/TabletteMurale"
 import { Reveal } from "../components/Reveal"
+import { useNear } from "../components/useNear"
 import { Eyebrow, Lines, Marquee, Para, ScrollWords, Volets } from "../components/Motion"
 import { BigFigure, GitesHorizontal, Stamp } from "../components/Editorial"
 
@@ -24,9 +25,13 @@ function Bandeau() {
     const ref = useRef<HTMLDivElement>(null)
     const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] })
     const y = useTransform(scrollYProgress, [0, 1], ["-12%", "12%"])
+    // La grande photo n'est chargée qu'à l'approche ; sur téléphone, la version 1024 px suffit.
+    const near = useNear(ref, 900)
+    const small = typeof window !== "undefined" && window.innerWidth < 810
+    const bg = !near ? undefined : small ? "url(" + img(C.photos.bandeau, 1024) + ")" : "image-set(url(" + img(C.photos.bandeau, 1024) + ") 1x, url(" + img(C.photos.bandeau, 2048) + ") 2x)"
     return (
         <section ref={ref} className="bandeau">
-            <motion.div className="bandeau-photo" style={{ y, backgroundImage: "image-set(url(" + img(C.photos.bandeau, 1024) + ") 1x, url(" + img(C.photos.bandeau, 2048) + ") 2x)" }} aria-hidden="true" />
+            <motion.div className="bandeau-photo" style={{ y, backgroundImage: bg }} aria-hidden="true" />
             <div className="bandeau-voile" aria-hidden="true" />
             <span className="ed-guillemet" aria-hidden="true">“</span>
             <Stamp className="ed-bandeau-stamp" text="LE TEMPS RALENTIT ICI · LE TEMPS RALENTIT ICI · " logo={C.photos.toit} size={130} dark />
@@ -34,14 +39,6 @@ function Bandeau() {
         </section>
     )
 }
-
-// Les quatre plans du film d'arrivée (photos réelles des gîtes, sauf la campagne).
-const SCENES = [
-    { image: withBase("/images/BTxany3pSa3JBx7BvL3iStT5EFQ.webp"), position: "50% 62%", label: "Le chemin", kicker: "Pays d’Ouche · Normandie", title: "Gîtes de charme\nen Normandie", text: "Trois maisons, trois piscines couvertes, à Neaufles‑Auvergny dans l’Eure." },
-    { image: withBase("/images/iBy8XfNZUUxXbZro2zgGB6t87yQ.webp"), position: "50% 45%", label: "La maison", kicker: "Au bout du chemin", title: "De vieux murs pleins d’histoire", text: "Au bout d’un chemin de campagne, nos trois gîtes partagent le même esprit et de grands espaces verts pour souffler." },
-    { image: withBase("/images/xOTgbhyYskMeOj9mHzux1Ai6zY.webp"), position: "50% 64%", label: "Le salon", kicker: "À l’intérieur", title: "Des intérieurs chaleureux", text: "En famille, entre amis ou en amoureux, chacun trouve sa maison." },
-    { image: withBase("/images/Y3guzdj7Ij2o6VYV6aQ1PEXY.webp"), position: "50% 42%", label: "La piscine", kicker: "Pour la baignade", title: "Trois piscines couvertes", text: "À 1h45 de Paris et à 15 minutes de Center Parcs." },
-]
 
 export default function Home() {
     const gites = C.gites as any[]
@@ -77,7 +74,7 @@ export default function Home() {
                         <Lines className="ed-giant ed-bv-titre" text="Le *calme* de la campagne, le confort d’une *maison*" />
                         <div className="ed-bv-photo">
                             <Volets className="ed-bv-arche" delay={0.15}>
-                                <img src={img(C.photos.bienvenue, 1024)} srcSet={img(C.photos.bienvenue, 1024) + " 1024w, " + img(C.photos.bienvenue, 2048) + " 2048w"} sizes="(max-width: 809px) 90vw, 420px" alt="La campagne normande autour des gîtes" loading="lazy" />
+                                <img decoding="async" src={img(C.photos.bienvenue, 1024)} srcSet={img(C.photos.bienvenue, 1024) + " 1024w, " + img(C.photos.bienvenue, 2048) + " 2048w"} sizes="(max-width: 809px) 90vw, 420px" alt="La campagne normande autour des gîtes" loading="lazy" />
                             </Volets>
                         </div>
                     </div>

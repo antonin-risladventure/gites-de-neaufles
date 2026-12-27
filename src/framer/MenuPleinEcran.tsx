@@ -49,7 +49,7 @@ export default function MenuPleinEcran(props) {
         const el = rootRef.current
         if (!el) return
         setW(el.getBoundingClientRect().width)
-        const ro = new ResizeObserver((e) => { const nw = Math.round(e[0].contentRect.width); setW((o) => (Math.abs(o - nw) > 1 ? nw : o)) })
+        const ro = new ResizeObserver((e) => { const nw = Math.round((e[0].target as HTMLElement).getBoundingClientRect().width); setW((o) => (Math.abs(o - nw) > 1 ? nw : o)) })
         ro.observe(el)
         return () => ro.disconnect()
     }, [])
@@ -143,7 +143,7 @@ export default function MenuPleinEcran(props) {
 
     return (
         <div ref={rootRef} style={{ position: "relative", width: "100%", height: "100%", fontFamily: "var(--sans)" }}>
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');" +
+            <style>{
                 ".mpe-roll{position:relative;display:inline-block;overflow:hidden;vertical-align:middle;line-height:1.08}" +
                 ".mpe-ch{position:relative;display:inline-block;white-space:pre;text-shadow:0 1.2em currentColor;transition:transform .5s cubic-bezier(.625,.05,0,1)}" +
                 "@media (hover:hover){.mpe-link:hover .mpe-ch,.mpe-link:focus-visible .mpe-ch{transform:translateY(-1.2em)}}" +

@@ -2,6 +2,7 @@ import * as React from "react"
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react"
 import { animate, motion, useMotionValue } from "framer-motion"
 import { LogoTexte } from "./Logo"
+import { useNear } from "./useNear"
 
 /**
  * Section « Une tablette dans chaque gîte » : une vraie tablette fixée au mur d'un gîte,
@@ -66,8 +67,8 @@ function deviceSize(vw: number, vh: number) {
     return { portrait, w, h: Math.round(w / R), bezel: Math.round(w * 0.03), radius: Math.round(w * 0.045), rim: Math.max(2, Math.round(w * 0.0035)) }
 }
 
-const WALL_NOISE =
-    "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0 0.18 0 0 0 0.55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\")"
+// Grain du mur : petite image (3 ko) répétée, bien moins coûteuse qu'un filtre SVG calculé à l'affichage.
+const WALL_NOISE = "url(" + ((import.meta as any).env.BASE_URL || "/") + "images/grain-mur.webp)"
 
 export default function TabletteMurale(props: any) {
     const { eyebrow, title, subtitle, gites, activities, restaurants, phone, phone2, email, dark, light, paper, accent } = props
@@ -89,6 +90,8 @@ export default function TabletteMurale(props: any) {
     const [unlocked, setUnlocked] = useState(false)
     const [screenOn, setScreenOn] = useState(false)
     const [inView, setInView] = useState(false)
+    const near = useNear(rootRef, 700)
+    const seen = useRef<boolean[]>([]).current
     const [now, setNow] = useState(() => new Date())
     const reduce = typeof window !== "undefined" && !!window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
     const fine = typeof window !== "undefined" && !!window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches
@@ -99,7 +102,7 @@ export default function TabletteMurale(props: any) {
         setW(el.getBoundingClientRect().width)
         setWin({ vw: window.innerWidth, vh: window.innerHeight })
         const ro = new ResizeObserver((e) => {
-            const nw = Math.round(e[0].contentRect.width)
+            const nw = Math.round((e[0].target as HTMLElement).getBoundingClientRect().width)
             setW((o) => (Math.abs(o - nw) > 1 ? nw : o))
             setWin((o) => (o.vw === window.innerWidth && o.vh === window.innerHeight ? o : { vw: window.innerWidth, vh: window.innerHeight }))
         })
@@ -244,8 +247,12 @@ export default function TabletteMurale(props: any) {
     useEffect(() => { if (appRef.current) appRef.current.scrollTop = 0 }, [tab, g])
 
     const floating = zoom !== "wall"
+    // L'application de la tablette n'est construite qu'à la première ouverture (moins de travail au défilement).
+    const [appReady, setAppReady] = useState(false)
+    useEffect(() => { if (floating) setAppReady(true) }, [floating])
     const isOpen = zoom === "open"
     const gite = list[g] || {}
+    if (near) { seen[g] = true; seen[(g + 1) % Math.max(1, list.length)] = true }
     const eq = String(gite.equipments || "").split("\n").map((s) => s.trim()).filter(Boolean)
     const time = now.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })
     const dateRaw = now.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })
@@ -390,7 +397,7 @@ export default function TabletteMurale(props: any) {
             style={{ position: "absolute", inset: 0, overflow: "hidden", background: "#2a1d1b", color: light, pointerEvents: unlocked ? "none" : "auto", fontFamily: "var(--sans)" }}
         >
             {list.map((it, i) => (
-                <div key={i} className={"tm-lockimg" + (i === g ? " on" : "")} style={{ position: "absolute", inset: 0, backgroundImage: "url(" + sized(srcOf(it.image), 1024) + ")", backgroundSize: "cover", backgroundPosition: "center" }} />
+                <div key={i} className={"tm-lockimg" + (i === g ? " on" : "")} style={{ position: "absolute", inset: 0, backgroundImage: near && (i === g || i === (g + 1) % list.length || seen[i]) ? "url(" + sized(srcOf(it.image), 1024) + ")" : undefined, backgroundSize: "cover", backgroundPosition: "center" }} />
             ))}
             <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(30,20,18,0.55) 0%, rgba(30,20,18,0.05) 38%, rgba(30,20,18,0.1) 55%, rgba(30,20,18,0.8) 100%)" }} />
             <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: u * 6, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 " + u * 3 + "px", fontSize: u * 2.2, fontWeight: 600 }}>
@@ -438,7 +445,7 @@ export default function TabletteMurale(props: any) {
             <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: D.radius - D.rim, padding: D.bezel, boxSizing: "border-box", background: "radial-gradient(120% 90% at 30% 0%, #1d1b1a 0%, #0b0a0a 60%)", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.07), inset 0 1px 1px rgba(255,255,255,0.14)" }}>
                 <span aria-hidden="true" style={{ position: "absolute", left: "50%", top: D.bezel / 2, width: Math.max(5, D.bezel * 0.26), height: Math.max(5, D.bezel * 0.26), transform: "translate(-50%, -50%)", borderRadius: 99, background: "radial-gradient(circle at 35% 35%, #3b4a5e 0%, #0d1218 55%, #000 100%)", boxShadow: "0 0 0 1px rgba(255,255,255,0.06)" }} />
                 <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: Math.max(6, D.radius - D.rim - D.bezel * 0.7), overflow: "hidden", background: "#000", isolation: "isolate" }}>
-                    {app}
+                    {appReady ? app : null}
                     {lock}
                     <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "#050404", opacity: screenOn ? 0 : 1, transition: "opacity .9s ease .1s", pointerEvents: "none" }} />
                     <div aria-hidden="true" style={{ position: "absolute", inset: "-20% -40%", background: "linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,250,240,0.16) 41%, rgba(255,255,255,0.04) 47%, rgba(255,255,255,0) 56%)", opacity: isOpen ? 0.25 : 1, transition: "opacity .6s", pointerEvents: "none" }} />
@@ -457,7 +464,7 @@ export default function TabletteMurale(props: any) {
             {/* Le mur : enduit à la chaux, lumière d'une fenêtre, plinthe. */}
             <div aria-hidden="true" style={{ position: "absolute", inset: 0 }}>
                 <div style={{ position: "absolute", inset: 0, background: "radial-gradient(70% 60% at 50% 45%, #E9E0CD 0%, #DDD2BD 45%, #C9BBA0 100%)" }} />
-                <div style={{ position: "absolute", inset: 0, backgroundImage: WALL_NOISE, backgroundSize: "240px 240px", opacity: 0.22 }} />
+                <div style={{ position: "absolute", inset: 0, backgroundImage: WALL_NOISE, backgroundSize: "180px 180px", opacity: 0.35 }} />
                 {/* Lumière douce d'une fenêtre, en dégradés simples (pas de flou à recalculer) */}
                 <div style={{ position: "absolute", inset: 0, background: "radial-gradient(38% 46% at 24% 30%, rgba(255,244,222,0.55) 0%, rgba(255,244,222,0.18) 55%, rgba(255,244,222,0) 100%)" }} />
                 <div style={{ position: "absolute", left: 0, right: 0, bottom: "6%", height: 46, background: "linear-gradient(180deg, #CDBFA4 0%, #BFAF92 60%, #A89878 100%)", boxShadow: "0 -1px 0 rgba(255,255,255,0.35), 0 -10px 24px rgba(60,40,28,0.12)" }} />

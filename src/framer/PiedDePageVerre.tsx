@@ -52,13 +52,13 @@ export default function PiedDePageVerre(props) {
     const wordRef = useRef<HTMLDivElement>(null)
     const shineRef = useRef<HTMLDivElement>(null)
     const [w, setW] = useState(1200)
-    const [touch, setTouch] = useState(false)
+    const [touch, setTouch] = useState(true)
 
     useLayoutEffect(() => {
         const el = rootRef.current
         if (!el) return
         setW(el.getBoundingClientRect().width)
-        const ro = new ResizeObserver((e) => { const nw = Math.round(e[0].contentRect.width); setW((old) => (Math.abs(old - nw) > 1 ? nw : old)) })
+        const ro = new ResizeObserver((e) => { const nw = Math.round((e[0].target as HTMLElement).getBoundingClientRect().width); setW((old) => (Math.abs(old - nw) > 1 ? nw : old)) })
         ro.observe(el)
         return () => ro.disconnect()
     }, [])
@@ -81,13 +81,15 @@ export default function PiedDePageVerre(props) {
             const r = word.getBoundingClientRect()
             tx = Math.min(1.2, Math.max(-0.2, (ev.clientX - r.left) / r.width))
             ty = Math.min(1.4, Math.max(-0.4, (ev.clientY - r.top) / r.height))
+            if (visible && !raf) raf = requestAnimationFrame(tick)
         }
         const tick = () => {
             cx += (tx - cx) * 0.08
             cy += (ty - cy) * 0.08
             word.style.transform = "perspective(900px) rotateX(" + ((0.5 - cy) * 10).toFixed(2) + "deg) rotateY(" + ((cx - 0.5) * 14).toFixed(2) + "deg)"
             shine.style.backgroundPosition = (cx * 100).toFixed(1) + "% " + (cy * 100).toFixed(1) + "%"
-            raf = visible ? requestAnimationFrame(tick) : 0
+            const still = Math.abs(tx - cx) < 0.001 && Math.abs(ty - cy) < 0.001
+            raf = visible && !still ? requestAnimationFrame(tick) : 0
         }
         const io = new IntersectionObserver((e) => {
             const v = e[0].isIntersecting
@@ -104,10 +106,12 @@ export default function PiedDePageVerre(props) {
     const bg = near ? sized(srcOf(photo), w < 1000 ? 1024 : 2048) : ""
     const logoSrc = srcOf(logo)
 
+    // Le flou d'arrière-plan coûte cher : seulement sur ordinateur (souris, grand écran). Ailleurs, verre plus opaque.
+    const frost = !touch && w >= 1200
     const glass = (opacity: number, blur?: boolean): React.CSSProperties => ({
-        background: "linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0) 36%, rgba(255,255,255,0.02) 67%, rgba(255,255,255,0.08)), " + withAlpha(tint, opacity),
-        WebkitBackdropFilter: blur ? (mobile ? "blur(12px)" : "blur(18px) saturate(140%)") : undefined,
-        backdropFilter: blur ? (mobile ? "blur(12px)" : "blur(18px) saturate(140%)") : undefined,
+        background: "linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0) 36%, rgba(255,255,255,0.02) 67%, rgba(255,255,255,0.08)), " + withAlpha(tint, blur && !frost ? Math.min(0.86, opacity + 0.34) : opacity),
+        WebkitBackdropFilter: blur && frost ? "blur(18px) saturate(140%)" : undefined,
+        backdropFilter: blur && frost ? "blur(18px) saturate(140%)" : undefined,
         boxShadow: "inset 0 1px 1px rgba(255,255,255,0.45), inset 1px 0 2px rgba(255,255,255,0.14), inset -1px -1px 2px rgba(255,255,255,0.3), inset 0 -6px 10px rgba(20,10,8,0.12), 0 24px 50px -24px rgba(20,10,8,0.6)",
         border: "1px solid rgba(255,255,255,0.22)",
     })
@@ -196,7 +200,7 @@ export default function PiedDePageVerre(props) {
                         </div>
                         <div
                             ref={shineRef}
-                            className={touch ? "pdpv-shine-auto" : undefined}
+                            
                             style={{
                                 position: "absolute", inset: 0, fontFamily: "var(--display)", fontWeight: 800, fontSize: Math.round(Math.min(w * (mobile ? 0.235 : 0.2), 250)), lineHeight: 1, letterSpacing: "-0.02em",
                                 color: "transparent", backgroundImage: "radial-gradient(circle at center, rgba(255,255,255,0.95) 0, rgba(255,240,220,0.55) 9%, rgba(255,255,255,0) 26%)",
@@ -211,11 +215,9 @@ export default function PiedDePageVerre(props) {
             </footer>
             {credits ? <div style={{ maxWidth: 1180, margin: "14px auto 0", fontSize: 10.5, lineHeight: 1.5, color: ink, opacity: 0.8, textAlign: mobile ? "left" : "right" }}>{credits}</div> : null}
 
-            <style>{"@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');"}</style>
             <style>{".pdpv-link .pdpv-arrow{opacity:0;transition:opacity .2s}.pdpv-link:hover .pdpv-arrow{opacity:1}.pdpv-link:hover span:first-child{text-decoration:underline;text-underline-offset:4px}" +
                 ".pdpv-contact{transition:transform .25s}@media (hover: hover){.pdpv-contact:hover{transform:translateY(-2px)}}" +
-                "@keyframes pdpvShine{0%{background-position:0% 40%}100%{background-position:100% 40%}}.pdpv-shine-auto{animation:pdpvShine 7s ease-in-out infinite alternate}" +
-                "@media (prefers-reduced-motion: reduce){.pdpv-shine-auto{animation:none}}"}</style>
+                ""}</style>
         </div>
     )
 }
